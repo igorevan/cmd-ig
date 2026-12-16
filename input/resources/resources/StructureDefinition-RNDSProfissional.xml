@@ -1,0 +1,967 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StructureDefinition xmlns="http://hl7.org/fhir">
+    <id value="RNDSProfissional" />
+    <meta xmlns="http://hl7.org/fhir">
+        <lastUpdated value="2026-06-22T17:00:00-03:00" />
+    </meta>
+    <language value="pt-BR" />
+    <url value="http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSProfissional" />
+    <version value="1.0.0" />
+    <name value="RNDSProfissional" />
+    <title value="Profissional RNDS" />
+    <status value="active" />
+    <date value="2024-12-10" />
+    <description
+        value="O Profissional é uma pessoa que está direta ou indiretamente envolvida na prestação de cuidados de saúde ou serviços relacionados ao paciente." />
+    <jurisdiction>
+        <coding>
+            <system value="urn:iso:std:iso:3166" />
+            <code value="BR" />
+            <display value="Brazil" />
+        </coding>
+    </jurisdiction>
+    <fhirVersion value="4.0.1" />
+    <kind value="resource" />
+    <abstract value="false" />
+    <type value="Practitioner" />
+    <baseDefinition value="http://hl7.org/fhir/StructureDefinition/Practitioner" />
+    <derivation value="constraint" />
+    <differential>
+        <element id="Practitioner.meta">
+            <path value="Practitioner.meta" />
+            <short value="Metadados do Artefato" />
+        </element>
+        <element id="Practitioner.implicitRules">
+            <path value="Practitioner.implicitRules" />
+            <short value="Regras Implícitas de Uso" />
+        </element>
+        <element id="Practitioner.language">
+            <path value="Practitioner.language" />
+            <short value="Linguagem do Artefato" />
+        </element>
+        <element id="Practitioner.text">
+            <path value="Practitioner.text" />
+            <short value="Texto narrativo do artefato" />
+        </element>
+        <element id="Practitioner.contained">
+            <path value="Practitioner.contained" />
+            <short value="Artefatos Contidos" />
+        </element>
+        <element id="Practitioner.extension">
+            <path value="Practitioner.extension" />
+            <short value="Extensões do Artefato" />
+        </element>
+        <element id="Practitioner.modifierExtension">
+            <path value="Practitioner.modifierExtension" />
+            <short value="Extensões Modificadoras do Artefato" />
+        </element>
+        <element id="Practitioner.identifier">
+            <path value="Practitioner.identifier" />
+            <slicing>
+                <discriminator>
+                    <type value="value" />
+                    <path value="type" />
+                </discriminator>
+                <rules value="open" />
+            </slicing>
+            <short value="Identificadores do profissional" />
+            <min value="1" />
+        </element>
+        <element id="Practitioner.identifier:cns">
+            <path value="Practitioner.identifier" />
+            <sliceName value="cns" />
+            <short value="Identificador do profissional" />
+            <max value="1" />
+            <constraint>
+                <key value="cns-1" />
+                <severity value="error" />
+                <human value="O número de CNS informado é inválido." />
+                <expression value="value.matches('^(?!(\\d)\\1{14})[125789]\\d{14}$')" />
+            </constraint>
+        </element>
+        <element id="Practitioner.identifier:cns.use">
+            <path value="Practitioner.identifier.use" />
+            <short value="Uso do identificador do profissional" />
+            <definition
+                value="usual: identificador usual do profissional. official: identificador oficial do profissional. temp: identificador temporário do profissional. secondary: identificador secundário do profissional." />
+        </element>
+        <element id="Practitioner.identifier:cns.type">
+            <path value="Practitioner.identifier.type" />
+            <short value="Tipo do identificador do profissional" />
+            <definition value="Código que representa o tipo do identificador do profissional" />
+            <min value="1" />
+            <patternCodeableConcept>
+                <coding>
+                    <system value="http://terminology.hl7.org/CodeSystem/v2-0203" />
+                    <code value="PHO" />
+                </coding>
+            </patternCodeableConcept>
+            <binding>
+                <strength value="required" />
+                <valueSet value="http://terminology.hl7.org/ValueSet/v2-0203" />
+            </binding>
+        </element>
+        <element id="Practitioner.identifier:cns.type.coding">
+            <path value="Practitioner.identifier.type.coding" />
+            <short value="Codificação do tipo do identificador do profissional" />
+            <min value="1" />
+            <max value="1" />
+        </element>
+        <element id="Practitioner.identifier:cns.type.coding.system">
+            <path value="Practitioner.identifier.type.coding.system" />
+            <short value="Sistema da codificação do tipo do identificador do profissional" />
+            <definition
+                value="Sistema que identifica a codificação do tipo do identificador do profissional" />
+            <min value="1" />
+            <fixedUri value="http://terminology.hl7.org/CodeSystem/v2-0203" />
+        </element>
+        <element id="Practitioner.identifier:cns.type.coding.version">
+            <path value="Practitioner.identifier.type.coding.version" />
+            <short value="Versão da codificação do tipo do identificador do profissional" />
+        </element>
+        <element id="Practitioner.identifier:cns.type.coding.code">
+            <path value="Practitioner.identifier.type.coding.code" />
+            <short value="Código da codificação do tipo do identificador do profissional" />
+            <min value="1" />
+        </element>
+        <element id="Practitioner.identifier:cns.type.coding.display">
+            <path value="Practitioner.identifier.type.coding.display" />
+            <short value="Texto da codificação do tipo do identificador do profissional" />
+        </element>
+        <element id="Practitioner.identifier:cns.type.coding.userSelected">
+            <path value="Practitioner.identifier.type.coding.userSelected" />
+            <short
+                value="Seleção do usuário da codificação do tipo do identificador do profissional" />
+        </element>
+        <element id="Practitioner.identifier:cns.type.text">
+            <path value="Practitioner.identifier.type.text" />
+            <short value="Texto do tipo do identificador do profissional" />
+        </element>
+        <element id="Practitioner.identifier:cns.system">
+            <path value="Practitioner.identifier.system" />
+            <short value="Sistema do identificador do profissional" />
+            <definition value="Sistema que identifica o tipo do identificador do profissional" />
+            <min value="1" />
+            <fixedUri value="https://saude.gov.br/sid/cns" />
+        </element>
+        <element id="Practitioner.identifier:cns.value">
+            <path value="Practitioner.identifier.value" />
+            <short value="Valor do identificador do profissional" />
+            <min value="1" />
+        </element>
+        <element id="Practitioner.identifier:cns.period">
+            <path value="Practitioner.identifier.period" />
+            <short value="Período de uso do identificador do profissional" />
+            <definition
+                value="Período de tempo durante o qual o identificador do profissional foi utilizado" />
+        </element>
+        <element id="Practitioner.identifier:cns.assigner">
+            <path value="Practitioner.identifier.assigner" />
+            <short value="Entidade que atribuiu o identificador do profissional" />
+        </element>
+        <element id="Practitioner.identifier:cns.assigner.display">
+            <path value="Practitioner.identifier.assigner.display" />
+            <short value="Nome da entidade que atribuiu o identificador do profissional" />
+        </element>
+        <element id="Practitioner.identifier:cpf">
+            <path value="Practitioner.identifier" />
+            <sliceName value="cpf" />
+            <short value="Identificador do profissional" />
+            <max value="1" />
+            <constraint>
+                <key value="cpf-1" />
+                <severity value="error" />
+                <human value="O número de CPF informado é inválido." />
+                <expression value="value.matches('^(?!(\\d)\\1{10})\\d{11}$')" />
+            </constraint>
+        </element>
+        <element id="Practitioner.identifier:cpf.use">
+            <path value="Practitioner.identifier.use" />
+            <short value="Uso do identificador do profissional" />
+            <definition
+                value="usual: identificador usual do profissional. official: identificador oficial do profissional. temp: identificador temporário do profissional. secondary: identificador secundário do profissional." />
+        </element>
+        <element id="Practitioner.identifier:cpf.type">
+            <path value="Practitioner.identifier.type" />
+            <short value="Tipo do identificador do profissional" />
+            <definition value="Código que representa o tipo do identificador do profissional" />
+            <min value="1" />
+            <patternCodeableConcept>
+                <coding>
+                    <system value="http://terminology.hl7.org/CodeSystem/v2-0203" />
+                    <code value="TAX" />
+                </coding>
+            </patternCodeableConcept>
+            <binding>
+                <strength value="required" />
+                <valueSet value="http://terminology.hl7.org/ValueSet/v2-0203" />
+            </binding>
+        </element>
+        <element id="Practitioner.identifier:cpf.type.coding">
+            <path value="Practitioner.identifier.type.coding" />
+            <short value="Codificação do tipo do identificador do profissional" />
+            <min value="1" />
+            <max value="1" />
+        </element>
+        <element id="Practitioner.identifier:cpf.type.coding.system">
+            <path value="Practitioner.identifier.type.coding.system" />
+            <short value="Sistema da codificação do tipo do identificador do profissional" />
+            <min value="1" />
+            <fixedUri value="http://terminology.hl7.org/CodeSystem/v2-0203" />
+        </element>
+        <element id="Practitioner.identifier:cpf.type.coding.version">
+            <path value="Practitioner.identifier.type.coding.version" />
+            <short value="Versão da codificação do tipo do identificador do profissional" />
+        </element>
+        <element id="Practitioner.identifier:cpf.type.coding.code">
+            <path value="Practitioner.identifier.type.coding.code" />
+            <short value="Código da codificação do tipo do identificador do profissional" />
+            <min value="1" />
+        </element>
+        <element id="Practitioner.identifier:cpf.type.coding.display">
+            <path value="Practitioner.identifier.type.coding.display" />
+            <short value="Texto da codificação do tipo do identificador do profissional" />
+        </element>
+        <element id="Practitioner.identifier:cpf.type.coding.userSelected">
+            <path value="Practitioner.identifier.type.coding.userSelected" />
+            <short
+                value="Seleção do usuário da codificação do tipo do identificador do profissional" />
+        </element>
+        <element id="Practitioner.identifier:cpf.type.text">
+            <path value="Practitioner.identifier.type.text" />
+            <short value="Texto do tipo do identificador do profissional" />
+        </element>
+        <element id="Practitioner.identifier:cpf.system">
+            <path value="Practitioner.identifier.system" />
+            <short value="Sistema do identificador do profissional" />
+            <min value="1" />
+            <fixedUri value="https://saude.gov.br/sid/cpf" />
+        </element>
+        <element id="Practitioner.identifier:cpf.value">
+            <path value="Practitioner.identifier.value" />
+            <short value="Valor do identificador do profissional" />
+            <min value="1" />
+        </element>
+        <element id="Practitioner.identifier:cpf.period">
+            <path value="Practitioner.identifier.period" />
+            <short value="Período de uso do identificador do profissional" />
+        </element>
+        <element id="Practitioner.identifier:cpf.assigner">
+            <path value="Practitioner.identifier.assigner" />
+            <short value="Entidade que atribuiu o identificador do profissional" />
+        </element>
+        <element id="Practitioner.identifier:cpf.assigner.display">
+            <path value="Practitioner.identifier.assigner.display" />
+            <short value="Nome da entidade que atribuiu o identificador do profissional" />
+        </element>
+        <element id="Practitioner.identifier:crm">
+            <path value="Practitioner.identifier" />
+            <sliceName value="crm" />
+            <short value="Identificador do médico, pelo CRM" />
+            <definition
+                value="O CRM é um identificador único atribuído a cada médico registrado no Conselho Regional de Medicina (CRM) do estado onde ele exerce a sua atividade profissional. Esse número é utilizado para identificar e rastrear a formação e a prática médica de um profissional ao longo de sua carreira. O CRM é regulamentado pelo Conselho Federal de Medicina e é obrigatório para todos os médicos que exercem a profissão no Brasil, exceto médicos cadastrados no 'Programa Mais Médicos' que possuem RMS." />
+            <max value="1" />
+        </element>
+        <element id="Practitioner.identifier:crm.use">
+            <path value="Practitioner.identifier.use" />
+            <short value="Uso do identificador do médico" />
+            <definition
+                value="usual: identificador usual do médico. official: identificador oficial do médico. temp: identificador temporário do médico. secondary: identificador secundário do médico." />
+        </element>
+        <element id="Practitioner.identifier:crm.type">
+            <path value="Practitioner.identifier.type" />
+            <short value="Tipo do identificador do médico" />
+            <definition value="Código que representa o tipo do identificador do médico" />
+            <min value="1" />
+            <patternCodeableConcept>
+                <coding>
+                    <system value="http://terminology.hl7.org/CodeSystem/v2-0203" />
+                    <code value="MD" />
+                </coding>
+            </patternCodeableConcept>
+            <binding>
+                <strength value="required" />
+                <valueSet value="http://terminology.hl7.org/ValueSet/v2-0203" />
+            </binding>
+        </element>
+        <element id="Practitioner.identifier:crm.type.coding">
+            <path value="Practitioner.identifier.type.coding" />
+            <short value="Codificação do tipo do identificador do médico" />
+            <min value="1" />
+            <max value="1" />
+        </element>
+        <element id="Practitioner.identifier:crm.type.coding.system">
+            <path value="Practitioner.identifier.type.coding.system" />
+            <short value="Sistema da codificação do tipo do identificador do médico" />
+            <definition
+                value="Sistema que identifica a codificação do tipo do identificador do médico" />
+            <min value="1" />
+            <fixedUri value="http://terminology.hl7.org/CodeSystem/v2-0203" />
+        </element>
+        <element id="Practitioner.identifier:crm.type.coding.version">
+            <path value="Practitioner.identifier.type.coding.version" />
+            <short value="Versão da codificação do tipo do identificador do médico" />
+        </element>
+        <element id="Practitioner.identifier:crm.type.coding.code">
+            <path value="Practitioner.identifier.type.coding.code" />
+            <short value="Código da codificação do tipo do identificador do médico" />
+            <min value="1" />
+        </element>
+        <element id="Practitioner.identifier:crm.type.coding.display">
+            <path value="Practitioner.identifier.type.coding.display" />
+            <short value="Texto da codificação do tipo do identificador do médico" />
+        </element>
+        <element id="Practitioner.identifier:crm.type.coding.userSelected">
+            <path value="Practitioner.identifier.type.coding.userSelected" />
+            <short value="Seleção do usuário da codificação do tipo do identificador do médico" />
+        </element>
+        <element id="Practitioner.identifier:crm.type.text">
+            <path value="Practitioner.identifier.type.text" />
+            <short value="Texto do tipo do identificador do médico" />
+        </element>
+        <element id="Practitioner.identifier:crm.system">
+            <path value="Practitioner.identifier.system" />
+            <short value="Sistema do identificador do médico" />
+            <min value="1" />
+            <binding>
+                <strength value="required" />
+                <description value="Sistema do identificador do médico" />
+                <valueSet value="https://terminologia.saude.gov.br/fhir/ValueSet/BRCRM" />
+            </binding>
+        </element>
+        <element id="Practitioner.identifier:crm.value">
+            <path value="Practitioner.identifier.value" />
+            <short value="Valor do identificador do médico" />
+            <min value="1" />
+        </element>
+        <element id="Practitioner.identifier:crm.period">
+            <path value="Practitioner.identifier.period" />
+            <short value="Período de uso do identificador do médico" />
+        </element>
+        <element id="Practitioner.identifier:crm.assigner">
+            <path value="Practitioner.identifier.assigner" />
+            <short value="Entidade que atribuiu o identificador do médico" />
+        </element>
+        <element id="Practitioner.identifier:crm.assigner.display">
+            <path value="Practitioner.identifier.assigner.display" />
+            <short value="Nome da entidade que atribuiu o identificador do médico" />
+        </element>
+        <element id="Practitioner.identifier:rms">
+            <path value="Practitioner.identifier" />
+            <sliceName value="rms" />
+            <short value="Identificador do médico, pelo RMS" />
+            <definition
+                value="O Registro Único no Ministério da Saúde (RMS) trata-se de um registro específico para conceder permissão de trabalho a profissionais que ainda não preenchiam os critérios necessários para se registrarem no CRM, como a validação do diploma de medicina no Brasil. Esse registro é direcionado principalmente aos médicos intercambistas, independentemente de sua nacionalidade, que possuem registro profissional em medicina no exterior. O RMS foi estabelecido de forma emergencial como parte de um programa de provimento médico no Brasil, o Programa Mais Médicos, e limita a atuação do médico às atividades exclusivas do referido projeto." />
+            <max value="1" />
+        </element>
+        <element id="Practitioner.identifier:rms.use">
+            <path value="Practitioner.identifier.use" />
+            <short value="Uso do identificador do médico" />
+            <definition
+                value="usual: identificador usual do médico. official: identificador oficial do médico. temp: identificador temporário do médico. secondary: identificador secundário do médico." />
+        </element>
+        <element id="Practitioner.identifier:rms.type">
+            <path value="Practitioner.identifier.type" />
+            <short value="Tipo do identificador do médico" />
+            <definition value="Código que representa o tipo do identificador do médico" />
+            <min value="1" />
+            <patternCodeableConcept>
+                <coding>
+                    <system value="http://terminology.hl7.org/CodeSystem/v2-0203" />
+                    <code value="MRT" />
+                </coding>
+            </patternCodeableConcept>
+            <binding>
+                <strength value="required" />
+                <valueSet value="http://terminology.hl7.org/ValueSet/v2-0203" />
+            </binding>
+        </element>
+        <element id="Practitioner.identifier:rms.type.coding">
+            <path value="Practitioner.identifier.type.coding" />
+            <short value="Codificação do tipo do identificador do médico" />
+            <min value="1" />
+            <max value="1" />
+        </element>
+        <element id="Practitioner.identifier:rms.type.coding.system">
+            <path value="Practitioner.identifier.type.coding.system" />
+            <short value="Sistema da codificação do tipo do identificador do médico" />
+            <definition
+                value="Sistema que identifica a codificação do tipo do identificador do médico" />
+            <min value="1" />
+            <fixedUri value="http://terminology.hl7.org/CodeSystem/v2-0203" />
+        </element>
+        <element id="Practitioner.identifier:rms.type.coding.version">
+            <path value="Practitioner.identifier.type.coding.version" />
+            <short value="Versão da codificação do tipo do identificador do médico" />
+        </element>
+        <element id="Practitioner.identifier:rms.type.coding.code">
+            <path value="Practitioner.identifier.type.coding.code" />
+            <short value="Código da codificação do tipo do identificador do médico" />
+            <min value="1" />
+        </element>
+        <element id="Practitioner.identifier:rms.type.coding.display">
+            <path value="Practitioner.identifier.type.coding.display" />
+            <short value="Texto da codificação do tipo do identificador do médico" />
+        </element>
+        <element id="Practitioner.identifier:rms.type.coding.userSelected">
+            <path value="Practitioner.identifier.type.coding.userSelected" />
+            <short value="Seleção do usuário da codificação do tipo do identificador do médico" />
+        </element>
+        <element id="Practitioner.identifier:rms.type.text">
+            <path value="Practitioner.identifier.type.text" />
+            <short value="Texto do tipo do identificador do médico" />
+        </element>
+        <element id="Practitioner.identifier:rms.system">
+            <path value="Practitioner.identifier.system" />
+            <short value="Sistema do identificador do médico" />
+            <min value="1" />
+            <fixedUri value="https://saude.gov.br/sid/rms" />
+        </element>
+        <element id="Practitioner.identifier:rms.value">
+            <path value="Practitioner.identifier.value" />
+            <short value="Valor do identificador do médico" />
+            <min value="1" />
+        </element>
+        <element id="Practitioner.identifier:rms.period">
+            <path value="Practitioner.identifier.period" />
+            <short value="Período de uso do identificador do médico" />
+        </element>
+        <element id="Practitioner.identifier:rms.assigner">
+            <path value="Practitioner.identifier.assigner" />
+            <short value="Entidade que atribuiu o identificador do médico" />
+        </element>
+        <element id="Practitioner.identifier:rms.assigner.display">
+            <path value="Practitioner.identifier.assigner.display" />
+            <short value="Nome da entidade que atribuiu o identificador do médico" />
+        </element>
+        <element id="Practitioner.identifier:rqe">
+            <path value="Practitioner.identifier" />
+            <sliceName value="rqe" />
+            <max value="1" />
+        </element>
+        <element id="Practitioner.identifier:rqe.type">
+            <path value="Practitioner.identifier.type" />
+            <min value="1" />
+            <patternCodeableConcept>
+                <coding>
+                    <system value="http://terminology.hl7.org/CodeSystem/v2-0203" />
+                    <code value="DN" />
+                </coding>
+            </patternCodeableConcept>
+            <binding>
+                <strength value="required" />
+                <valueSet value="http://terminology.hl7.org/ValueSet/v2-0203" />
+            </binding>
+        </element>
+        <element id="Practitioner.identifier:rqe.type.coding">
+            <path value="Practitioner.identifier.type.coding" />
+            <min value="1" />
+            <max value="1" />
+        </element>
+        <element id="Practitioner.identifier:rqe.type.coding.system">
+            <path value="Practitioner.identifier.type.coding.system" />
+            <min value="1" />
+            <fixedUri value="http://terminology.hl7.org/CodeSystem/v2-0203" />
+        </element>
+        <element id="Practitioner.identifier:rqe.type.coding.code">
+            <path value="Practitioner.identifier.type.coding.code" />
+            <min value="1" />
+        </element>
+        <element id="Practitioner.identifier:rqe.system">
+            <path value="Practitioner.identifier.system" />
+            <min value="1" />
+            <fixedUri value="https://saude.gov.br/sid/rqe" />
+        </element>
+        <element id="Practitioner.identifier:rqe.value">
+            <path value="Practitioner.identifier.value" />
+            <min value="1" />
+        </element>
+        <element id="Practitioner.identifier:crf">
+            <path value="Practitioner.identifier" />
+            <sliceName value="crf" />
+            <short value="Identificador do farmacêutico" />
+            <max value="1" />
+        </element>
+        <element id="Practitioner.identifier:crf.use">
+            <path value="Practitioner.identifier.use" />
+            <short value="Uso do identificador do farmacêutico" />
+            <definition
+                value="usual: identificador usual do farmacêutico. official: identificador oficial do farmacêutico. temp: identificador temporário do farmacêutico. secondary: identificador secundário do farmacêutico." />
+        </element>
+        <element id="Practitioner.identifier:crf.type">
+            <path value="Practitioner.identifier.type" />
+            <short value="Tipo do identificador do farmacêutico" />
+            <definition value="Código que representa o tipo do identificador do farmacêutico" />
+            <min value="1" />
+            <patternCodeableConcept>
+                <coding>
+                    <system value="http://terminology.hl7.org/CodeSystem/v2-0203" />
+                    <code value="RPH" />
+                </coding>
+            </patternCodeableConcept>
+            <binding>
+                <strength value="required" />
+                <valueSet value="http://terminology.hl7.org/ValueSet/v2-0203" />
+            </binding>
+        </element>
+        <element id="Practitioner.identifier:crf.type.coding">
+            <path value="Practitioner.identifier.type.coding" />
+            <short value="Codificação do tipo do identificador do farmacêutico" />
+            <min value="1" />
+            <max value="1" />
+        </element>
+        <element id="Practitioner.identifier:crf.type.coding.system">
+            <path value="Practitioner.identifier.type.coding.system" />
+            <short value="Sistema da codificação do tipo do identificador do farmacêutico" />
+            <min value="1" />
+            <fixedUri value="http://terminology.hl7.org/CodeSystem/v2-0203" />
+        </element>
+        <element id="Practitioner.identifier:crf.type.coding.version">
+            <path value="Practitioner.identifier.type.coding.version" />
+            <short value="Versão da codificação do tipo do identificador do farmacêutico" />
+        </element>
+        <element id="Practitioner.identifier:crf.type.coding.code">
+            <path value="Practitioner.identifier.type.coding.code" />
+            <short value="Código da codificação do tipo do identificador do farmacêutico" />
+            <min value="1" />
+            <patternCode value="RPH" />
+        </element>
+        <element id="Practitioner.identifier:crf.type.coding.display">
+            <path value="Practitioner.identifier.type.coding.display" />
+            <short value="Texto da codificação do tipo do identificador do farmacêutico" />
+        </element>
+        <element id="Practitioner.identifier:crf.type.coding.userSelected">
+            <path value="Practitioner.identifier.type.coding.userSelected" />
+            <short
+                value="Seleção do usuário da codificação do tipo do identificador do farmacêutico" />
+        </element>
+        <element id="Practitioner.identifier:crf.type.text">
+            <path value="Practitioner.identifier.type.text" />
+            <short value="Texto do tipo do identificador do farmacêutico" />
+        </element>
+        <element id="Practitioner.identifier:crf.system">
+            <path value="Practitioner.identifier.system" />
+            <short value="Sistema do identificador do farmacêutico" />
+            <min value="1" />
+            <binding>
+                <strength value="required" />
+                <description value="Sistema do identificador do farmacêutico" />
+                <valueSet value="https://terminologia.saude.gov.br/fhir/ValueSet/BRCRF" />
+            </binding>
+        </element>
+        <element id="Practitioner.identifier:crf.value">
+            <path value="Practitioner.identifier.value" />
+            <short value="Valor do identificador do farmacêutico" />
+            <min value="1" />
+        </element>
+        <element id="Practitioner.identifier:crf.period">
+            <path value="Practitioner.identifier.period" />
+            <short value="Período de uso do identificador do farmacêutico" />
+        </element>
+        <element id="Practitioner.identifier:crf.assigner">
+            <path value="Practitioner.identifier.assigner" />
+            <short value="Entidade que atribuiu o identificador do farmacêutico" />
+        </element>
+        <element id="Practitioner.identifier:crf.assigner.display">
+            <path value="Practitioner.identifier.assigner.display" />
+            <short value="Nome da entidade que atribuiu o identificador do farmacêutico" />
+        </element>
+        <element id="Practitioner.identifier:cro">
+            <path value="Practitioner.identifier" />
+            <sliceName value="cro" />
+            <short value="Identificador do odontólogo" />
+            <max value="1" />
+        </element>
+        <element id="Practitioner.identifier:cro.use">
+            <path value="Practitioner.identifier.use" />
+            <short value="Uso do identificador do odontólogo" />
+            <definition
+                value="usual: identificador usual do odontólogo. official: identificador oficial do odontólogo. temp: identificador temporário do odontólogo. secondary: identificador secundário do odontólogo." />
+        </element>
+        <element id="Practitioner.identifier:cro.type">
+            <path value="Practitioner.identifier.type" />
+            <short value="Tipo do identificador do odontólogo" />
+            <definition value="Código que representa o tipo do identificador do odontólogo" />
+            <min value="1" />
+            <patternCodeableConcept>
+                <coding>
+                    <system value="http://terminology.hl7.org/CodeSystem/v2-0203" />
+                    <code value="DDS" />
+                </coding>
+            </patternCodeableConcept>
+            <binding>
+                <strength value="required" />
+                <valueSet value="http://terminology.hl7.org/ValueSet/v2-0203" />
+            </binding>
+        </element>
+        <element id="Practitioner.identifier:cro.type.coding">
+            <path value="Practitioner.identifier.type.coding" />
+            <short value="Codificação do tipo do identificador do odontólogo" />
+            <min value="1" />
+            <max value="1" />
+        </element>
+        <element id="Practitioner.identifier:cro.type.coding.system">
+            <path value="Practitioner.identifier.type.coding.system" />
+            <short value="Sistema da codificação do tipo do identificador do odontólogo" />
+            <min value="1" />
+            <fixedUri value="http://terminology.hl7.org/CodeSystem/v2-0203" />
+        </element>
+        <element id="Practitioner.identifier:cro.type.coding.version">
+            <path value="Practitioner.identifier.type.coding.version" />
+            <short value="Versão da codificação do tipo do identificador do odontólogo" />
+        </element>
+        <element id="Practitioner.identifier:cro.type.coding.code">
+            <path value="Practitioner.identifier.type.coding.code" />
+            <short value="Código da codificação do tipo do identificador do odontólogo" />
+            <min value="1" />
+            <patternCode value="DDS" />
+        </element>
+        <element id="Practitioner.identifier:cro.type.coding.display">
+            <path value="Practitioner.identifier.type.coding.display" />
+            <short value="Texto da codificação do tipo do identificador do odontólogo" />
+        </element>
+        <element id="Practitioner.identifier:cro.type.coding.userSelected">
+            <path value="Practitioner.identifier.type.coding.userSelected" />
+            <short value="Seleção do usuário da codificação do tipo do identificador do odontólogo" />
+        </element>
+        <element id="Practitioner.identifier:cro.type.text">
+            <path value="Practitioner.identifier.type.text" />
+            <short value="Texto do tipo do identificador do odontólogo" />
+        </element>
+        <element id="Practitioner.identifier:cro.system">
+            <path value="Practitioner.identifier.system" />
+            <short value="Sistema do identificador do odontólogo" />
+            <min value="1" />
+            <binding>
+                <strength value="required" />
+                <description value="Sistema do identificador do odontólogo" />
+                <valueSet value="https://terminologia.saude.gov.br/fhir/ValueSet/BRCRO" />
+            </binding>
+        </element>
+        <element id="Practitioner.identifier:cro.value">
+            <path value="Practitioner.identifier.value" />
+            <short value="Valor do identificador do odontólogo" />
+            <min value="1" />
+        </element>
+        <element id="Practitioner.identifier:cro.period">
+            <path value="Practitioner.identifier.period" />
+            <short value="Período de uso do identificador do odontólogo" />
+        </element>
+        <element id="Practitioner.identifier:cro.assigner">
+            <path value="Practitioner.identifier.assigner" />
+            <short value="Entidade que atribuiu o identificador do odontólogo" />
+        </element>
+        <element id="Practitioner.identifier:cro.assigner.display">
+            <path value="Practitioner.identifier.assigner.display" />
+            <short value="Nome da entidade que atribuiu o identificador do odontólogo" />
+        </element>
+        <element id="Practitioner.identifier:coren">
+            <path value="Practitioner.identifier" />
+            <sliceName value="coren" />
+            <short value="Identificador do enfermeiro" />
+            <max value="1" />
+        </element>
+        <element id="Practitioner.identifier:coren.use">
+            <path value="Practitioner.identifier.use" />
+            <short value="Uso do identificador do enfermeiro" />
+            <definition
+                value="usual: identificador usual do enfermeiro. official: identificador oficial do enfermeiro. temp: identificador temporário do enfermeiro. secondary: identificador secundário do enfermeiro." />
+        </element>
+        <element id="Practitioner.identifier:coren.type">
+            <path value="Practitioner.identifier.type" />
+            <short value="Tipo do identificador do enfermeiro" />
+            <definition value="Código que representa o tipo do identificador do enfermeiro" />
+            <min value="1" />
+            <patternCodeableConcept>
+                <coding>
+                    <system value="http://terminology.hl7.org/CodeSystem/v2-0203" />
+                    <code value="RN" />
+                </coding>
+            </patternCodeableConcept>
+            <binding>
+                <strength value="required" />
+                <valueSet value="http://terminology.hl7.org/ValueSet/v2-0203" />
+            </binding>
+        </element>
+        <element id="Practitioner.identifier:coren.type.coding">
+            <path value="Practitioner.identifier.type.coding" />
+            <short value="Codificação do tipo do identificador do enfermeiro" />
+            <min value="1" />
+            <max value="1" />
+        </element>
+        <element id="Practitioner.identifier:coren.type.coding.id">
+            <path value="Practitioner.identifier.type.coding.id" />
+            <short value="Id lógico da codificação do tipo do identificador do enfermeiro" />
+        </element>
+        <element id="Practitioner.identifier:coren.type.coding.extension">
+            <path value="Practitioner.identifier.type.coding.extension" />
+            <short value="Extensões da codificação do tipo do identificador do enfermeiro" />
+        </element>
+        <element id="Practitioner.identifier:coren.type.coding.system">
+            <path value="Practitioner.identifier.type.coding.system" />
+            <short value="Sistema da codificação do tipo do identificador do enfermeiro" />
+            <min value="1" />
+        </element>
+        <element id="Practitioner.identifier:coren.type.coding.version">
+            <path value="Practitioner.identifier.type.coding.version" />
+            <short value="Versão da codificação do tipo do identificador do enfermeiro" />
+        </element>
+        <element id="Practitioner.identifier:coren.type.coding.code">
+            <path value="Practitioner.identifier.type.coding.code" />
+            <short value="Código da codificação do tipo do identificador do enfermeiro" />
+            <min value="1" />
+            <patternCode value="RN" />
+        </element>
+        <element id="Practitioner.identifier:coren.type.coding.display">
+            <path value="Practitioner.identifier.type.coding.display" />
+            <short value="Texto da codificação do tipo do identificador do enfermeiro" />
+        </element>
+        <element id="Practitioner.identifier:coren.type.coding.userSelected">
+            <path value="Practitioner.identifier.type.coding.userSelected" />
+            <short value="Seleção do usuário da codificação do tipo do identificador do enfermeiro" />
+        </element>
+        <element id="Practitioner.identifier:coren.type.text">
+            <path value="Practitioner.identifier.type.text" />
+            <short value="Texto do tipo do identificador do enfermeiro" />
+        </element>
+        <element id="Practitioner.identifier:coren.system">
+            <path value="Practitioner.identifier.system" />
+            <short value="Sistema do identificador do enfermeiro" />
+            <min value="1" />
+            <binding>
+                <strength value="required" />
+                <description value="Sistema do identificador do enfermeiro" />
+                <valueSet value="https://terminologia.saude.gov.br/fhir/ValueSet/BRCOREN" />
+            </binding>
+        </element>
+        <element id="Practitioner.identifier:coren.value">
+            <path value="Practitioner.identifier.value" />
+            <short value="Valor do identificador do enfermeiro" />
+            <min value="1" />
+        </element>
+        <element id="Practitioner.identifier:coren.period">
+            <path value="Practitioner.identifier.period" />
+            <short value="Período de uso do identificador do enfermeiro" />
+        </element>
+        <element id="Practitioner.identifier:coren.assigner">
+            <path value="Practitioner.identifier.assigner" />
+            <short value="Entidade que atribuiu o identificador do enfermeiro" />
+        </element>
+        <element id="Practitioner.identifier:coren.assigner.display">
+            <path value="Practitioner.identifier.assigner.display" />
+        </element>
+        <element id="Practitioner.identifier:identificadorOutrosProfissionais">
+            <path value="Practitioner.identifier" />
+            <sliceName value="identificadorOutrosProfissionais" />
+            <short value="Identificador de outros profissionais" />
+            <max value="1" />
+        </element>
+        <element id="Practitioner.identifier:identificadorOutrosProfissionais.use">
+            <path value="Practitioner.identifier.use" />
+            <short value="Uso do identificador de outros profissionais" />
+            <definition
+                value="usual: identificador usual de outros profissionais. official: identificador oficial de outros profissionais. temp: identificador temporário de outros profissionais. secondary: identificador secundário de outros profissionais." />
+        </element>
+        <element id="Practitioner.identifier:identificadorOutrosProfissionais.type">
+            <path value="Practitioner.identifier.type" />
+            <short value="Tipo do identificador de outros profissionais" />
+            <definition
+                value="Código que representa o tipo do identificador de outros profissionais" />
+            <min value="1" />
+            <patternCodeableConcept>
+                <coding>
+                    <system value="http://terminology.hl7.org/CodeSystem/v2-0203" />
+                    <code value="LN" />
+                </coding>
+            </patternCodeableConcept>
+            <binding>
+                <strength value="required" />
+                <valueSet value="http://terminology.hl7.org/ValueSet/v2-0203" />
+            </binding>
+        </element>
+        <element id="Practitioner.identifier:identificadorOutrosProfissionais.type.coding">
+            <path value="Practitioner.identifier.type.coding" />
+            <short value="Codificação do tipo do identificador de outros profissionais" />
+            <min value="1" />
+            <max value="1" />
+        </element>
+        <element id="Practitioner.identifier:identificadorOutrosProfissionais.type.coding.system">
+            <path value="Practitioner.identifier.type.coding.system" />
+            <short value="Sistema da codificação do tipo do identificador de outros profissionais" />
+            <min value="1" />
+            <fixedUri value="http://terminology.hl7.org/CodeSystem/v2-0203" />
+        </element>
+        <element id="Practitioner.identifier:identificadorOutrosProfissionais.type.coding.version">
+            <path value="Practitioner.identifier.type.coding.version" />
+            <short value="Versão da codificação do tipo do identificador de outros profissionais" />
+        </element>
+        <element id="Practitioner.identifier:identificadorOutrosProfissionais.type.coding.code">
+            <path value="Practitioner.identifier.type.coding.code" />
+            <short value="Código da codificação do tipo do identificador de outros profissionais" />
+            <min value="1" />
+            <patternCode value="LN" />
+        </element>
+        <element id="Practitioner.identifier:identificadorOutrosProfissionais.type.coding.display">
+            <path value="Practitioner.identifier.type.coding.display" />
+            <short value="Texto da codificação do tipo do identificador de outros profissionais" />
+        </element>
+        <element
+            id="Practitioner.identifier:identificadorOutrosProfissionais.type.coding.userSelected">
+            <path value="Practitioner.identifier.type.coding.userSelected" />
+            <short
+                value="Seleção do usuário da codificação do tipo do identificador de outros profissionais" />
+        </element>
+        <element id="Practitioner.identifier:identificadorOutrosProfissionais.type.text">
+            <path value="Practitioner.identifier.type.text" />
+            <short value="Texto do tipo do identificador de outros profissionais" />
+        </element>
+        <element id="Practitioner.identifier:identificadorOutrosProfissionais.system">
+            <path value="Practitioner.identifier.system" />
+            <short value="Sistema do identificador de outros profissionais" />
+            <min value="1" />
+            <binding>
+                <strength value="required" />
+                <description value="Sistema do identificador de outros profissionais" />
+                <valueSet
+                    value="https://terminologia.saude.gov.br/fhir/ValueSet/BROutrosProfissionais" />
+            </binding>
+        </element>
+        <element id="Practitioner.identifier:identificadorOutrosProfissionais.value">
+            <path value="Practitioner.identifier.value" />
+            <short value="Valor do identificador de outros profissionais" />
+            <min value="1" />
+        </element>
+        <element id="Practitioner.identifier:identificadorOutrosProfissionais.period">
+            <path value="Practitioner.identifier.period" />
+            <short value="Período de uso do identificador de outros profissionais" />
+        </element>
+        <element id="Practitioner.identifier:identificadorOutrosProfissionais.assigner">
+            <path value="Practitioner.identifier.assigner" />
+            <short value="Entidade que atribuiu o identificador de outros profissionais" />
+        </element>
+        <element id="Practitioner.identifier:identificadorOutrosProfissionais.assigner.display">
+            <path value="Practitioner.identifier.assigner.display" />
+            <short value="Nome da entidade que atribuiu o identificador de outros profissionais" />
+        </element>
+        <element id="Practitioner.active">
+            <path value="Practitioner.active" />
+            <short value="Indica se o registro deste profissional está ativo" />
+            <min value="1" />
+            <mustSupport value="true" />
+        </element>
+        <element id="Practitioner.name">
+            <path value="Practitioner.name" />
+            <short value="Nome do profissional" />
+            <definition value="Nome(s) associado(s) ao profissional." />
+        </element>
+        <element id="Practitioner.name.use">
+            <path value="Practitioner.name.use" />
+            <short value="Usos do nome do profissional" />
+            <definition
+                value="official: nome oficial atual, conforme registrado na certidão de registro civil mais atual do profissional. maiden: nome oficial de solteiro(a), quando houve uma alteração de nome decorrente de uma união de qualquer tipo. old: nome oficial anterior, quando houve uma alteração de nome em uma certidão de registro civil ou decisão judicial decorrente de qualquer outra situação que não seja uma união. usual: nome social. temp: nome temporário, como aqueles utilizados em programas de proteção a testemunhas. anonymous: uso exclusivo para anonimização de registros de profissionais." />
+        </element>
+        <element id="Practitioner.name.text">
+            <path value="Practitioner.name.text" />
+            <short value="Texto do nome do profissional" />
+            <definition
+                value="Nome completo do profissional, composto pelo nome próprio, que pode ser mais de um quando trata-se de um nome composto, pelo sobrenome e pelo sufixo (Filho, Neto, Júnior etc.) quando aplicável." />
+        </element>
+        <element id="Practitioner.name.family">
+            <path value="Practitioner.name.family" />
+            <short value="Sobrenome" />
+            <definition
+                value="O(s) sobrenome(s) do indivíduo, quando é possível coletar esta informação desagregada." />
+        </element>
+        <element id="Practitioner.name.given">
+            <path value="Practitioner.name.given" />
+            <short value="Nome próprio" />
+            <definition
+                value="O(s) nome(s) próprio(s) do indivíduo, quando é possível coletar esta informação desagregada." />
+        </element>
+        <element id="Practitioner.name.prefix">
+            <path value="Practitioner.name.prefix" />
+            <short value="Prefixo do nome" />
+            <definition
+                value="Prefixo do nome do indivíduo, quando é possível coletar esta informação desagregada." />
+        </element>
+        <element id="Practitioner.name.suffix">
+            <path value="Practitioner.name.suffix" />
+            <short value="Sufixo do nome" />
+            <definition
+                value="Sufixo do nome do indivíduo, quando é possível coletar esta informação desagregada." />
+        </element>
+        <element id="Practitioner.name.period">
+            <path value="Practitioner.name.period" />
+            <short value="Período de uso do nome" />
+            <definition value="Período de tempo durante o qual o nome foi utilizado pelo indivíduo." />
+        </element>
+        <element id="Practitioner.telecom">
+            <path value="Practitioner.telecom" />
+            <short value="Contatos do profissional" />
+            <definition
+                value="Informações do(s) meio(s) de contato com o profissional. Não devem ser informados meios de contato pessoais, apenas profissionais." />
+        </element>
+        <element id="Practitioner.address">
+            <path value="Practitioner.address" />
+            <short value="Endereços do profissional" />
+            <definition
+                value="Dados do(s) endereço(s) onde o profissional pode ser localizado. Não devem ser informados endereços pessoais, apenas profissionais." />
+        </element>
+        <element id="Practitioner.gender">
+            <path value="Practitioner.gender" />
+            <short value="Sexo" />
+            <definition value="male: masculino. female: feminino. unknown: ignorado." />
+        </element>
+        <element id="Practitioner.birthDate">
+            <path value="Practitioner.birthDate" />
+            <short value="Data de nascimento" />
+            <definition value="Data de nascimento do profissional." />
+        </element>
+        <element id="Practitioner.photo">
+            <path value="Practitioner.photo" />
+            <short value="Fotografia do profissional" />
+        </element>
+        <element id="Practitioner.qualification">
+            <path value="Practitioner.qualification" />
+            <short value="Qualificações do profissional" />
+            <definition
+                value="A(s) qualificação(ões), conforme a formação, certificações ou acreditações que o profissional possui." />
+        </element>
+        <element id="Practitioner.qualification.identifier">
+            <path value="Practitioner.qualification.identifier" />
+            <short value="Identificador da qualificação do profissional" />
+        </element>
+        <element id="Practitioner.qualification.code">
+            <path value="Practitioner.qualification.code" />
+            <short value="Código da qualificação do profissional" />
+        </element>
+        <element id="Practitioner.qualification.code.coding">
+            <path value="Practitioner.qualification.code.coding" />
+            <short value="Codificação da qualificação do profissional" />
+        </element>
+        <element id="Practitioner.qualification.code.coding.system">
+            <path value="Practitioner.qualification.code.coding.system" />
+            <short value="Sistema de codificação da qualificação do profissional" />
+        </element>
+        <element id="Practitioner.qualification.code.coding.version">
+            <path value="Practitioner.qualification.code.coding.version" />
+            <short value="Versão do sistema de codificação da qualificação do profissional" />
+        </element>
+        <element id="Practitioner.qualification.code.coding.code">
+            <path value="Practitioner.qualification.code.coding.code" />
+            <short value="Código da qualificação do profissional" />
+        </element>
+        <element id="Practitioner.qualification.period">
+            <path value="Practitioner.qualification.period" />
+            <short value="Período de validade da qualificação do profissional" />
+        </element>
+        <element id="Practitioner.qualification.issuer">
+            <path value="Practitioner.qualification.issuer" />
+            <short value="Emissor da qualificação do profissional" />
+        </element>
+        <element id="Practitioner.communication">
+            <path value="Practitioner.communication" />
+            <short value="Idiomas que o profissional domina" />
+        </element>
+    </differential>
+</StructureDefinition>

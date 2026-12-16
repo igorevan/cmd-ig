@@ -1,0 +1,3 @@
+== Suppressed Messages ==
+
+# Relacionado às documentações dentro do IG

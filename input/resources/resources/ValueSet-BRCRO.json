@@ -1,0 +1,172 @@
+{
+  "resourceType": "ValueSet",
+  "id": "BRCRO",
+  "language": "pt-BR",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/StructureDefinition/shareablevalueset"]
+  },
+  "url": "https://terminologia.saude.gov.br/fhir/ValueSet/BRCRO",
+  "version": "0.1.5",
+  "name": "BRCRO",
+  "title": "Conselhos regionais de Odontologia do Brasil",
+  "status": "active",
+  "experimental": false,
+  "date": "2023-07-18T13:52:24+00:00",
+  "publisher": "Ministério do Saúde do Brasil",
+  "contact": [
+    {
+      "name": "Ministério do Saúde do Brasil",
+      "telecom": [
+        {
+          "system": "url",
+          "value": "https://gov.br/saude"
+        },
+        {
+          "system": "email",
+          "value": "contato@gointerop.com"
+        }
+      ]
+    },
+    {
+      "name": "Italo Macedo",
+      "telecom": [
+        {
+          "system": "email",
+          "value": "italo@gointerop.com",
+          "use": "work"
+        }
+      ]
+    }
+  ],
+  "description": "Conjunto de todos os conselhos regionais de farmácia do Brasil",
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "system": "urn:iso:std:iso:3166",
+          "code": "BR",
+          "display": "Brazil"
+        }
+      ]
+    }
+  ],
+  "purpose": "O propósito deste conjunto é agrupar todos os conselhos regionais de farmácia para fins de validação do identificador profissional do odontólogo",
+  "copyright": "CC-1.0",
+  "compose": {
+    "include": [
+      {
+        "system": "https://terminologia.saude.gov.br/fhir/CodeSystem/BRConselhoProfissional",
+        "concept": [
+          {
+            "code": "https://saude.gov.br/sid/cro-ac",
+            "display": "CRO-AC"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-al",
+            "display": "CRO-AL"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-am",
+            "display": "CRO-AM"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-ap",
+            "display": "CRO-AP"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-ba",
+            "display": "CRO-BA"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-ce",
+            "display": "CRO-CE"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-df",
+            "display": "CRO-DF"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-es",
+            "display": "CRO-ES"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-go",
+            "display": "CRO-GO"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-ma",
+            "display": "CRO-MA"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-mg",
+            "display": "CRO-MG"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-ms",
+            "display": "CRO-MS"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-mt",
+            "display": "CRO-MT"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-pa",
+            "display": "CRO-PA"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-pb",
+            "display": "CRO-PB"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-pe",
+            "display": "CRO-PE"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-pi",
+            "display": "CRO-PI"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-pr",
+            "display": "CRO-PR"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-rj",
+            "display": "CRO-RJ"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-rn",
+            "display": "CRO-RN"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-ro",
+            "display": "CRO-RO"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-rr",
+            "display": "CRO-RR"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-rs",
+            "display": "CRO-RS"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-sc",
+            "display": "CRO-SC"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-se",
+            "display": "CRO-SE"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-sp",
+            "display": "CRO-SP"
+          },
+          {
+            "code": "https://saude.gov.br/sid/cro-to",
+            "display": "CRO-TO"
+          }
+        ]
+      }
+    ]
+  }
+}

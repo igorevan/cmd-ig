@@ -1,0 +1,405 @@
+<div xmlns="http://www.w3.org/1999/xhtml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://hl7.org/fhir ../../input-cache/schemas/R4/fhir-single.xsd">
+  <!-- The spaces between the open and close "a" tag are mandatory.  (Cuz HTML renderers are dumb...) -->
+
+  <!-- <a name="publico"> </a>
+  <h3>Público Alvo</h3>
+  <p>O público-alvo do guia do Registro Eletrônico de Prescrição
+    de Medicamentos (REPM) são os gestores e profissionais ligados aos Estados, Municípios, Distrito Federal,
+    estabelecimentos de saúde e empresas privadas que desenvolvem e fornecem soluções e softwares na área da saúde. Eles
+    são responsáveis por implementar e operar sistemas de interoperabilidade com a RNDS.</p>
+  <p>Este grupo engloba:</p>
+
+  <ul>
+    <li><b>Gestores de estabelecimentos de saúde</b>, que precisam entender os processos de credenciamento e acesso aos
+      serviços da RNDS.</li>
+    <li><b>Desenvolvedores de software e integradores</b>, que necessitam das orientações técnicas para garantir a
+      conformidade
+      dos sistemas.</li>
+    <li><b>Profissionais de saúde e técnicos envolvidos</b> na transmissão e recepção de informações de prescrição de
+      medicamentos.</li>
+  </ul>
+
+  <a name="objetivo"> </a>
+  <h3>Objetivo</h3>
+  <p>O objetivo desse guia é de orientá-los sobre as especificações técnicas, requisitos de segurança, fluxos de
+    integração e interoperabilidade para o envio e gestão do Registro Eletrônico de Prescrição de
+    Medicamentos (REPM) na plataforma RNDS, promovendo maior qualidade e eficiência na área da saúde.</p>
+
+  <a name="marcos"> </a>
+  <h3>Marcos Legais</h3>
+  <p>A <a href="https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt6100_18_12_2024.html">Portaria
+      GM/MS Nº 6.100, de 17 de dezembro de 2024</a>, institui os modelos de informação de Registro Eletrônico da
+    Prescrição de Medicamentos (REPM) e de Registro Eletrônico de Dispensação ou Fornecimento de Medicamentos (REDFM) no
+    âmbito da Rede Nacional de Dados em Saúde (RNDS).</p>
+
+  <a name="mi"> </a>
+  <h3>Modelo de Informação</h3>
+  <p>
+    O modelo de informação é uma representação conceitual e canônica, onde os elementos referentes a
+    um documento específico são modelados em seções e blocos de dados, com seus respectivos tipos
+    de dados a serem informados. Também são apresentadas as referências para o uso de recursos
+    terminológicos, da seguinte maneira:
+  </p>
+
+  <ul>
+    <li>
+      <b>Nível</b>: indica a relação de dependência do elemento aos demais. Um número maior
+      significa que aquele item depende ou está subordinado ao de número menor e anterior
+      a ele no modelo. Assim, um elemento de nível 2 é subitem de um elemento de nível 1,
+      um de nível 3 é subitem de um de nível 2 e assim sucessivamente;
+    </li>
+    <li>
+      <b>Seção/Item</b>: nome do bloco (seção) ou da informação a ser enviada;
+    </li>
+    <li>
+      <b>Tipo de dado</b>: descreve o tipo de dado a ser preenchido, ou seja, a forma de representar
+      o elemento;
+    </li>
+    <li>
+      <p><b>Ocorrência</b>: descreve o número mínimo e máximo de vezes que o elemento deve/pode
+        ocorrer. Demonstra a obrigatoriedade e a quantidade de ocorrências do elemento:</p>
+      <pre><code>
+          <b>[0..1]</b> - O elemento é opcional e, se ocorrer, aparece uma vez
+          <b>[1..1]</b> - O elemento é obrigatório e deve estar presente uma única vez
+          <b>[0..*]</b> - O elemento é opcional e pode ocorrer várias vezes
+          <b>[1..*]</b> - O elemento é obrigatório e pode ocorrer várias vezes</code>
+        </pre>
+    </li>
+    <li>
+      <b>Conceito/Observações</b>: conceitua ou esclarece a forma de utilizar o elemento;
+    </li>
+    <li>
+      <b>Mapeamento Computacional - FHIR</b>: relaciona o atributo do Modelo Informacional com o
+      Modelo Computacional no padrão HL7 FHIR.
+    </li>
+  </ul>
+
+  <a name="blocos"> </a>
+  <h3>Blocos do Modelo de Informação</h3>
+
+  <p>
+    Segue abaixo o modelo de informação para o REPM:
+  </p>
+
+  <table class="grid">
+    <thead>
+      <tr style="background-color: #538ce9;">
+        <th scope="col">Nível</th>
+        <th scope="col">Seção/Item</th>
+        <th scope="col">Tipo de Dados</th>
+        <th scope="col">Ocorrência</th>
+        <th scope="col">Conceito/Observações</th>
+        <th scope="col">Mapeamento Computacional - FHIR</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="section" style="background-color: #4dbf4d;">
+        <td>1</td>
+        <td>Identificação da Prescrição</td>
+        <td>SECTION</td>
+        <td>1..1</td>
+        <td>Bloco de informações de identificação do registro enviado à RNDS</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Identificação da Prescrição no Sistema de Origem</td>
+        <td>II</td>
+        <td>1..1</td>
+        <td>Id no sistema de origem.</td>
+        <td>
+          <code>Bundle.identifier.value</code><br />
+          <code>MedicationRequest.groupIdentifier.value</code>
+        </td>
+      </tr>
+      <tr class="section" style="background-color: #4dbf4d;">
+        <td>1</td>
+        <td>Identificação do Indivíduo da Prescrição</td>
+        <td>SECTION</td>
+        <td>1..1</td>
+        <td>Bloco de informações referentes ao indivíduo ao qual o medicamento foi prescrito e seu respectivo
+          responsável</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Documento de Identificação do Indivíduo</td>
+        <td>II</td>
+        <td>1..1</td>
+        <td>
+          Identificação unívoca do usuário das ações e serviços de saúde, mediante número único válido em todo o
+          território nacional, sendo:
+          <ul>
+            <li>Cartão Nacional de Saúde (CNS)</li>
+            <li>Cadastro de Pessoa Física (CPF)</li>
+          </ul>
+        </td>
+        <td>
+          <code>Composition.subject.identifier.value</code><br />
+          <code>MedicationRequest.subject.identifier.value</code><br />
+          <code>Condition.subject.identifier.value</code>
+        </td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Documento de Identificação do Responsável pelo Indivíduo</td>
+        <td>II</td>
+        <td>0..1</td>
+        <td>
+          Identificação do responsável pelo usuário das ações e serviços de saúde, quando exigido por legislação,
+          mediante número único válido em todo o território nacional, sendo:
+          <ul>
+            <li>Cartão Nacional de Saúde (CNS)</li>
+            <li>Cadastro de Pessoa Física (CPF)</li>
+          </ul>
+        </td>
+        <td><code>MedicationRequest.supportingInformation.identifier.value</code></td>
+      </tr>
+      <tr class="section" style="background-color: #4dbf4d;">
+        <td>1</td>
+        <td>Motivo de a Prescrição ser realizada</td>
+        <td>SECTION</td>
+        <td>1..1</td>
+        <td>Bloco de informações referentes ao motivo de a prescrição ser realizada</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Entrada de Motivo da Prescrição</td>
+        <td>N/A</td>
+        <td>1..*</td>
+        <td>N/A</td>
+        <td><code>Composition.section.entry</code></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Motivo da Prescrição</td>
+        <td>CD</td>
+        <td>1..1</td>
+        <td>
+          Conforme:
+          <ul>
+            <li>Classificação Internacional de Doenças - CID</li>
+            <li>Classificação Internacional de Atenção Primária - CIAP</li>
+          </ul>
+        </td>
+        <td><code>Condition.code.coding.code</code></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Terminologia</td>
+        <td>URI</td>
+        <td>1..1</td>
+        <td>Terminologia do Motivo de a Prescrição ser realizada.</td>
+        <td><code>Condition.code.coding.system</code></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Versão da Terminologia</td>
+        <td>ST</td>
+        <td>0..1</td>
+        <td>Versão da Terminologia do Motivo de a Prescrição ser realizada.</td>
+        <td><code>Condition.code.coding.version</code></td>
+      </tr>
+      <tr class="section" style="background-color: #4dbf4d;">
+        <td>1</td>
+        <td>Detalhes da Prescrição de Medicamento</td>
+        <td>SECTION</td>
+        <td>1..1</td>
+        <td>Bloco de informações referentes ao profissional prescritor e estabelecimento de saúde</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Inscrição no Cadastro Nacional de Estabelecimento de Saúde (CNES)</td>
+        <td>II</td>
+        <td>1..1</td>
+        <td>
+          Identificação unívoca do estabelecimento prescritor, mediante número único válido em todo o território
+          nacional, sendo:
+          <ul>
+            <li>Cadastro Nacional de Estabelecimentos de Saúde (CNES)</li>
+          </ul>
+        </td>
+        <td><code>Organization.identifier.value</code></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Data e Hora de Emissão da Prescrição</td>
+        <td>TS</td>
+        <td>1..1</td>
+        <td>
+          Data e hora em que a prescrição de medicamento foi emitida, conforme ISO 8601.<br />
+          Ex.: <code>2026-07-21T14:50:50-03:00</code>
+        </td>
+        <td><code>MedicationRequest.authoredOn</code></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Profissional Responsável pela Prescrição</td>
+        <td>CONTAINER</td>
+        <td>1..1</td>
+        <td>N/A</td>
+        <td><code>MedicationRequest.requester.reference</code></td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Documento de Identificação do Profissional</td>
+        <td>II</td>
+        <td>1..1</td>
+        <td>
+          Identificação unívoca do profissional prescritor, mediante número único válido em todo o território nacional,
+          sendo:
+          <ul>
+            <li>Cartão Nacional de Saúde (CNS)</li>
+            <li>Cadastro de Pessoa Física (CPF)</li>
+          </ul>
+        </td>
+        <td>
+          <code>Practitioner.identifier:cpf.value</code><br />
+          <code>Practitioner.identifier:cns.value</code>
+        </td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Sigla do Conselho Profissional ou RMS</td>
+        <td>CD</td>
+        <td>1..1</td>
+        <td>Indica a entidade de conselho profissional do prescritor.</td>
+        <td><code>Practitioner.identifier.system</code></td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Unidade Federativa do Conselho Profissional ou RMS</td>
+        <td>CD</td>
+        <td>1..1</td>
+        <td>Sigla da Unidade Federativa onde o profissional possui registro.</td>
+        <td><code>Practitioner.identifier.system</code></td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Número do Conselho Profissional ou RMS</td>
+        <td>ST</td>
+        <td>1..1</td>
+        <td>Número do Conselho do profissional prescritor ou Registro Único do Ministério da Saúde para médico
+          intercambista participante do Projeto Mais Médicos para o Brasil.</td>
+        <td><code>Practitioner.identifier.value</code></td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Número do Registro de Qualificação de Especialista (RQE)</td>
+        <td>ST</td>
+        <td>0..1</td>
+        <td>Número do Registro de Qualificação de Especialista emitido pelo respectivo conselho.</td>
+        <td><code>Practitioner.identifier.value</code></td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Especialidade do Profissional</td>
+        <td>CD</td>
+        <td>1..1</td>
+        <td>Atividade desempenhada pelo profissional que realizou a emissão da prescrição, de acordo com a Classificação
+          Brasileira de Ocupações - CBO.</td>
+        <td><code>PractitionerRole.code.coding.code</code></td>
+      </tr>
+      <tr class="section" style="background-color: #4dbf4d;">
+        <td>1</td>
+        <td>Medicamentos Prescritos</td>
+        <td>SECTION</td>
+        <td>1..1</td>
+        <td>Bloco de informações referentes ao medicamento prescrito e como deve ser consumido e/ou administrado</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Entrada de Medicamentos Prescritos</td>
+        <td>N/A</td>
+        <td>1..*</td>
+        <td>N/A</td>
+        <td><code>Composition.section.entry</code></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Número da Receita</td>
+        <td>II</td>
+        <td>0..1</td>
+        <td>Número da receita emitido no Sistema Nacional de Controle de Receituários - SNCR.</td>
+        <td><code>MedicationRequest.identifier:sncrNumber.value</code></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Medicamento Prescrito</td>
+        <td>CD</td>
+        <td>1..1</td>
+        <td>Código do medicamento conforme Ontologia Brasileira de Medicamento - OBM.</td>
+        <td><code>Medication.code.coding.code</code></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Terminologia do Medicamento</td>
+        <td>URI</td>
+        <td>1..1</td>
+        <td>Terminologia do Medicamento Prescrito.</td>
+        <td><code>Medication.code.coding.system</code></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Versão da Terminologia</td>
+        <td>ST</td>
+        <td>0..1</td>
+        <td>Versão da Terminologia do Medicamento Prescrito.</td>
+        <td><code>Medication.code.coding.version</code></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Quantidade da Dose do Medicamento</td>
+        <td>PQ</td>
+        <td>1..1</td>
+        <td>Quantidade da unidade de consumo do medicamento prescrito a cada dose.</td>
+        <td><code>MedicationRequest.dosageInstruction.doseAndRate.doseQuantity</code></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Duração do Tratamento Medicamentoso</td>
+        <td>PQ</td>
+        <td>1..1</td>
+        <td>Duração do tratamento medicamentoso.</td>
+        <td><code>MedicationRequest.dosageInstruction.timing.repeat</code></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Frequência de Uso do Medicamento</td>
+        <td>PQ</td>
+        <td>1..1</td>
+        <td>Frequência de uso do medicamento prescrito.</td>
+        <td><code>MedicationRequest.dosageInstruction.timing.repeat.frequency</code></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Instruções ou Orientações</td>
+        <td>ST</td>
+        <td>0..1</td>
+        <td>Instruções e orientações referentes ao uso do medicamento prescrito, quando necessário.</td>
+        <td><code>MedicationRequest.dosageInstruction.additionalInstruction</code></td>
+      </tr>
+      <tr class="section" style="background-color: #4dbf4d;">
+        <td>1</td>
+        <td>Assinatura Eletrônica</td>
+        <td>SECTION</td>
+        <td>1..1</td>
+        <td>N/A</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Assinatura Eletrônica do Profissional Responsável pela Prescrição</td>
+        <td>ED</td>
+        <td>1..1</td>
+        <td>Assinatura eletrônica conforme regras definidas pelo DATASUS.</td>
+        <td><code>Bundle.signature</code></td>
+      </tr>
+    </tbody>
+  </table> -->
+
+</div>

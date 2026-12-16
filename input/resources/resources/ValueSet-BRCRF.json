@@ -1,0 +1,172 @@
+{
+  "resourceType": "ValueSet",
+  "id": "BRCRF",
+  "language": "pt-BR",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/StructureDefinition/shareablevalueset"]
+  },
+  "url": "https://terminologia.saude.gov.br/fhir/ValueSet/BRCRF",
+  "version": "0.1.5",
+  "name": "BRCRF",
+  "title": "Conselhos regionais de Farmácia do Brasil",
+  "status": "active",
+  "experimental": false,
+  "date": "2023-07-18T13:52:24+00:00",
+  "publisher": "Ministério do Saúde do Brasil",
+  "contact": [
+    {
+      "name": "Ministério do Saúde do Brasil",
+      "telecom": [
+        {
+          "system": "url",
+          "value": "https://gov.br/saude"
+        },
+        {
+          "system": "email",
+          "value": "contato@gointerop.com"
+        }
+      ]
+    },
+    {
+      "name": "Italo Macedo",
+      "telecom": [
+        {
+          "system": "email",
+          "value": "italo@gointerop.com",
+          "use": "work"
+        }
+      ]
+    }
+  ],
+  "description": "Conjunto de todos os conselhos regionais de farmácia do Brasil",
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "system": "urn:iso:std:iso:3166",
+          "code": "BR",
+          "display": "Brazil"
+        }
+      ]
+    }
+  ],
+  "purpose": "O propósito deste conjunto é agrupar todos os conselhos regionais de farmácia para fins de validação do identificador profissional do farmacêutico",
+  "copyright": "CC-1.0",
+  "compose": {
+    "include": [
+      {
+        "system": "https://terminologia.saude.gov.br/fhir/CodeSystem/BRConselhoProfissional",
+        "concept": [
+          {
+            "code": "https://saude.gov.br/sid/crf-ac",
+            "display": "CRF-AC"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-al",
+            "display": "CRF-AL"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-am",
+            "display": "CRF-AM"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-ap",
+            "display": "CRF-AP"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-ba",
+            "display": "CRF-BA"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-ce",
+            "display": "CRF-CE"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-df",
+            "display": "CRF-DF"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-es",
+            "display": "CRF-ES"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-go",
+            "display": "CRF-GO"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-ma",
+            "display": "CRF-MA"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-mg",
+            "display": "CRF-MG"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-ms",
+            "display": "CRF-MS"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-mt",
+            "display": "CRF-MT"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-pa",
+            "display": "CRF-PA"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-pb",
+            "display": "CRF-PB"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-pe",
+            "display": "CRF-PE"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-pi",
+            "display": "CRF-PI"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-pr",
+            "display": "CRF-PR"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-rj",
+            "display": "CRF-RJ"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-rn",
+            "display": "CRF-RN"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-ro",
+            "display": "CRF-RO"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-rr",
+            "display": "CRF-RR"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-rs",
+            "display": "CRF-RS"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-sc",
+            "display": "CRF-SC"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-se",
+            "display": "CRF-SE"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-sp",
+            "display": "CRF-SP"
+          },
+          {
+            "code": "https://saude.gov.br/sid/crf-to",
+            "display": "CRF-TO"
+          }
+        ]
+      }
+    ]
+  }
+}

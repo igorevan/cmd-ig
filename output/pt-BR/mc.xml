@@ -1,0 +1,230 @@
+<div xmlns="http://www.w3.org/1999/xhtml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://hl7.org/fhir ../../input-cache/schemas/R4/fhir-single.xsd">
+  <!-- The spaces between the open and close "a" tag are mandatory.  (Cuz HTML renderers are dumb...) -->
+
+  <!-- <a name="computacional"> </a>
+  <h3>Modelo Computacional</h3>
+  <p> Para a modelagem do modelo computacional do Registro Eletrônico de Prescrição
+    de Medicamentos (REPM), foram mapeados os campos do Modelo de Informação (MI) aos recursos do <a
+      href="https://hl7.org/fhir/R4/">FHIR R4</a>. Assim, foi realizada a modelagem fechada dos
+    perfis de modo a atender o contexto nacional.</p>
+  <p>Foi criado um <a href="https://simplifier.net/redenacionaldedadosemsaude/">Projeto Rede
+      Nacional de Dados em Saúde</a>, na plataforma <a href="https://simplifier.net/">SIMPLIFIER.NET</a>,
+    para a publicação e distribuição dos perfis relacionados aos documentos computacionais em
+    produção na rede.</p>
+
+  <a name="bundle-repm"> </a>
+  <h3>Bundle de Envio do REPM</h3>
+  <p>O diagrama abaixo apresenta o pacote <i>Bundle</i> no qual é condensado o REPM, referenciando
+    todos os dados relevantes para caracterizar um Registro Eletrônico de Prescrição de Medicamentos.</p>
+
+  <p>
+    <b>Figura 1 - Diagrama do <i>Bundle</i> do REPM</b>
+  </p>
+
+  <svg xmlns="http://www.w3.org/2000/svg" width="700" height="661" viewBox="0 0 1400 1322" role="img"
+    aria-labelledby="repm-title repm-desc" style="max-width:100%;height:auto;display:block;">
+    <title id="repm-title">REPM — Registro Eletrônico da Prescrição de Medicamentos</title>
+    <desc id="repm-desc">O contorno tracejado do Bundle indica inclusão por entry[*].resource. Setas contínuas indicam
+      referências: Composition para Condition por section[0].entry[*] e para MedicationRequest por section[1].entry[*];
+      MedicationRequest para Medication por medicationReference e para PractitionerRole por requester; PractitionerRole
+      para Practitioner por practitioner e para Organization por organization. Um bloco representa cada perfil,
+      incluindo recursos repetidos.</desc>
+    <defs>
+      <marker id="repm-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8"
+        orient="auto-start-reverse">
+        <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569" />
+      </marker>
+    </defs>
+    <style>
+      .repm-node text {
+        font-family: Arial, Helvetica, sans-serif;
+        fill: #172033;
+        text-anchor: middle
+      }
+
+      .repm-type {
+        font-size: 31px;
+        font-weight: 700
+      }
+
+      .repm-profile {
+        font-size: 25px
+      }
+
+      .repm-edge {
+        fill: none;
+        stroke: #475569;
+        stroke-width: 3;
+        stroke-linejoin: round;
+        marker-end: url(#repm-arrow)
+      }
+
+      .repm-label {
+        font: 23px Arial, Helvetica, sans-serif;
+        fill: #334155;
+        paint-order: stroke;
+        stroke: white;
+        stroke-width: 9;
+        stroke-linejoin: round
+      }
+
+      .repm-link:hover rect {
+        filter: brightness(.96);
+        stroke-width: 4
+      }
+
+      .repm-link:focus rect {
+        stroke-width: 5
+      }
+    </style>
+    <rect x="20" y="20" width="1360" height="1220" rx="28" fill="none" stroke="#64748b" stroke-width="3"
+      stroke-dasharray="12 9" />
+    <text x="55" y="70" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700"
+      fill="#1e293b">Bundle</text>
+    <text x="55" y="105" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#475569">entry[*].resource</text>
+
+    <path class="repm-edge" d="M 550 235 H 850" /><text class="repm-label" x="700" y="214"
+      text-anchor="middle">section[0].entry[*]</text>
+    <path class="repm-edge" d="M 305 320 V 490" /><text class="repm-label" x="330" y="410"
+      text-anchor="start">section[1].entry[*]</text>
+    <path class="repm-edge" d="M 550 560 H 850" /><text class="repm-label" x="700" y="538"
+      text-anchor="middle">medicationReference</text>
+    <path class="repm-edge" d="M 305 630 V 800" /><text class="repm-label" x="330" y="720"
+      text-anchor="start">requester</text>
+    <path class="repm-edge" d="M 550 870 H 850" /><text class="repm-label" x="700" y="848"
+      text-anchor="middle">practitioner</text>
+    <path class="repm-edge" d="M 305 940 V 1140 H 850" /><text class="repm-label" x="600" y="1118"
+      text-anchor="middle">organization</text>
+    <a class="repm-link" href="StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.html" target="_top"
+      aria-label="Perfil RNDSRegistroEletronicoPrescricaoMedicamentos">
+      <g class="repm-node">
+        <title>Composition — RNDSRegistroEletronicoPrescricaoMedicamentos</title>
+        <rect x="60" y="150" width="490" height="170" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" />
+        <text class="repm-type" x="305.0" y="195">Composition</text>
+        <text class="repm-profile" x="305.0" y="233">RNDSRegistroEletronico</text>
+        <text class="repm-profile" x="305.0" y="264">PrescricaoMedicamentos</text>
+      </g>
+    </a>
+    <a class="repm-link" href="StructureDefinition-BRProblemaDiagnostico.html" target="_top"
+      aria-label="Perfil BRProblemaDiagnostico">
+      <g class="repm-node">
+        <title>Condition — BRProblemaDiagnostico</title>
+        <rect x="850" y="165" width="490" height="140" rx="18" fill="#ffedd5" stroke="#d97706" stroke-width="2.5" />
+        <text class="repm-type" x="1095.0" y="210">Condition</text>
+        <text class="repm-profile" x="1095.0" y="247">BRProblemaDiagnostico</text>
+      </g>
+    </a>
+    <a class="repm-link" href="StructureDefinition-RNDSPrescricaoMedicamento.html" target="_top"
+      aria-label="Perfil RNDSPrescricaoMedicamento">
+      <g class="repm-node">
+        <title>MedicationRequest — RNDSPrescricaoMedicamento</title>
+        <rect x="60" y="490" width="490" height="140" rx="18" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2.5" />
+        <text class="repm-type" x="305.0" y="535">MedicationRequest</text>
+        <text class="repm-profile" x="305.0" y="572">RNDSPrescricaoMedicamento</text>
+      </g>
+    </a>
+    <a class="repm-link" href="StructureDefinition-RNDSMedicamento.html" target="_top"
+      aria-label="Perfil RNDSMedicamento">
+      <g class="repm-node">
+        <title>Medication — RNDSMedicamento</title>
+        <rect x="850" y="490" width="490" height="140" rx="18" fill="#ccfbf1" stroke="#0d9488" stroke-width="2.5" />
+        <text class="repm-type" x="1095.0" y="535">Medication</text>
+        <text class="repm-profile" x="1095.0" y="572">RNDSMedicamento</text>
+      </g>
+    </a>
+    <a class="repm-link" href="StructureDefinition-RNDSLotacaoProfissional.html" target="_top"
+      aria-label="Perfil RNDSLotacaoProfissional">
+      <g class="repm-node">
+        <title>PractitionerRole — RNDSLotacaoProfissional</title>
+        <rect x="60" y="800" width="490" height="140" rx="18" fill="#f3e8ff" stroke="#9333ea" stroke-width="2.5" />
+        <text class="repm-type" x="305.0" y="845">PractitionerRole</text>
+        <text class="repm-profile" x="305.0" y="882">RNDSLotacaoProfissional</text>
+      </g>
+    </a>
+    <a class="repm-link" href="StructureDefinition-RNDSProfissional.html" target="_top"
+      aria-label="Perfil RNDSProfissional">
+      <g class="repm-node">
+        <title>Practitioner — RNDSProfissional</title>
+        <rect x="850" y="800" width="490" height="140" rx="18" fill="#fce7f3" stroke="#db2777" stroke-width="2.5" />
+        <text class="repm-type" x="1095.0" y="845">Practitioner</text>
+        <text class="repm-profile" x="1095.0" y="882">RNDSProfissional</text>
+      </g>
+    </a>
+    <a class="repm-link" href="StructureDefinition-RNDSEstabelecimentoSaude.html" target="_top"
+      aria-label="Perfil RNDSEstabelecimentoSaude">
+      <g class="repm-node">
+        <title>Organization — RNDSEstabelecimentoSaude</title>
+        <rect x="850" y="1070" width="490" height="140" rx="18" fill="#ecfccb" stroke="#65a30d" stroke-width="2.5" />
+        <text class="repm-type" x="1095.0" y="1115">Organization</text>
+        <text class="repm-profile" x="1095.0" y="1152">RNDSEstabelecimentoSaude</text>
+      </g>
+    </a>
+  </svg>
+
+  <a name="recursos"> </a>
+  <h3>Recursos FHIR</h3>
+  <p> O modelo computacional do REPM é definido pelo perfil <a
+      href="StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.html">
+      RNDSRegistroEletronicoPrescricaoMedicamentos</a> [<code>Composition</code>] e os
+    demais Recursos FHIR apresentados abaixo.</p>
+
+  <table class="grid">
+    <thead>
+      <tr style="background-color: #538ce9">
+        <th>Resource</th>
+        <th>Profile</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Composition</td>
+        <td>
+          <code><a href="StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.html">RNDSRegistroEletronicoPrescricaoMedicamentos</a></code>
+        </td>
+      </tr>
+      <tr>
+        <td>MedicationRequest</td>
+        <td><code><a href="StructureDefinition-RNDSPrescricaoMedicamento.html">RNDSPrescricaoMedicamento</a></code></td>
+      </tr>
+      <tr>
+        <td>Medication</td>
+        <td><code><a href="StructureDefinition-RNDSMedicamento.html">RNDSMedicamento</a></code></td>
+      </tr>
+      <tr>
+        <td>Condition</td>
+        <td><code><a href="StructureDefinition-BRProblemaDiagnostico.html">BRProblemaDiagnostico</a></code></td>
+      </tr>
+      <tr>
+        <td>PractitionerRole</td>
+        <td><code><a href="StructureDefinition-RNDSLotacaoProfissional.html">RNDSLotacaoProfissional</a></code></td>
+      </tr>
+      <tr>
+        <td>Practitioner</td>
+        <td><code><a href="StructureDefinition-RNDSProfissional.html">RNDSProfissional</a></code></td>
+      </tr>
+      <tr>
+        <td>Organization</td>
+        <td><code><a href="StructureDefinition-RNDSEstabelecimentoSaude.html">RNDSEstabelecimentoSaude</a></code></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>Perfis dos tipos <i>ValueSet</i> e <i>CodeSystem</i> estão associados a recursos
+    terminológicos. No contexto do REPM e nos domínios utilizados, foram criados <i>CodeSystems</i>
+    específicos definidos pelo <a
+      href="https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/cgsd">Comitê
+      Gestor de Saúde Digital (CGSD)</a>.</p>
+
+  <p>Vale destacar que os perfis terminológicos podem passar por atualizações e versionamentos com
+    periodicidade específica de cada domínio, por isso é importante acompanhar a disponibilização
+    dessas atualizações no projeto <a href="https://simplifier.net/redenacionaldedadosemsaude">RNDS
+      no Simplifier</a>. </p>
+
+  <p>Note que na estrutura dos perfis há elementos com bindings para <i>ValueSets</i> que apontam
+    para <i>CodeSystems</i>. Já no JSON (<code>Bundle</code>), o elemento “<i>system</i>” sempre
+    indicará os <i>CodeSystems</i> relacionados aos códigos (“<i>value</i>”) indicados pelo
+    integrador (autor do registro).</p> -->
+
+
+</div>

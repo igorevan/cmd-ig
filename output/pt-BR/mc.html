@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="pt-BR" xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Modelo Computacional - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"7"}
+    h3,h4,h5,h6{--heading-prefix:"7"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS</span>
+            <br/>
+            <span style="display:inline-block;">1.0.0 - Release 1.0.0
+
+
+
+  <img alt="Brazil bandeira" src="../assets/images/bra.svg" height="16" title="Brazil"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Principal</a>
+  </li>
+  <li>
+    <a href="abstract.html">Abstract</a>
+  </li>
+  <li>
+    <a href="lives.html">Lives</a>
+  </li>
+  <li>
+    <a href="credenciamento.html">Credenciamento</a>
+  </li>
+  <li>
+    <a href="integracao.html">Integração</a>
+  </li>
+
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="mi.html" class="dropdown-toggle"> CMD <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="mi.html">Modelo de Informação</a>
+      </li>
+      <li>
+        <a href="mc.html">Modelo Computacional</a>
+      </li>
+    </ul>
+  </li>
+
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="artifacts.html" class="dropdown-toggle"> Especificação <b
+        class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="artifacts.html">Artefatos</a>
+      </li>
+      <li>
+        <a href="exemplos.html">Exemplos</a>
+      </li>
+    </ul>
+  </li>
+
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="toc.html" class="dropdown-toggle"> Ajuda <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="toc.html">Índice</a>
+      </li>
+      <li>
+        <a target="_blank" href="http://hl7.org/fhir/R4/index.html"> Especificações do FHIR R4 <img
+            src="external.png"
+            style="text-align: baseline" />
+        </a>
+      </li>
+      <li>
+        <a href="history.html">Histórico de mudanças</a>
+      </li>
+      <li>
+        <a href="downloads.html">Downloads</a>
+      </li>
+      <li>
+        <a href="forms.html">Feedback</a>
+      </li>
+      <li>
+        <a href="suporte.html">Suporte da RNDS</a>
+      </li>
+    </ul>
+  </li>
+
+  <li>
+    <a href="https://fhir.saude.gov.br/">IG Base da RNDS</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Índice</b></a></li><li><b>Modelo Computacional</b></li>
+
+          <span style="float: var(--ig-right);">
+
+            <a href="mi.html">&lt; anterior</a> | 
+
+            <a href="#bottom">fim</a>
+
+          | <a href="exemplos.html">seguinte &gt;</a>
+
+          </span>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS - Compilação de desenvolvimento local (v1.0.0) construída pelas ferramentas de compilação FHIR (HL7&reg; FHIR&reg; Standard). Veja o <a href='https://fhir.saude.gov.br/cmd/history.html'>Diretório de versões publicadas</a></p><!--EndReleaseHeader-->
+  <h2>Modelo Computacional</h2>
+  
+  
+  
+  
+  <div xmlns="http://www.w3.org/1999/xhtml">
+  <!-- The spaces between the open and close "a" tag are mandatory.  (Cuz HTML renderers are dumb...) -->
+
+  <!-- <a name="computacional"> </a>
+  <h3>Modelo Computacional</h3>
+  <p> Para a modelagem do modelo computacional do Registro Eletrônico de Prescrição
+    de Medicamentos (REPM), foram mapeados os campos do Modelo de Informação (MI) aos recursos do <a
+      href="https://hl7.org/fhir/R4/">FHIR R4</a>. Assim, foi realizada a modelagem fechada dos
+    perfis de modo a atender o contexto nacional.</p>
+  <p>Foi criado um <a href="https://simplifier.net/redenacionaldedadosemsaude/">Projeto Rede
+      Nacional de Dados em Saúde</a>, na plataforma <a href="https://simplifier.net/">SIMPLIFIER.NET</a>,
+    para a publicação e distribuição dos perfis relacionados aos documentos computacionais em
+    produção na rede.</p>
+
+  <a name="bundle-repm"> </a>
+  <h3>Bundle de Envio do REPM</h3>
+  <p>O diagrama abaixo apresenta o pacote <i>Bundle</i> no qual é condensado o REPM, referenciando
+    todos os dados relevantes para caracterizar um Registro Eletrônico de Prescrição de Medicamentos.</p>
+
+  <p>
+    <b>Figura 1 - Diagrama do <i>Bundle</i> do REPM</b>
+  </p>
+
+  <svg xmlns="http://www.w3.org/2000/svg" width="700" height="661" viewBox="0 0 1400 1322" role="img"
+    aria-labelledby="repm-title repm-desc" style="max-width:100%;height:auto;display:block;">
+    <title id="repm-title">REPM — Registro Eletrônico da Prescrição de Medicamentos</title>
+    <desc id="repm-desc">O contorno tracejado do Bundle indica inclusão por entry[*].resource. Setas contínuas indicam
+      referências: Composition para Condition por section[0].entry[*] e para MedicationRequest por section[1].entry[*];
+      MedicationRequest para Medication por medicationReference e para PractitionerRole por requester; PractitionerRole
+      para Practitioner por practitioner e para Organization por organization. Um bloco representa cada perfil,
+      incluindo recursos repetidos.</desc>
+    <defs>
+      <marker id="repm-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8"
+        orient="auto-start-reverse">
+        <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569" />
+      </marker>
+    </defs>
+    <style>
+      .repm-node text {
+        font-family: Arial, Helvetica, sans-serif;
+        fill: #172033;
+        text-anchor: middle
+      }
+
+      .repm-type {
+        font-size: 31px;
+        font-weight: 700
+      }
+
+      .repm-profile {
+        font-size: 25px
+      }
+
+      .repm-edge {
+        fill: none;
+        stroke: #475569;
+        stroke-width: 3;
+        stroke-linejoin: round;
+        marker-end: url(#repm-arrow)
+      }
+
+      .repm-label {
+        font: 23px Arial, Helvetica, sans-serif;
+        fill: #334155;
+        paint-order: stroke;
+        stroke: white;
+        stroke-width: 9;
+        stroke-linejoin: round
+      }
+
+      .repm-link:hover rect {
+        filter: brightness(.96);
+        stroke-width: 4
+      }
+
+      .repm-link:focus rect {
+        stroke-width: 5
+      }
+    </style>
+    <rect x="20" y="20" width="1360" height="1220" rx="28" fill="none" stroke="#64748b" stroke-width="3"
+      stroke-dasharray="12 9" />
+    <text x="55" y="70" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700"
+      fill="#1e293b">Bundle</text>
+    <text x="55" y="105" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#475569">entry[*].resource</text>
+
+    <path class="repm-edge" d="M 550 235 H 850" /><text class="repm-label" x="700" y="214"
+      text-anchor="middle">section[0].entry[*]</text>
+    <path class="repm-edge" d="M 305 320 V 490" /><text class="repm-label" x="330" y="410"
+      text-anchor="start">section[1].entry[*]</text>
+    <path class="repm-edge" d="M 550 560 H 850" /><text class="repm-label" x="700" y="538"
+      text-anchor="middle">medicationReference</text>
+    <path class="repm-edge" d="M 305 630 V 800" /><text class="repm-label" x="330" y="720"
+      text-anchor="start">requester</text>
+    <path class="repm-edge" d="M 550 870 H 850" /><text class="repm-label" x="700" y="848"
+      text-anchor="middle">practitioner</text>
+    <path class="repm-edge" d="M 305 940 V 1140 H 850" /><text class="repm-label" x="600" y="1118"
+      text-anchor="middle">organization</text>
+    <a class="repm-link" href="StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.html" target="_top"
+      aria-label="Perfil RNDSRegistroEletronicoPrescricaoMedicamentos">
+      <g class="repm-node">
+        <title>Composition — RNDSRegistroEletronicoPrescricaoMedicamentos</title>
+        <rect x="60" y="150" width="490" height="170" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" />
+        <text class="repm-type" x="305.0" y="195">Composition</text>
+        <text class="repm-profile" x="305.0" y="233">RNDSRegistroEletronico</text>
+        <text class="repm-profile" x="305.0" y="264">PrescricaoMedicamentos</text>
+      </g>
+    </a>
+    <a class="repm-link" href="StructureDefinition-BRProblemaDiagnostico.html" target="_top"
+      aria-label="Perfil BRProblemaDiagnostico">
+      <g class="repm-node">
+        <title>Condition — BRProblemaDiagnostico</title>
+        <rect x="850" y="165" width="490" height="140" rx="18" fill="#ffedd5" stroke="#d97706" stroke-width="2.5" />
+        <text class="repm-type" x="1095.0" y="210">Condition</text>
+        <text class="repm-profile" x="1095.0" y="247">BRProblemaDiagnostico</text>
+      </g>
+    </a>
+    <a class="repm-link" href="StructureDefinition-RNDSPrescricaoMedicamento.html" target="_top"
+      aria-label="Perfil RNDSPrescricaoMedicamento">
+      <g class="repm-node">
+        <title>MedicationRequest — RNDSPrescricaoMedicamento</title>
+        <rect x="60" y="490" width="490" height="140" rx="18" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2.5" />
+        <text class="repm-type" x="305.0" y="535">MedicationRequest</text>
+        <text class="repm-profile" x="305.0" y="572">RNDSPrescricaoMedicamento</text>
+      </g>
+    </a>
+    <a class="repm-link" href="StructureDefinition-RNDSMedicamento.html" target="_top"
+      aria-label="Perfil RNDSMedicamento">
+      <g class="repm-node">
+        <title>Medication — RNDSMedicamento</title>
+        <rect x="850" y="490" width="490" height="140" rx="18" fill="#ccfbf1" stroke="#0d9488" stroke-width="2.5" />
+        <text class="repm-type" x="1095.0" y="535">Medication</text>
+        <text class="repm-profile" x="1095.0" y="572">RNDSMedicamento</text>
+      </g>
+    </a>
+    <a class="repm-link" href="StructureDefinition-RNDSLotacaoProfissional.html" target="_top"
+      aria-label="Perfil RNDSLotacaoProfissional">
+      <g class="repm-node">
+        <title>PractitionerRole — RNDSLotacaoProfissional</title>
+        <rect x="60" y="800" width="490" height="140" rx="18" fill="#f3e8ff" stroke="#9333ea" stroke-width="2.5" />
+        <text class="repm-type" x="305.0" y="845">PractitionerRole</text>
+        <text class="repm-profile" x="305.0" y="882">RNDSLotacaoProfissional</text>
+      </g>
+    </a>
+    <a class="repm-link" href="StructureDefinition-RNDSProfissional.html" target="_top"
+      aria-label="Perfil RNDSProfissional">
+      <g class="repm-node">
+        <title>Practitioner — RNDSProfissional</title>
+        <rect x="850" y="800" width="490" height="140" rx="18" fill="#fce7f3" stroke="#db2777" stroke-width="2.5" />
+        <text class="repm-type" x="1095.0" y="845">Practitioner</text>
+        <text class="repm-profile" x="1095.0" y="882">RNDSProfissional</text>
+      </g>
+    </a>
+    <a class="repm-link" href="StructureDefinition-RNDSEstabelecimentoSaude.html" target="_top"
+      aria-label="Perfil RNDSEstabelecimentoSaude">
+      <g class="repm-node">
+        <title>Organization — RNDSEstabelecimentoSaude</title>
+        <rect x="850" y="1070" width="490" height="140" rx="18" fill="#ecfccb" stroke="#65a30d" stroke-width="2.5" />
+        <text class="repm-type" x="1095.0" y="1115">Organization</text>
+        <text class="repm-profile" x="1095.0" y="1152">RNDSEstabelecimentoSaude</text>
+      </g>
+    </a>
+  </svg>
+
+  <a name="recursos"> </a>
+  <h3>Recursos FHIR</h3>
+  <p> O modelo computacional do REPM é definido pelo perfil <a
+      href="StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.html">
+      RNDSRegistroEletronicoPrescricaoMedicamentos</a> [<code>Composition</code>] e os
+    demais Recursos FHIR apresentados abaixo.</p>
+
+  <table class="grid">
+    <thead>
+      <tr style="background-color: #538ce9">
+        <th>Resource</th>
+        <th>Profile</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Composition</td>
+        <td>
+          <code><a href="StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.html">RNDSRegistroEletronicoPrescricaoMedicamentos</a></code>
+        </td>
+      </tr>
+      <tr>
+        <td>MedicationRequest</td>
+        <td><code><a href="StructureDefinition-RNDSPrescricaoMedicamento.html">RNDSPrescricaoMedicamento</a></code></td>
+      </tr>
+      <tr>
+        <td>Medication</td>
+        <td><code><a href="StructureDefinition-RNDSMedicamento.html">RNDSMedicamento</a></code></td>
+      </tr>
+      <tr>
+        <td>Condition</td>
+        <td><code><a href="StructureDefinition-BRProblemaDiagnostico.html">BRProblemaDiagnostico</a></code></td>
+      </tr>
+      <tr>
+        <td>PractitionerRole</td>
+        <td><code><a href="StructureDefinition-RNDSLotacaoProfissional.html">RNDSLotacaoProfissional</a></code></td>
+      </tr>
+      <tr>
+        <td>Practitioner</td>
+        <td><code><a href="StructureDefinition-RNDSProfissional.html">RNDSProfissional</a></code></td>
+      </tr>
+      <tr>
+        <td>Organization</td>
+        <td><code><a href="StructureDefinition-RNDSEstabelecimentoSaude.html">RNDSEstabelecimentoSaude</a></code></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>Perfis dos tipos <i>ValueSet</i> e <i>CodeSystem</i> estão associados a recursos
+    terminológicos. No contexto do REPM e nos domínios utilizados, foram criados <i>CodeSystems</i>
+    específicos definidos pelo <a
+      href="https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/cgsd">Comitê
+      Gestor de Saúde Digital (CGSD)</a>.</p>
+
+  <p>Vale destacar que os perfis terminológicos podem passar por atualizações e versionamentos com
+    periodicidade específica de cada domínio, por isso é importante acompanhar a disponibilização
+    dessas atualizações no projeto <a href="https://simplifier.net/redenacionaldedadosemsaude">RNDS
+      no Simplifier</a>. </p>
+
+  <p>Note que na estrutura dos perfis há elementos com bindings para <i>ValueSets</i> que apontam
+    para <i>CodeSystems</i>. Já no JSON (<code>Bundle</code>), o elemento “<i>system</i>” sempre
+    indicará os <i>CodeSystems</i> relacionados aos códigos (“<i>value</i>”) indicados pelo
+    integrador (autor do registro).</p> -->
+
+
+</div>
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div style="background-color:var(--footer-nav-bg-color)">
+        <table style="width:100%">
+          <tbody>
+            <tr>
+              <td style="text-align:var(--ig-left);">&#xA0;
+
+                <a href="mi.html">&lt; anterior</a>
+
+              </td>
+              <td style="text-align:center">
+                <a href="#top">topo</a>
+              </td>
+              <td style="text-align:var(--ig-right);">&#xA0;
+
+                <a href="exemplos.html">seguinte &gt;</a>
+
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="http://www.saude.gov.br">Ministério da Saúde do Brasil</a>.  
+          Pacote br.gov.saude.cmd.fhir#1.0.0 baseado em <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Gerado 
+  <span title="2026-12-16 15:02:00 -0300">
+    2026-12-16
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Índice</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">Relatório de QA</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

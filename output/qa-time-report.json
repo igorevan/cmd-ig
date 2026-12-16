@@ -1,0 +1,233 @@
+{
+  "date" : "Wed, 16 Dec, 2026 15:02:43 -0300",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/input/myig.xml",
+    "size" : 8442,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 13,
+      "length" : 14
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 13,
+      "length" : 9
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 13,
+      "length" : 59
+    },
+    {
+      "activity" : "validate",
+      "start" : 13,
+      "length" : 5713
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 19,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 19,
+      "length" : 64
+    },
+    {
+      "activity" : "generate2",
+      "start" : 23,
+      "length" : 62
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 30,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/includes/menu.xml",
+    "size" : 1858
+  },
+  {
+    "name" : "/input/pagecontent/exemplos.xml",
+    "size" : 481,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 23,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.xml",
+    "size" : 20569,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 23,
+      "length" : 65
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/suporte.xml",
+    "size" : 771,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 23,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/downloads.xml",
+    "size" : 7861,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 23,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/integracao.xml",
+    "size" : 42835,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 23,
+      "length" : 32
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/credenciamento.xml",
+    "size" : 8904,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 23,
+      "length" : 18
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/mi.xml",
+    "size" : 15386,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 23,
+      "length" : 19
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/history.xml",
+    "size" : 428,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 23,
+      "length" : 12
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/mc.xml",
+    "size" : 11152,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 23,
+      "length" : 17
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/lives.xml",
+    "size" : 1912,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 23,
+      "length" : 12
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/abstract.xml",
+    "size" : 3129,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 23,
+      "length" : 12
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/forms.xml",
+    "size" : 817,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 23,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "/input/pagecontent",
+    "size" : 0
+  },
+  {
+    "name" : "/input/images",
+    "size" : 0
+  },
+  {
+    "name" : "/input/images/credenciamento.png",
+    "size" : 132870
+  },
+  {
+    "name" : "/input/images/envioDocumento.png",
+    "size" : 140904,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 19,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 23,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/consultaIDRNDS.png",
+    "size" : 92600
+  },
+  {
+    "name" : "/input/images/portalServicos.png",
+    "size" : 123945
+  },
+  {
+    "name" : "/input/images/consultaIDLocal.png",
+    "size" : 127465
+  },
+  {
+    "name" : "/input/images/gerenciadorCredenciais.png",
+    "size" : 92837,
+    "processes" : [{
+      "activity" : "scan",
+      "start" : 13,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/estabelecimentosFilhos.png",
+    "size" : 33060,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 23,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/acessoGov.png",
+    "size" : 615672
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 23,
+      "length" : 1
+    }]
+  }]
+}

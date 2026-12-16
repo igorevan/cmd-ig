@@ -1,0 +1,7 @@
+[{
+  "id" : "br.gov.saude.cmd.fhir",
+  "type" : "ImplementationGuide",
+  "url" : "https://fhir.saude.gov.br/cmd/ImplementationGuide/br.gov.saude.cmd.fhir",
+  "version" : "1.0.0",
+  "name" : "CMDRNDSIG"
+}]

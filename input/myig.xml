@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ImplementationGuide xmlns="http://hl7.org/fhir">
+  <id value="br.gov.saude.cmd.fhir" />
+  <language value="pt-BR" />
+  <url
+    value="https://fhir.saude.gov.br/cmd/ImplementationGuide/br.gov.saude.cmd.fhir" />
+  <version value="1.0.0" />
+  <name value="CMDRNDSIG" />
+  <title
+    value="Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS" />
+  <status value="active" />
+  <experimental value="false" />
+  <publisher value="Ministério da Saúde do Brasil" />
+  <contact>
+    <name value="Ministério da Saúde do Brasil" />
+    <telecom>
+      <system value="url" />
+      <value value="http://www.saude.gov.br" />
+    </telecom>
+    <telecom>
+      <system value="email" />
+      <value value="cgiis.datasus@saude.gov.br" />
+    </telecom>
+  </contact>
+  <description value="Guia de Implementação da Rede Nacional de Dados em Saúde (RNDS)" />
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166" />
+      <code value="BR" />
+    </coding>
+  </jurisdiction>
+  <packageId value="br.gov.saude.cmd.fhir" />
+  <license value="CC0-1.0" />
+  <fhirVersion value="4.0.1" />
+  <!-- <dependsOn id="hl7tx">
+    <extension
+      url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
+      <valueMarkdown value="Automatically added as a dependency - all IGs depend on HL7 Terminology" />
+    </extension>
+    <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology" />
+    <packageId value="hl7.terminology.r4" />
+    <version value="6.1.0" />
+  </dependsOn>
+  <dependsOn id="hl7ext">
+    <extension
+      url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
+      <valueMarkdown
+        value="Automatically added as a dependency - all IGs depend on the HL7 Extension Pack" />
+    </extension>
+    <uri value="http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions" />
+    <packageId value="hl7.fhir.uv.extensions.r4" />
+    <version value="5.1.0" />
+  </dependsOn> -->
+  <definition>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-narrative" />
+      </extension>
+      <extension url="value">
+        <valueString value="Bundle/*" />
+      </extension>
+    </extension>
+    <!-- <resource>
+      <reference>
+        <reference
+          value="StructureDefinition/RNDSRegistroEletronicoPrescricaoMedicamentos" />
+      </reference>
+      <name value="Registro Eletrônico de Prescrição de Medicamentos (REPM)" />
+    </resource>
+    <resource>
+      <reference>
+        <reference value="Bundle/example-repm-01-sucesso" />
+      </reference>
+      <name value="Bundle 1 de exemplo do REPM" />
+      <description
+        value="Bundle de exemplo do REPM" />
+      <exampleCanonical
+    value="http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSRegistroEletronicoPrescricaoMedicamentos"
+      />
+    </resource> -->
+    <page>
+      <nameUrl value="toc.html" />
+      <title value="Índice" />
+      <generation value="html" />
+      <page>
+        <nameUrl value="index.html" />
+        <title value="Principal" />
+        <generation value="html" />
+      </page>
+      <page>
+        <nameUrl value="abstract.html" />
+        <title value="Abstract" />
+        <generation value="html" />
+      </page>
+      <page>
+        <nameUrl value="lives.html" />
+        <title value="Lives" />
+        <generation value="html" />
+      </page>
+      <page>
+        <nameUrl value="credenciamento.html" />
+        <title value="Credenciamento" />
+        <generation value="html" />
+      </page>
+      <page>
+        <nameUrl value="integracao.html" />
+        <title value="Integração" />
+        <generation value="html" />
+      </page>
+      <page>
+        <nameUrl value="mi.html" />
+        <title value="Modelo de Informação" />
+        <generation value="html" />
+      </page>
+      <page>
+        <nameUrl value="mc.html" />
+        <title value="Modelo Computacional" />
+        <generation value="html" />
+      </page>
+      <page>
+        <nameUrl value="exemplos.html" />
+        <title value="Exemplos" />
+        <generation value="html" />
+      </page>
+      <page>
+        <nameUrl value="history.html" />
+        <title value="Histórico de mudanças" />
+        <generation value="html" />
+      </page>
+      <page>
+        <nameUrl value="downloads.html" />
+        <title value="Downloads" />
+        <generation value="html" />
+      </page>
+      <page>
+        <nameUrl value="forms.html" />
+        <title value="Feedback" />
+        <generation value="html" />
+      </page>
+      <page>
+        <nameUrl value="suporte.html" />
+        <title value="Suporte da RNDS" />
+        <generation value="html" />
+      </page>
+    </page>
+    <parameter>
+      <code value="copyrightyear" />
+      <value value="2026+" />
+    </parameter>
+    <parameter>
+      <code value="releaselabel" />
+      <value value="Release 1.0.0" />
+    </parameter>
+    <parameter>
+      <code value="path-resource" />
+      <value value="input/history" />
+    </parameter>
+    <parameter>
+      <code value="shownav" />
+      <value value="true" />
+    </parameter>
+    <parameter>
+      <code value="path-resource" />
+      <value value="input/resources" />
+    </parameter>
+    <parameter>
+      <code value="path-pages" />
+      <value value="input/pagecontent" />
+    </parameter>
+    <parameter>
+      <code value="i18n-default-lang" />
+      <value value="pt-BR" />
+    </parameter>
+    <parameter>
+      <code value="special-url-base" />
+      <value value="http://www.saude.gov.br/fhir/r4" />
+    </parameter>
+    <parameter>
+      <code value="special-url" />
+      <value value="https://terminologia.saude.gov.br/fhir/ValueSet/BRCOREN" />
+    </parameter>
+    <parameter>
+      <code value="special-url" />
+      <value value="https://terminologia.saude.gov.br/fhir/ValueSet/BRCRF" />
+    </parameter>
+    <parameter>
+      <code value="special-url" />
+      <value value="https://terminologia.saude.gov.br/fhir/ValueSet/BRCRM" />
+    </parameter>
+    <parameter>
+      <code value="special-url" />
+      <value value="https://terminologia.saude.gov.br/fhir/ValueSet/BRCRO" />
+    </parameter>
+    <parameter>
+      <code value="special-url" />
+      <value value="https://terminologia.saude.gov.br/fhir/ValueSet/BROutrosProfissionais" />
+    </parameter>
+    <parameter>
+      <code value="special-url" />
+      <value value="https://terminologia.saude.gov.br/fhir/ValueSet/BROutrosProfissionais" />
+    </parameter>
+    <parameter>
+      <code value="special-url" />
+      <value value="https://terminologia.saude.gov.br/fhir/CodeSystem/BRConselhoProfissional" />
+    </parameter>
+    <parameter>
+      <code value="special-url" />
+      <value value="https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-composition" />
+    </parameter>
+    <parameter>
+      <code value="special-url" />
+      <value value="https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-medication" />
+    </parameter>
+    <parameter>
+      <code value="special-url" />
+      <value value="https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-organization" />
+    </parameter>
+    <parameter>
+      <code value="special-url" />
+      <value value="https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-practitioner" />
+    </parameter>
+    <parameter>
+      <code value="special-url" />
+      <value value="https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-practitionerrole" />
+    </parameter>
+    <parameter>
+      <code value="special-url" />
+      <value value="https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-healthcareservice" />
+    </parameter>
+    <parameter>
+      <code value="special-url" />
+      <value value="https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-location" />
+    </parameter>
+    <parameter>
+      <code value="special-url" />
+      <value value="https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-relatedperson" />
+    </parameter>
+    <!-- <parameter>
+      <code value="special-url-base" />
+      <value value="https://terminologia.saude.gov.br/fhir" />
+    </parameter> -->
+    <!-- <parameter>
+      <code value="special-url-base" />
+      <value value="https://br-core.saude.gov.br/fhir" />
+    </parameter> -->
+  </definition>
+</ImplementationGuide>
