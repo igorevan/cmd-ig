@@ -40,16 +40,6 @@
     <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology" />
     <packageId value="hl7.terminology.r4" />
     <version value="6.1.0" />
-  </dependsOn>
-  <dependsOn id="hl7ext">
-    <extension
-      url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
-      <valueMarkdown
-        value="Automatically added as a dependency - all IGs depend on the HL7 Extension Pack" />
-    </extension>
-    <uri value="http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions" />
-    <packageId value="hl7.fhir.uv.extensions.r4" />
-    <version value="5.1.0" />
   </dependsOn> -->
   <definition>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -60,24 +50,63 @@
         <valueString value="Bundle/*" />
       </extension>
     </extension>
-    <!-- <resource>
+    <resource>
       <reference>
         <reference
-          value="StructureDefinition/RNDSRegistroEletronicoPrescricaoMedicamentos" />
+          value="StructureDefinition/BRConjuntoMinimoDados-1.1" />
       </reference>
-      <name value="Registro Eletrônico de Prescrição de Medicamentos (REPM)" />
+      <name value="Conjunto Mínimo de Dados (CMD)" />
     </resource>
     <resource>
       <reference>
-        <reference value="Bundle/example-repm-01-sucesso" />
+        <reference value="Bundle/Example-CMD-01-identificado" />
       </reference>
-      <name value="Bundle 1 de exemplo do REPM" />
+      <name value="Bundle 1 de exemplo do CMD (Identificado)" />
       <description
-        value="Bundle de exemplo do REPM" />
+        value="Bundle de exemplo do CMD identificado" />
       <exampleCanonical
-    value="http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSRegistroEletronicoPrescricaoMedicamentos"
-      />
-    </resource> -->
+        value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1" />
+    </resource>
+    <resource>
+      <reference>
+        <reference value="Bundle/Example-CMD-02-nao-identificado" />
+      </reference>
+      <name value="Bundle 2 de exemplo do CMD (Não Identificado)" />
+      <description
+        value="Bundle de exemplo do CMD não identificado" />
+      <exampleCanonical
+        value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1" />
+    </resource>
+    <resource>
+      <reference>
+        <reference value="Bundle/Example-CMD-03" />
+      </reference>
+      <name value="Bundle 3 de exemplo do CMD" />
+      <description
+        value="Bundle de exemplo do CMD" />
+      <exampleCanonical
+        value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1" />
+    </resource>
+    <resource>
+      <reference>
+        <reference value="Bundle/Example-CMD-04" />
+      </reference>
+      <name value="Bundle 4 de exemplo do CMD" />
+      <description
+        value="Bundle de exemplo do CMD" />
+      <exampleCanonical
+        value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1" />
+    </resource>
+    <resource>
+      <reference>
+        <reference value="Bundle/Example-CMD-05" />
+      </reference>
+      <name value="Bundle 5 de exemplo do CMD" />
+      <description
+        value="Bundle de exemplo do CMD" />
+      <exampleCanonical
+        value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1" />
+    </resource>
     <page>
       <nameUrl value="toc.html" />
       <title value="Índice" />
@@ -234,6 +263,14 @@
     <parameter>
       <code value="special-url" />
       <value value="https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-relatedperson" />
+    </parameter>
+    <parameter>
+      <code value="excludettl" />
+      <value value="true" />
+    </parameter>
+    <parameter>
+      <code value="wantGen-ttl-html" />
+      <value value="false" />
     </parameter>
     <!-- <parameter>
       <code value="special-url-base" />

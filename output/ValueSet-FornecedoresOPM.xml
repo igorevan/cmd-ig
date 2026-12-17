@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="FornecedoresOPM"/>
+  <language value="pt-BR"/>
+  <text>
+    <status value="generated"/><div xml:lang="pt-BR" xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR"><p class="res-header-id"><b>Narrativa gerada: ValueSet FornecedoresOPM</b></p><a name="FornecedoresOPM"> </a><a name="hcFornecedoresOPM"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Língua: pt-BR</p></div><p>Este conjunto de valores inclui códigos baseados nas seguintes regras:</p><ul><li>Incluir todos os códigos definidos em <a href="CodeSystem-BRFornecedoresAnvisa.html"><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFornecedoresAnvisa</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> versão &#x1F4E6;1.0.0</span></li><li>Incluir todos os códigos definidos em <a href="CodeSystem-BRTerceirosBrasil.html"><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRTerceirosBrasil</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> versão &#x1F4E6;1.0.0</span></li><li>Incluir todos os códigos definidos em <code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRMantenedoras</code><span title="Version is not explicitly stated. No matching Code System found"> versão Not Stated (use latest from terminology server)</span></li><li>Incluir todos os códigos definidos em <a href="CodeSystem-BREstabelecimentosCNPJ.html"><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BREstabelecimentosCNPJ</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> versão &#x1F4E6;1.0.0</span></li></ul></div>
+  </text>
+  <url value="http://www.saude.gov.br/fhir/r4/ValueSet/FornecedoresOPM"/>
+  <version value="1.0.0"/>
+  <name value="FornecedoresOPM"/>
+  <title value="Fornecedores OPM"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2025-09-20T00:00:00-03:00"/>
+  <publisher value="Ministério da Saúde do Brasil"/>
+  <contact>
+    <name value="Ministério da Saúde do Brasil"/>
+    <telecom>
+      <system value="url"/>
+      <value value="http://www.saude.gov.br"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="cgiis.datasus@saude.gov.br"/>
+    </telecom>
+  </contact>
+  <description value="Fornecedores de órteses, próteses e materiais especiais"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="BR"/>
+    </coding>
+  </jurisdiction>
+  <immutable value="false"/>
+  <compose>
+    <include>
+      <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRFornecedoresAnvisa"/>
+    </include>
+    <include>
+      <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRTerceirosBrasil"/>
+    </include>
+    <include>
+      <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRMantenedoras"/>
+    </include>
+    <include>
+      <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BREstabelecimentosCNPJ"/>
+    </include>
+  </compose>
+</ValueSet>

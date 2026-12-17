@@ -9,10 +9,8 @@
 * Definições dos artefatos FHIR: Exemplos
   * Recursos de conformidade publicados neste IG, como perfis e extensões (`StructureDefinition`), sistemas de códigos (`CodeSystem`) e conjuntos de valores (`ValueSet`), conforme os artefatos disponíveis. Utilize-os para consultar e processar as regras computacionais do modelo.: Instâncias de recursos FHIR que ilustram o preenchimento e a organização das informações nos cenários apresentados pelo guia. Utilize-as como referência para compreender o modelo e preparar testes de integração.
   * * [Definições em XML (.zip)](../definitions.xml.zip)
-* [Definições em JSON (.zip)](../definitions.json.zip)
-* [Definições em Turtle/RDF (.zip)](../definitions.ttl.zip): * [Exemplos em XML (.zip)](../examples.xml.zip)
+* [Definições em JSON (.zip)](../definitions.json.zip): * [Exemplos em XML (.zip)](../examples.xml.zip)
 * [Exemplos em JSON (.zip)](../examples.json.zip)
-* [Exemplos em Turtle/RDF (.zip)](../examples.ttl.zip)
 
 
 ### Package FHIR

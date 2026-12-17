@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="Example-CMD-01-identificado"/>
+  <identifier>
+    <system value="http://www.saude.gov.br/fhir/r4/NamingSystem/BRRNDS-4457"/>
+    <value value="a80dc299-06c6-4618-8e75-1380d3fda67a"/>
+  </identifier>
+  <type value="document"/>
+  <timestamp value="2024-05-16T10:34:21.801-03:00"/>
+  <entry>
+    <fullUrl value="urn:uuid:9368ab34-e18e-4e49-8e63-5e3a8d803b4d"/>
+    <resource>
+      <Composition>
+        <meta>
+          <lastUpdated value="2024-05-16T10:34:21.801-03:00"/>
+          <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1"/>
+        </meta>
+        <status value="final"/>
+        <type>
+          <coding>
+            <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoDocumento"/>
+            <code value="CMD"/>
+          </coding>
+        </type>
+        <category>
+          <coding>
+            <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRModalidadeAssistencial"/>
+            <code value="05"/>
+          </coding>
+        </category>
+        <subject>
+          <identifier>
+            <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0"/>
+            <value value="06587682049"/>
+          </identifier>
+        </subject>
+        <date value="2024-05-16"/>
+        <author>
+          <identifier>
+            <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0"/>
+            <value value="0010456"/>
+          </identifier>
+        </author>
+        <title value="Conjunto Mínimo de Dados"/>
+        <attester>
+          <mode value="professional"/>
+          <party>
+            <identifier>
+              <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0"/>
+              <value value="58326664880"/>
+            </identifier>
+          </party>
+        </attester>
+        <section>
+          <entry>
+            <reference value="urn:uuid:176838c4-334b-49e9-bf90-12ef54d17c8e"/>
+          </entry>
+        </section>
+        <section>
+          <entry>
+            <reference value="urn:uuid:3521cb02-f2a9-472a-975c-0c0583b3017a"/>
+          </entry>
+        </section>
+        <section>
+          <entry>
+            <reference value="urn:uuid:5b7bb66a-c1df-4fa6-a1c0-89474527ff75"/>
+          </entry>
+        </section>
+        <section>
+          <entry>
+            <reference value="urn:uuid:f79b9ff7-5144-49db-9cab-7bf0df379102"/>
+          </entry>
+        </section>
+        <section>
+          <entry>
+            <reference value="urn:uuid:82275aae-8e7c-483f-988d-f622ed202ab1"/>
+          </entry>
+        </section>
+        <section>
+          <entry>
+            <reference value="urn:uuid:8557ab99-b5fc-4589-9c46-176083bbc233"/>
+          </entry>
+        </section>
+      </Composition>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:176838c4-334b-49e9-bf90-12ef54d17c8e"/>
+    <resource>
+      <Encounter>
+        <meta>
+          <lastUpdated value="2024-05-16T10:34:21.801-03:00"/>
+          <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRContatoAssistencial-1.0"/>
+        </meta>
+        <status value="finished"/>
+        <class>
+          <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRModalidadeAssistencial"/>
+          <code value="05"/>
+        </class>
+        <priority>
+          <coding>
+            <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRCaraterAtendimento"/>
+            <code value="01"/>
+          </coding>
+        </priority>
+        <subject>
+          <identifier>
+            <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0"/>
+            <value value="06587682049"/>
+          </identifier>
+        </subject>
+        <participant>
+          <extension url="http://www.saude.gov.br/fhir/r4/StructureDefinition/BROcupacao-1.0">
+            <valueCodeableConcept>
+              <coding>
+                <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO"/>
+                <code value="225125"/>
+              </coding>
+            </valueCodeableConcept>
+          </extension>
+          <type>
+            <coding>
+              <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRResponsabilidadeParticipante"/>
+              <code value="solicitante"/>
+            </coding>
+          </type>
+          <individual>
+            <identifier>
+              <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0"/>
+              <value value="700501178672654"/>
+            </identifier>
+          </individual>
+        </participant>
+        <period>
+          <start value="2023-05-22T00:00:00-03:00"/>
+          <end value="2023-05-23T00:00:00-03:00"/>
+        </period>
+        <diagnosis>
+          <condition>
+            <reference value="urn:uuid:3521cb02-f2a9-472a-975c-0c0583b3017a"/>
+          </condition>
+          <use>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/diagnosis-role"/>
+              <code value="AD"/>
+            </coding>
+          </use>
+          <rank value="1"/>
+        </diagnosis>
+        <diagnosis>
+          <condition>
+            <extension url="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRFinanciamento-1.0">
+              <valueCodeableConcept>
+                <coding>
+                  <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento"/>
+                  <code value="06"/>
+                </coding>
+              </valueCodeableConcept>
+            </extension>
+            <reference value="urn:uuid:5b7bb66a-c1df-4fa6-a1c0-89474527ff75"/>
+          </condition>
+        </diagnosis>
+        <hospitalization>
+          <admitSource>
+            <coding>
+              <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRProcedencia"/>
+              <code value="09"/>
+            </coding>
+          </admitSource>
+          <dischargeDisposition>
+            <coding>
+              <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRMotivoDesfecho"/>
+              <code value="09"/>
+            </coding>
+          </dischargeDisposition>
+        </hospitalization>
+        <serviceProvider>
+          <identifier>
+            <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0"/>
+            <value value="0010456"/>
+          </identifier>
+        </serviceProvider>
+      </Encounter>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:3521cb02-f2a9-472a-975c-0c0583b3017a"/>
+    <resource>
+      <Condition>
+        <meta>
+          <lastUpdated value="2024-05-16T10:34:21.802-03:00"/>
+          <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProblemaDiagnostico"/>
+        </meta>
+        <code>
+          <coding>
+            <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRCID10"/>
+            <version value="202305"/>
+            <code value="N162"/>
+          </coding>
+        </code>
+        <subject>
+          <identifier>
+            <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0"/>
+            <value value="06587682049"/>
+          </identifier>
+        </subject>
+      </Condition>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:5b7bb66a-c1df-4fa6-a1c0-89474527ff75"/>
+    <resource>
+      <Procedure>
+        <meta>
+          <lastUpdated value="2024-05-16T10:34:21.802-03:00"/>
+          <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProcedimentoRealizado-1.0"/>
+        </meta>
+        <extension url="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRQuantidade-1.0">
+          <valuePositiveInt value="1"/>
+        </extension>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoIdentificador"/>
+              <code value="AUTH"/>
+            </coding>
+          </type>
+          <value value="123467-M-01-02-987654-1234563-9"/>
+        </identifier>
+        <status value="completed"/>
+        <code>
+          <coding>
+            <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRTabelaSUS"/>
+            <code value="0702100030"/>
+          </coding>
+        </code>
+        <subject>
+          <identifier>
+            <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0"/>
+            <value value="06587682049"/>
+          </identifier>
+        </subject>
+        <performedDateTime value="2023-05-22T00:00:00-03:00"/>
+        <performer>
+          <function>
+            <coding>
+              <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO"/>
+              <code value="225125"/>
+            </coding>
+          </function>
+          <actor>
+            <identifier>
+              <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0"/>
+              <value value="700501178672654"/>
+            </identifier>
+          </actor>
+        </performer>
+        <focalDevice>
+          <manipulated>
+            <reference value="urn:uuid:006ccadb-8e6f-498c-989f-bb2e7d1c9dff"/>
+          </manipulated>
+        </focalDevice>
+      </Procedure>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:006ccadb-8e6f-498c-989f-bb2e7d1c9dff"/>
+    <resource>
+      <Device>
+        <meta>
+          <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BROrtesesProtesesMateriais"/>
+        </meta>
+        <identifier>
+          <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRTabelaSUS"/>
+          <value value="0702100030"/>
+        </identifier>
+        <lotNumber value="2025C09M21D"/>
+        <patient>
+          <identifier>
+            <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0"/>
+            <value value="06587682049"/>
+          </identifier>
+        </patient>
+      </Device>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:f79b9ff7-5144-49db-9cab-7bf0df379102"/>
+    <resource>
+      <SupplyDelivery>
+        <meta>
+          <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BREntregaSuprimentos"/>
+        </meta>
+        <identifier>
+          <system value="http://www.saude.gov.br/fhir/r4/NamingSystem/BRNotaFiscal"/>
+          <value value="52625345675"/>
+        </identifier>
+        <patient>
+          <identifier>
+            <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0"/>
+            <value value="06587682049"/>
+          </identifier>
+        </patient>
+        <suppliedItem>
+          <itemReference>
+            <reference value="urn:uuid:006ccadb-8e6f-498c-989f-bb2e7d1c9dff"/>
+            <type value="Device"/>
+          </itemReference>
+        </suppliedItem>
+        <supplier>
+          <identifier>
+            <system value="https://saude.gov.br/fhir/sid/cnpj"/>
+            <value value="00026323000154"/>
+          </identifier>
+        </supplier>
+      </SupplyDelivery>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:82275aae-8e7c-483f-988d-f622ed202ab1"/>
+    <resource>
+      <Procedure>
+        <meta>
+          <lastUpdated value="2024-05-16T10:34:21.802-03:00"/>
+          <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProcedimentoRealizado-1.0"/>
+        </meta>
+        <extension url="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRQuantidade-1.0">
+          <valuePositiveInt value="1"/>
+        </extension>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoIdentificador"/>
+              <code value="AUTH"/>
+            </coding>
+          </type>
+          <value value="765431-E-10-20-345678-1987654-3"/>
+        </identifier>
+        <status value="completed"/>
+        <code>
+          <coding>
+            <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRTabelaSUS"/>
+            <code value="0702100056"/>
+          </coding>
+        </code>
+        <subject>
+          <identifier>
+            <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0"/>
+            <value value="06587682049"/>
+          </identifier>
+        </subject>
+        <performedDateTime value="2023-05-22T00:00:00-03:00"/>
+        <performer>
+          <function>
+            <coding>
+              <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO"/>
+              <code value="225125"/>
+            </coding>
+          </function>
+          <actor>
+            <identifier>
+              <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0"/>
+              <value value="700501178672654"/>
+            </identifier>
+          </actor>
+        </performer>
+        <focalDevice>
+          <manipulated>
+            <reference value="urn:uuid:99d5aba6-6af5-4ca9-907b-4e881c745fa2"/>
+          </manipulated>
+        </focalDevice>
+      </Procedure>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:99d5aba6-6af5-4ca9-907b-4e881c745fa2"/>
+    <resource>
+      <Device>
+        <meta>
+          <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BROrtesesProtesesMateriais"/>
+        </meta>
+        <identifier>
+          <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRTabelaSUS"/>
+          <value value="0702100056"/>
+        </identifier>
+        <lotNumber value="2025C09M21D"/>
+        <patient>
+          <identifier>
+            <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0"/>
+            <value value="06587682049"/>
+          </identifier>
+        </patient>
+      </Device>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:8557ab99-b5fc-4589-9c46-176083bbc233"/>
+    <resource>
+      <SupplyDelivery>
+        <meta>
+          <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BREntregaSuprimentos"/>
+        </meta>
+        <identifier>
+          <system value="http://www.saude.gov.br/fhir/r4/NamingSystem/BRNotaFiscal"/>
+          <value value="52625345675"/>
+        </identifier>
+        <patient>
+          <identifier>
+            <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0"/>
+            <value value="06587682049"/>
+          </identifier>
+        </patient>
+        <suppliedItem>
+          <itemReference>
+            <reference value="urn:uuid:99d5aba6-6af5-4ca9-907b-4e881c745fa2"/>
+            <type value="Device"/>
+          </itemReference>
+        </suppliedItem>
+        <supplier>
+          <identifier>
+            <system value="https://saude.gov.br/fhir/sid/cnpj"/>
+            <value value="00026323000154"/>
+          </identifier>
+        </supplier>
+      </SupplyDelivery>
+    </resource>
+  </entry>
+</Bundle>

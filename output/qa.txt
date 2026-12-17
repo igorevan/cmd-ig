@@ -1,33 +1,421 @@
 CMDRNDSIG : Validation Results
 =========================================
 
-err = 1, warn = 9, info = 1, broken links = 6
-IG Publisher Version: 3.0.11
-Generated Wed Dec 16 15:03:16 BRT 2026. FHIR version 4.0.1 for br.gov.saude.cmd.fhir#1.0.0 (canonical = https://fhir.saude.gov.br/cmd)
- Build Errors : 6 / 9 / 0
- /home/igor/cmd-ig/input/myig : 1 / 0 / 2
+err = 9, warn = 156, info = 44, broken links = 0
+IG Publisher Version: 3.0.11 Out of date - current version is null
+Generated Thu Dec 17 15:50:20 BRT 2026. FHIR version 4.0.1 for br.gov.saude.cmd.fhir#1.0.0 (canonical = https://fhir.saude.gov.br/cmd)
+ Build Errors : 6 / 1 / 0
+ /home/igor/cmd-ig/input/examples/Example-CMD-01-identificado : 2 / 3 / 7
+ /home/igor/cmd-ig/input/examples/Example-CMD-02-nao-identificado : 0 / 4 / 2
+ /home/igor/cmd-ig/input/examples/Example-CMD-03 : 0 / 7 / 6
+ /home/igor/cmd-ig/input/examples/Example-CMD-04 : 0 / 8 / 7
+ /home/igor/cmd-ig/input/examples/Example-CMD-05 : 0 / 8 / 7
+ /home/igor/cmd-ig/input/myig : 0 / 0 / 2
+ /home/igor/cmd-ig/input/resources/CodeSystem-BRCBO : 0 / 1 / 3
+ /home/igor/cmd-ig/input/resources/CodeSystem-BRCIAP2 : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/CodeSystem-BRCID10 : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/CodeSystem-BRCaraterAtendimento : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/CodeSystem-BREstabelecimentosCNPJ : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/CodeSystem-BRFornecedoresAnvisa : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/CodeSystem-BRJustificativaIndividuoNaoIdentificado : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/CodeSystem-BRModalidadeAssistencial : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/CodeSystem-BRPapelProblemaDiagnostico : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/CodeSystem-BRProcedencia : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/CodeSystem-BRResponsabilidadeParticipante : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/CodeSystem-BRTerceirosBrasil : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/CodeSystem-BRTipoDocumento : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/CodeSystem-BRTipoIdentificador : 0 / 4 / 3
+ /home/igor/cmd-ig/input/resources/StructureDefinition-BRConjuntoMinimoDados-1.1 : 1 / 17 / 3
+ /home/igor/cmd-ig/input/resources/StructureDefinition-BRContatoAssistencial-1.0 : 0 / 36 / 2
+ /home/igor/cmd-ig/input/resources/StructureDefinition-BREntregaSuprimentos : 0 / 16 / 2
+ /home/igor/cmd-ig/input/resources/StructureDefinition-BRFinanciamento-1.0 : 0 / 2 / 2
+ /home/igor/cmd-ig/input/resources/StructureDefinition-BRIdentificacaoEquipe-1.0 : 0 / 1 / 2
+ /home/igor/cmd-ig/input/resources/StructureDefinition-BRIndividuoNaoIdentificado-1.0 : 0 / 0 / 2
+ /home/igor/cmd-ig/input/resources/StructureDefinition-BROcupacao-1.0 : 0 / 0 / 2
+ /home/igor/cmd-ig/input/resources/StructureDefinition-BROutrasInformacoes : 0 / 1 / 2
+ /home/igor/cmd-ig/input/resources/StructureDefinition-BRProblemaDiagnostico : 0 / 6 / 2
+ /home/igor/cmd-ig/input/resources/StructureDefinition-BRProcedimentoRealizado-1.0 : 0 / 42 / 2
+ /home/igor/cmd-ig/input/resources/StructureDefinition-BRQuantidade-1.0 : 0 / 0 / 2
+ /home/igor/cmd-ig/input/resources/ValueSet-BRCaraterAtendimento-1.0 : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/ValueSet-BRCategoriaCondicao : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/ValueSet-BREstadoContatoAssistencial-1.0 : 0 / 1 / 5
+ /home/igor/cmd-ig/input/resources/ValueSet-BREstadoDocumento-1.0 : 0 / 1 / 5
+ /home/igor/cmd-ig/input/resources/ValueSet-BREstadoEvento-1.0 : 0 / 1 / 17
+ /home/igor/cmd-ig/input/resources/ValueSet-BREstadoResolucaoDiagnosticoProblema-1.0 : 0 / 1 / 7
+ /home/igor/cmd-ig/input/resources/ValueSet-BRFornecedoresOPM : 0 / 4 / 1
+ /home/igor/cmd-ig/input/resources/ValueSet-BRJustificativaIndividuoNaoIdentificado-1.0 : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/ValueSet-BRModalidadeAssistencial-1.0 : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/ValueSet-BRMotivoDesfecho-1.0 : 0 / 4 / 1
+ /home/igor/cmd-ig/input/resources/ValueSet-BROcupacao-1.0 : 0 / 1 / 3
+ /home/igor/cmd-ig/input/resources/ValueSet-BRPapelProblemaDiagnostico : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/ValueSet-BRProblemaDiagnostico : 0 / 1 / 3
+ /home/igor/cmd-ig/input/resources/ValueSet-BRProcedencia-1.0 : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/ValueSet-BRProcedimentosNacionais-1.0 : 0 / 5 / 1
+ /home/igor/cmd-ig/input/resources/ValueSet-BRResponsabilidadeParticipante-1.0 : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/ValueSet-BRSexo-1.0 : 0 / 1 / 4
+ /home/igor/cmd-ig/input/resources/ValueSet-BRTipoDocumento-1.0 : 0 / 1 / 1
+ /home/igor/cmd-ig/input/resources/ValueSet-BRTipoIdentificadorProcedimento-1.0 : 0 / 1 / 1
 </table>
 
 == n/a ==
-WARNING: /home/igor/cmd-ig/output/pt-BR/index.xml#/div: The element 'style' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
-WARNING: /home/igor/cmd-ig/output/pt-BR/forms.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
-WARNING: /home/igor/cmd-ig/output/index.xml#/div: The element 'style' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
-WARNING: /home/igor/cmd-ig/output/forms.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
-WARNING: /home/igor/cmd-ig/output/history.html: This IG generates a page named 'history.html'. That file name is reserved by the publication process, which replaces it with the directory of published versions when the IG is published, so the content generated here will be overwritten and lost. Rename the page to something else (e.g. test-history.html).
-ERROR: pt-BR/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/ul/li/a at Line 253, column 12: The link '../definitions.xml.zip' for "Definições em XML (.zip)" cannot be resolved
-ERROR: pt-BR/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/ul/li/a at Line 256, column 12: The link '../definitions.json.zip' for "Definições em JSON (.zip)" cannot be resolved
-ERROR: pt-BR/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/ul/li/a at Line 259, column 12: The link '../definitions.ttl.zip' for "Definições em Turtle/RDF (.zip)" cannot be resolved
-ERROR: pt-BR/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/ul/li/a at Line 274, column 12: The link '../examples.xml.zip' for "Exemplos em XML (.zip)" cannot be resolved
-ERROR: pt-BR/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/ul/li/a at Line 277, column 12: The link '../examples.json.zip' for "Exemplos em JSON (.zip)" cannot be resolved
-ERROR: pt-BR/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/ul/li/a at Line 280, column 12: The link '../examples.ttl.zip' for "Exemplos em Turtle/RDF (.zip)" cannot be resolved
-WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
-WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
-WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
-WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide
+WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource StructureDefinition/BROcupacao-1.0.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+ERROR: There are multiple resources with the same title [Classificação Brasileira de Ocupações (CBO)].  This is not allowed because it produces duplicate entries in the table of contents.
+ERROR: There are multiple resources with the same title [Classificação do papel de um problema/diagnóstico].  This is not allowed because it produces duplicate entries in the table of contents.
+ERROR: There are multiple resources with the same title [Justificativa da Impossibilidade de Identificação do Indivíduo].  This is not allowed because it produces duplicate entries in the table of contents.
+ERROR: There are multiple resources with the same title [Modalidade Assistencial].  This is not allowed because it produces duplicate entries in the table of contents.
+ERROR: There are multiple resources with the same title [Responsabilidade no Contato Assistencial].  This is not allowed because it produces duplicate entries in the table of contents.
+ERROR: There are multiple resources with the same title [Tipo de Documento].  This is not allowed because it produces duplicate entries in the table of contents.
+
+
+== input/examples/Example-CMD-01-identificado.json ==
+INFORMATION: Bundle/Example-CMD-01-identificado: Bundle.entry[0].resource.section[0]: Este elemento não corresponde a nenhuma fatia conhecida defined in the profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1|1.0.0 (isto pode não ser um problema, mas deve verificar se não se destina a corresponder a uma fatia)
+INFORMATION: Bundle/Example-CMD-01-identificado: Bundle.entry[0].resource.section[2]: Este elemento não corresponde a nenhuma fatia conhecida defined in the profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1|1.0.0 (isto pode não ser um problema, mas deve verificar se não se destina a corresponder a uma fatia)
+INFORMATION: Bundle/Example-CMD-01-identificado: Bundle.entry[0].resource.section[3]: Este elemento não corresponde a nenhuma fatia conhecida defined in the profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1|1.0.0 (isto pode não ser um problema, mas deve verificar se não se destina a corresponder a uma fatia)
+INFORMATION: Bundle/Example-CMD-01-identificado: Bundle.entry[0].resource.section[4]: Este elemento não corresponde a nenhuma fatia conhecida defined in the profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1|1.0.0 (isto pode não ser um problema, mas deve verificar se não se destina a corresponder a uma fatia)
+INFORMATION: Bundle/Example-CMD-01-identificado: Bundle.entry[0].resource.section[5]: Este elemento não corresponde a nenhuma fatia conhecida defined in the profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1|1.0.0 (isto pode não ser um problema, mas deve verificar se não se destina a corresponder a uma fatia)
+ERROR: Bundle/Example-CMD-01-identificado: Bundle.entry[0].resource: Slice 'Composition.section:informacoesContatoAssistencial': a matching slice is required, but not found (from http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1|1.0.0). Note that other slices are allowed in addition to this required slice
+ERROR: Bundle/Example-CMD-01-identificado: Bundle.entry[0].resource: Slice 'Composition.section:procedimentosRealizados': a matching slice is required, but not found (from http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1|1.0.0). Note that other slices are allowed in addition to this required slice
+WARNING: Bundle/Example-CMD-01-identificado: Bundle.entry[0].resource.subject.identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: Bundle/Example-CMD-01-identificado: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+WARNING: Bundle/Example-CMD-01-identificado: Bundle.entry[0].resource.attester[0].party.identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+
+
+== input/examples/Example-CMD-02-nao-identificado.json ==
+WARNING: Bundle/Example-CMD-02-nao-identificado: Bundle.entry[0].resource.subject: Uma referência sem uma referência ou identificador real deve ter um ecrã
+WARNING: Bundle/Example-CMD-02-nao-identificado: Bundle.entry[0].resource.subject.extension[0].extension[2].value.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'http://www.saude.gov.br/fhir/r4/CodeSystem/BRJustificativaIndividuoNaoIdentificado' version '01' could not be found, so the code cannot be validated. No versions of this code system are known
+WARNING: Bundle/Example-CMD-02-nao-identificado: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+WARNING: Bundle/Example-CMD-02-nao-identificado: Bundle.entry[0].resource.attester[0].party.identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+
+
+== input/examples/Example-CMD-03.json ==
+WARNING: Bundle/Example-CMD-03: Bundle.entry[0].resource.subject.identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: Bundle/Example-CMD-03: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+WARNING: Bundle/Example-CMD-03: Bundle.entry[0].resource.attester[0].party.identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+INFORMATION: Bundle/Example-CMD-03: Bundle.entry[0].resource.section[0].entry[0]: O URL 'Encounter/1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-1' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
+WARNING: Bundle/Example-CMD-03: Bundle.entry[0].resource.section[0].entry[0]: Entry 1 matches the reference Encounter/1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-1 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1') is not a RESTful URL
+INFORMATION: Bundle/Example-CMD-03: Bundle.entry[0].resource.section[1].entry[0]: O URL 'Condition/1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-2' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
+WARNING: Bundle/Example-CMD-03: Bundle.entry[0].resource.section[1].entry[0]: Entry 2 matches the reference Condition/1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-2 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1') is not a RESTful URL
+INFORMATION: Bundle/Example-CMD-03: Bundle.entry[0].resource.section[2].entry[0]: O URL 'Procedure/1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-3' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
+WARNING: Bundle/Example-CMD-03: Bundle.entry[0].resource.section[2].entry[0]: Entry 3 matches the reference Procedure/1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-3 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1') is not a RESTful URL
+INFORMATION: Bundle/Example-CMD-03: Bundle.entry[0].resource.section[3].entry[0]: O URL 'Procedure/1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-4' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
+WARNING: Bundle/Example-CMD-03: Bundle.entry[0].resource.section[3].entry[0]: Entry 4 matches the reference Procedure/1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-4 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1') is not a RESTful URL
+
+
+== input/examples/Example-CMD-04.json ==
+WARNING: Bundle/Example-CMD-04: Bundle.entry[0].resource.subject.identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: Bundle/Example-CMD-04: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+WARNING: Bundle/Example-CMD-04: Bundle.entry[0].resource.attester[0].party.identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+INFORMATION: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[0].entry[0]: O URL 'Encounter/612b899a-7797-4891-b04a-ab86630c0640-c0m1-1' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
+WARNING: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[0].entry[0]: Entry 1 matches the reference Encounter/612b899a-7797-4891-b04a-ab86630c0640-c0m1-1 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('612b899a-7797-4891-b04a-ab86630c0640-c0m1') is not a RESTful URL
+INFORMATION: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[1].entry[0]: O URL 'Condition/612b899a-7797-4891-b04a-ab86630c0640-c0m1-2' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
+WARNING: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[1].entry[0]: Entry 2 matches the reference Condition/612b899a-7797-4891-b04a-ab86630c0640-c0m1-2 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('612b899a-7797-4891-b04a-ab86630c0640-c0m1') is not a RESTful URL
+INFORMATION: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[2].entry[0]: O URL 'Procedure/612b899a-7797-4891-b04a-ab86630c0640-c0m1-5' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
+WARNING: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[2].entry[0]: Entry 5 matches the reference Procedure/612b899a-7797-4891-b04a-ab86630c0640-c0m1-5 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('612b899a-7797-4891-b04a-ab86630c0640-c0m1') is not a RESTful URL
+INFORMATION: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[3].entry[0]: O URL 'Procedure/612b899a-7797-4891-b04a-ab86630c0640-c0m1-6' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
+WARNING: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[3].entry[0]: Entry 6 matches the reference Procedure/612b899a-7797-4891-b04a-ab86630c0640-c0m1-6 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('612b899a-7797-4891-b04a-ab86630c0640-c0m1') is not a RESTful URL
+INFORMATION: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[4].entry[0]: O URL 'Procedure/612b899a-7797-4891-b04a-ab86630c0640-c0m1-7' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
+WARNING: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[4].entry[0]: Entry 7 matches the reference Procedure/612b899a-7797-4891-b04a-ab86630c0640-c0m1-7 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('612b899a-7797-4891-b04a-ab86630c0640-c0m1') is not a RESTful URL
+
+
+== input/examples/Example-CMD-05.json ==
+WARNING: Bundle/Example-CMD-05: Bundle.entry[0].resource.subject.identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: Bundle/Example-CMD-05: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+WARNING: Bundle/Example-CMD-05: Bundle.entry[0].resource.attester[0].party.identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+INFORMATION: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[0].entry[0]: O URL 'Encounter/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-1' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
+WARNING: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[0].entry[0]: Entry 1 matches the reference Encounter/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-1 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('41ed1311-dab9-42e8-9950-d243449dca4e-c0m1') is not a RESTful URL
+INFORMATION: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[1].entry[0]: O URL 'Condition/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-2' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
+WARNING: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[1].entry[0]: Entry 2 matches the reference Condition/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-2 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('41ed1311-dab9-42e8-9950-d243449dca4e-c0m1') is not a RESTful URL
+INFORMATION: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[2].entry[0]: O URL 'Procedure/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-3' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
+WARNING: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[2].entry[0]: Entry 3 matches the reference Procedure/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-3 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('41ed1311-dab9-42e8-9950-d243449dca4e-c0m1') is not a RESTful URL
+INFORMATION: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[3].entry[0]: O URL 'Procedure/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-4' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
+WARNING: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[3].entry[0]: Entry 4 matches the reference Procedure/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-4 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('41ed1311-dab9-42e8-9950-d243449dca4e-c0m1') is not a RESTful URL
+INFORMATION: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[4].entry[0]: O URL 'Procedure/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-5' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
+WARNING: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[4].entry[0]: Entry 5 matches the reference Procedure/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-5 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('41ed1311-dab9-42e8-9950-d243449dca4e-c0m1') is not a RESTful URL
 
 
 == input/myig.xml ==
-ERROR: ImplementationGuide/br.gov.saude.cmd.fhir: ImplementationGuide.definition: ImplementationGuide.definition.resource: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/ImplementationGuide|4.0.1)
-INFORMATION: Resource: The resource ImplementationGuide/br.gov.saude.cmd.fhir could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== input/resources/CodeSystem-BRCBO.xml ==
+INFORMATION: CodeSystem/BRCBO: CodeSystem.property[0]: Esta propriedade tem apenas um código ('healthcare') e não um URI, pelo que não tem um significado claramente definido no ecossistema terminológico
+INFORMATION: CodeSystem/BRCBO: CodeSystem.property[1]: Esta propriedade tem apenas um código ('regulated') e não um URI, pelo que não tem um significado claramente definido no ecossistema terminológico
+
+
+== input/resources/CodeSystem-BRCIAP2.xml ==
+
+
+== input/resources/CodeSystem-BRCID10.xml ==
+
+
+== input/resources/CodeSystem-BRCaraterAtendimento.xml ==
+
+
+== input/resources/CodeSystem-BREstabelecimentosCNPJ.xml ==
+
+
+== input/resources/CodeSystem-BRFornecedoresAnvisa.xml ==
+
+
+== input/resources/CodeSystem-BRJustificativaIndividuoNaoIdentificado.xml ==
+
+
+== input/resources/CodeSystem-BRModalidadeAssistencial.xml ==
+
+
+== input/resources/CodeSystem-BRPapelProblemaDiagnostico.xml ==
+
+
+== input/resources/CodeSystem-BRProcedencia.xml ==
+
+
+== input/resources/CodeSystem-BRResponsabilidadeParticipante.xml ==
+
+
+== input/resources/CodeSystem-BRTerceirosBrasil.xml ==
+
+
+== input/resources/CodeSystem-BRTipoDocumento.xml ==
+
+
+== input/resources/CodeSystem-BRTipoIdentificador.xml ==
+INFORMATION: CodeSystem/BRTipoIdentificador: CodeSystem.property[0]: O tipo da propriedade 'code' é 'código', mas não foi encontrada nenhuma informação ValueSet, pelo que os códigos serão validados como códigos internos
+INFORMATION: CodeSystem/BRTipoIdentificador: CodeSystem.property[0]: Esta propriedade tem apenas um código ('use') e não um URI, pelo que não tem um significado claramente definido no ecossistema terminológico
+WARNING: CodeSystem/BRTipoIdentificador: CodeSystem.concept[0].property[0]: O código 'procedure' não é um código válido neste sistema de códigos
+WARNING: CodeSystem/BRTipoIdentificador: CodeSystem.concept[1].property[0]: O código 'patient' não é um código válido neste sistema de códigos
+WARNING: CodeSystem/BRTipoIdentificador: CodeSystem.concept[27].property[0]: O código 'organization' não é um código válido neste sistema de códigos
+
+
+== input/resources/StructureDefinition-BRConjuntoMinimoDados-1.1.xml ==
+WARNING: StructureDefinition.differential.element[17]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0 on Composition.subject is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[36]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0 on Composition.author is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[52]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0 on Composition.attester.party is valid constraint on the base because it is not known
+ERROR: StructureDefinition.snapshot.element[116]: The slice definition for Composition.section has a minimum of 1 but the slices add up to a minimum of 2
+WARNING: StructureDefinition/BRConjuntoMinimoDados-1.1: StructureDefinition.snapshot.element[35].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/BRConjuntoMinimoDados-1.1: StructureDefinition.snapshot.element[72].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+WARNING: StructureDefinition/BRConjuntoMinimoDados-1.1: StructureDefinition.snapshot.element[95].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0'
+WARNING: StructureDefinition/BRConjuntoMinimoDados-1.1: StructureDefinition.differential.element[17].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/BRConjuntoMinimoDados-1.1: StructureDefinition.differential.element[36].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+WARNING: StructureDefinition/BRConjuntoMinimoDados-1.1: StructureDefinition.differential.element[52].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0'
+WARNING: StructureDefinition/BRConjuntoMinimoDados-1.1: StructureDefinition.differential.element[17].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/BRConjuntoMinimoDados-1.1: StructureDefinition.differential.element[36].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0
+WARNING: StructureDefinition/BRConjuntoMinimoDados-1.1: StructureDefinition.differential.element[52].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0
+WARNING: StructureDefinition/BRConjuntoMinimoDados-1.1: StructureDefinition.snapshot.element[0].constraint[5]: ident-2: O lado esquerdo é inerentemente uma coleção, pelo que a expressão 'subject.identifier.value = %context.subject.identifier.value' pode falhar ou devolver falso se houver mais do que um item no conteúdo que está a ser avaliado
+WARNING: StructureDefinition/BRConjuntoMinimoDados-1.1: StructureDefinition.snapshot.element[11].fixed.ofType(CodeableConcept): Para o tipo complexo CodeableConcept, considere a possibilidade de utilizar um padrão em vez de um valor fixo para evitar restringir demasiado a instância
+WARNING: StructureDefinition/BRConjuntoMinimoDados-1.1: StructureDefinition.snapshot.element[35].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/BRConjuntoMinimoDados-1.1: StructureDefinition.snapshot.element[72].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0
+WARNING: StructureDefinition/BRConjuntoMinimoDados-1.1: StructureDefinition.snapshot.element[95].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0
+
+
+== input/resources/StructureDefinition-BRContatoAssistencial-1.0.xml ==
+WARNING: StructureDefinition.differential.element[19]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0 on Encounter.subject is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[47]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0 on Encounter.participant.individual is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[47]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLotacaoProfissional-1.0 on Encounter.participant.individual is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[64]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRObservacaoDescritiva-1.0 on Encounter.reasonReference is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[117]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLocalAtendimento-1.0 on Encounter.location.location is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[125]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0 on Encounter.serviceProvider is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[125]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0 on Encounter.serviceProvider is valid constraint on the base because it is not known
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.snapshot.element[45].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.snapshot.element[101].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0'
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.snapshot.element[101].type[0].targetProfile[1]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLotacaoProfissional-1.0'
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.snapshot.element[124].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRObservacaoDescritiva-1.0'
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.snapshot.element[217].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLocalAtendimento-1.0'
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.snapshot.element[227].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.snapshot.element[227].type[0].targetProfile[1]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0'
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.differential.element[19].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.differential.element[47].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0'
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.differential.element[47].type[0].targetProfile[1]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLotacaoProfissional-1.0'
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.differential.element[64].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRObservacaoDescritiva-1.0'
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.differential.element[117].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLocalAtendimento-1.0'
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.differential.element[125].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.differential.element[125].type[0].targetProfile[1]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0'
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.differential.element[19].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.differential.element[47].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.differential.element[47].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLotacaoProfissional-1.0
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.differential.element[64].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRObservacaoDescritiva-1.0
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.differential.element[117].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLocalAtendimento-1.0
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.differential.element[125].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.differential.element[125].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.snapshot.element[45].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.snapshot.element[101].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.snapshot.element[101].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLotacaoProfissional-1.0
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.snapshot.element[124].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRObservacaoDescritiva-1.0
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.snapshot.element[217].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLocalAtendimento-1.0
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.snapshot.element[227].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0
+WARNING: StructureDefinition/BRContatoAssistencial-1.0: StructureDefinition.snapshot.element[227].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0
+
+
+== input/resources/StructureDefinition-BREntregaSuprimentos.xml ==
+WARNING: StructureDefinition.differential.element[4]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0 on SupplyDelivery.patient is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[14]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BROrtesesProtesesMateriais on SupplyDelivery.suppliedItem.item[x] is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[15]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0 on SupplyDelivery.supplier is valid constraint on the base because it is not known
+WARNING: StructureDefinition/BREntregaSuprimentos: StructureDefinition.snapshot.element[21].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/BREntregaSuprimentos: StructureDefinition.snapshot.element[62].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BROrtesesProtesesMateriais'
+WARNING: StructureDefinition/BREntregaSuprimentos: StructureDefinition.snapshot.element[64].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0'
+WARNING: StructureDefinition/BREntregaSuprimentos: StructureDefinition.differential.element[4].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/BREntregaSuprimentos: StructureDefinition.differential.element[14].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BROrtesesProtesesMateriais'
+WARNING: StructureDefinition/BREntregaSuprimentos: StructureDefinition.differential.element[15].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0'
+WARNING: StructureDefinition/BREntregaSuprimentos: StructureDefinition.differential.element[4].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/BREntregaSuprimentos: StructureDefinition.differential.element[14].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BROrtesesProtesesMateriais
+WARNING: StructureDefinition/BREntregaSuprimentos: StructureDefinition.differential.element[15].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0
+WARNING: StructureDefinition/BREntregaSuprimentos: StructureDefinition.snapshot.element[21].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/BREntregaSuprimentos: StructureDefinition.snapshot.element[62].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BROrtesesProtesesMateriais
+WARNING: StructureDefinition/BREntregaSuprimentos: StructureDefinition.snapshot.element[64].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0
+
+
+== input/resources/StructureDefinition-BRFinanciamento-1.0.xml ==
+WARNING: StructureDefinition/BRFinanciamento-1.0: StructureDefinition.snapshot.element[4].binding.valueSet: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/ValueSet/BRFinanciamento-1.0'
+WARNING: StructureDefinition/BRFinanciamento-1.0: StructureDefinition.differential.element[2].binding.valueSet: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/ValueSet/BRFinanciamento-1.0'
+
+
+== input/resources/StructureDefinition-BRIdentificacaoEquipe-1.0.xml ==
+
+
+== input/resources/StructureDefinition-BRIndividuoNaoIdentificado-1.0.xml ==
+
+
+== input/resources/StructureDefinition-BROcupacao-1.0.xml ==
+
+
+== input/resources/StructureDefinition-BROutrasInformacoes.xml ==
+
+
+== input/resources/StructureDefinition-BRProblemaDiagnostico.xml ==
+WARNING: StructureDefinition.differential.element[22]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0 on Condition.subject is valid constraint on the base because it is not known
+WARNING: StructureDefinition/BRProblemaDiagnostico: StructureDefinition.snapshot.element[38].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/BRProblemaDiagnostico: StructureDefinition.differential.element[22].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/BRProblemaDiagnostico: StructureDefinition.differential.element[22].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/BRProblemaDiagnostico: StructureDefinition.snapshot.element[38].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+
+
+== input/resources/StructureDefinition-BRProcedimentoRealizado-1.0.xml ==
+WARNING: StructureDefinition.differential.element[32]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0 on Procedure.subject is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[61]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0 on Procedure.performer.actor is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[61]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLotacaoProfissional-1.0 on Procedure.performer.actor is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[61]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0 on Procedure.performer.actor is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[61]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0 on Procedure.performer.actor is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[72]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0 on Procedure.performer.onBehalfOf is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[72]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0 on Procedure.performer.onBehalfOf is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[97]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BROrtesesProtesesMateriais on Procedure.focalDevice.manipulated is valid constraint on the base because it is not known
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.snapshot.element[53].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.snapshot.element[109].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0'
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.snapshot.element[109].type[0].targetProfile[1]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLotacaoProfissional-1.0'
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.snapshot.element[109].type[0].targetProfile[2]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.snapshot.element[109].type[0].targetProfile[3]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0'
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.snapshot.element[124].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.snapshot.element[124].type[0].targetProfile[1]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0'
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.snapshot.element[159].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BROrtesesProtesesMateriais'
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.differential.element[32].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.differential.element[61].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0'
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.differential.element[61].type[0].targetProfile[1]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLotacaoProfissional-1.0'
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.differential.element[61].type[0].targetProfile[2]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.differential.element[61].type[0].targetProfile[3]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0'
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.differential.element[72].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.differential.element[72].type[0].targetProfile[1]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0'
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.differential.element[97].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BROrtesesProtesesMateriais'
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.differential.element[32].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.differential.element[61].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.differential.element[61].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLotacaoProfissional-1.0
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.differential.element[61].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.differential.element[61].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.differential.element[72].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.differential.element[72].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.differential.element[97].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BROrtesesProtesesMateriais
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.snapshot.element[18].fixed.ofType(CodeableConcept): Para o tipo complexo CodeableConcept, considere a possibilidade de utilizar um padrão em vez de um valor fixo para evitar restringir demasiado a instância
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.snapshot.element[53].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.snapshot.element[109].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.snapshot.element[109].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLotacaoProfissional-1.0
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.snapshot.element[109].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.snapshot.element[109].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.snapshot.element[124].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.snapshot.element[124].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0
+WARNING: StructureDefinition/BRProcedimentoRealizado-1.0: StructureDefinition.snapshot.element[159].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BROrtesesProtesesMateriais
+
+
+== input/resources/StructureDefinition-BRQuantidade-1.0.xml ==
+
+
+== input/resources/ValueSet-BRCaraterAtendimento-1.0.xml ==
+
+
+== input/resources/ValueSet-BRCategoriaCondicao.xml ==
+
+
+== input/resources/ValueSet-BREstadoContatoAssistencial-1.0.xml ==
+INFORMATION: ValueSet/BREstadoContatoAssistencial-1.0: ValueSet.compose.include[0].concept[0]: Wrong Display Name 'Contato Assistencial finalizado ou concluído' for http://hl7.org/fhir/encounter-status#finished. Valid display is 'Finished' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/BREstadoContatoAssistencial-1.0: ValueSet.compose.include[0].concept[1]: Wrong Display Name 'Contato Assistencial anulado por informação errada' for http://hl7.org/fhir/encounter-status#entered-in-error. Valid display is 'Entered in Error' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+
+
+== input/resources/ValueSet-BREstadoDocumento-1.0.xml ==
+
+
+== input/resources/ValueSet-BREstadoEvento-1.0.xml ==
+INFORMATION: ValueSet/BREstadoEvento-1.0: ValueSet.compose.include[0].concept[0]: Wrong Display Name 'Pré-procedimento' for http://hl7.org/fhir/event-status#preparation. Valid display is 'Preparation' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/BREstadoEvento-1.0: ValueSet.compose.include[0].concept[1]: Wrong Display Name 'Em andamento' for http://hl7.org/fhir/event-status#in-progress. Valid display is 'In Progress' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/BREstadoEvento-1.0: ValueSet.compose.include[0].concept[2]: Wrong Display Name 'Não Realizado' for http://hl7.org/fhir/event-status#not-done. Valid display is 'Not Done' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/BREstadoEvento-1.0: ValueSet.compose.include[0].concept[3]: Wrong Display Name 'Suspenso' for http://hl7.org/fhir/event-status#on-hold. Valid display is 'On Hold' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/BREstadoEvento-1.0: ValueSet.compose.include[0].concept[4]: Wrong Display Name 'Cancelado' for http://hl7.org/fhir/event-status#stopped. Valid display is 'Stopped' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/BREstadoEvento-1.0: ValueSet.compose.include[0].concept[5]: Wrong Display Name 'Completado' for http://hl7.org/fhir/event-status#completed. Valid display is 'Completed' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/BREstadoEvento-1.0: ValueSet.compose.include[0].concept[6]: Wrong Display Name 'Desconhecido' for http://hl7.org/fhir/event-status#unknown. Valid display is 'Unknown' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/BREstadoEvento-1.0: ValueSet.compose.include[0].concept[7]: Wrong Display Name 'Entrada com erro' for http://hl7.org/fhir/event-status#entered-in-error. Valid display is 'Entered in Error' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+
+
+== input/resources/ValueSet-BREstadoResolucaoDiagnosticoProblema-1.0.xml ==
+INFORMATION: ValueSet/BREstadoResolucaoDiagnosticoProblema-1.0: ValueSet.compose.include[0].concept[0]: Wrong Display Name 'Ativo' for http://terminology.hl7.org/CodeSystem/condition-clinical#active. Valid display is 'Active' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/BREstadoResolucaoDiagnosticoProblema-1.0: ValueSet.compose.include[0].concept[1]: Wrong Display Name 'Recorrente' for http://terminology.hl7.org/CodeSystem/condition-clinical#recurrence. Valid display is 'Recurrence' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/BREstadoResolucaoDiagnosticoProblema-1.0: ValueSet.compose.include[0].concept[2]: Wrong Display Name 'Recidiva' for http://terminology.hl7.org/CodeSystem/condition-clinical#relapse. Valid display is 'Relapse' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/BREstadoResolucaoDiagnosticoProblema-1.0: ValueSet.compose.include[0].concept[3]: Wrong Display Name 'Inativo' for http://terminology.hl7.org/CodeSystem/condition-clinical#inactive. Valid display is 'Inactive' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/BREstadoResolucaoDiagnosticoProblema-1.0: ValueSet.compose.include[0].concept[4]: Wrong Display Name 'Remissão' for http://terminology.hl7.org/CodeSystem/condition-clinical#remission. Valid display is 'Remission' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/BREstadoResolucaoDiagnosticoProblema-1.0: ValueSet.compose.include[0].concept[5]: Wrong Display Name 'Resolvido' for http://terminology.hl7.org/CodeSystem/condition-clinical#resolved. Valid display is 'Resolved' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+
+
+== input/resources/ValueSet-BRFornecedoresOPM.xml ==
+WARNING: ValueSet/FornecedoresOPM: ValueSet.compose.include[2].system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/CodeSystem/BRMantenedoras'
+WARNING: ValueSet.where(id = 'FornecedoresOPM'): Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'http://www.saude.gov.br/fhir/r4/CodeSystem/BRMantenedoras' could not be found, so the value set cannot be expanded
+
+
+== input/resources/ValueSet-BRJustificativaIndividuoNaoIdentificado-1.0.xml ==
+
+
+== input/resources/ValueSet-BRModalidadeAssistencial-1.0.xml ==
+
+
+== input/resources/ValueSet-BRMotivoDesfecho-1.0.xml ==
+WARNING: ValueSet/BRMotivoDesfecho-1.0: ValueSet.compose.include[0].system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/CodeSystem/BRMotivoDesfecho'
+WARNING: ValueSet.where(id = 'BRMotivoDesfecho-1.0'): Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'http://www.saude.gov.br/fhir/r4/CodeSystem/BRMotivoDesfecho' could not be found, so the value set cannot be expanded
+
+
+== input/resources/ValueSet-BROcupacao-1.0.xml ==
+INFORMATION: ValueSet.where(id = 'BROcupacao-1.0'): The value set expansion is too large, and only a subset has been displayed
+
+
+== input/resources/ValueSet-BRPapelProblemaDiagnostico.xml ==
+
+
+== input/resources/ValueSet-BRProblemaDiagnostico.xml ==
+INFORMATION: ValueSet.where(id = 'BRProblemaDiagnostico'): The value set expansion is too large, and only a subset has been displayed
+
+
+== input/resources/ValueSet-BRProcedencia-1.0.xml ==
+
+
+== input/resources/ValueSet-BRProcedimentosNacionais-1.0.xml ==
+WARNING: ValueSet/BRProcedimentosNacionais-1.0: ValueSet.compose.include[0].system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBHPMTUSS'
+WARNING: ValueSet/BRProcedimentosNacionais-1.0: ValueSet.compose.include[1].system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/CodeSystem/BRTabelaSUS'
+WARNING: ValueSet.where(id = 'BRProcedimentosNacionais-1.0'): Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBHPMTUSS' could not be found, so the value set cannot be expanded
+
+
+== input/resources/ValueSet-BRResponsabilidadeParticipante-1.0.xml ==
+
+
+== input/resources/ValueSet-BRSexo-1.0.xml ==
+INFORMATION: ValueSet/BRSexo-1.0: ValueSet.compose.include[0].concept[0]: Wrong Display Name 'Masculino' for http://hl7.org/fhir/administrative-gender#male. Valid display is 'Male' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/BRSexo-1.0: ValueSet.compose.include[0].concept[1]: Wrong Display Name 'Feminino' for http://hl7.org/fhir/administrative-gender#female. Valid display is 'Female' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/BRSexo-1.0: ValueSet.compose.include[0].concept[2]: Wrong Display Name 'Ignorado' for http://hl7.org/fhir/administrative-gender#unknown. Valid display is 'Unknown' (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+
+
+== input/resources/ValueSet-BRTipoDocumento-1.0.xml ==
+
+
+== input/resources/ValueSet-BRTipoIdentificadorProcedimento-1.0.xml ==
 
 

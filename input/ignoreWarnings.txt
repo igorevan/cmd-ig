@@ -1,3 +1,26 @@
 == Suppressed Messages ==
 
 # Relacionado às documentações dentro do IG
+%is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)%
+
+# Outros erros
+The Implementation Guide contains no examples for this extension
+The Implementation Guide contains no examples for this profile
+%in a future version of the IG Publisher, the build will stop here, and the ci-build will refuse to build the IG%
+%history.html%
+%An HTML fragment from the set%
+%The HTML fragment%
+
+# Erros relacionados as especificações da RNDS
+%have an OID assigned%
+
+# Errors relacionados as particularidades dos CodeSystems e ValueSets da RNDS
+%Reference to draft%
+%http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet%
+Esta propriedade tem apenas um código ('healthcare') e não um URI, pelo que não tem um significado claramente definido no ecossistema terminológico
+Esta propriedade tem apenas um código ('regulated') e não um URI, pelo que não tem um significado claramente definido no ecossistema terminológico
+
+# Errors relacionados a referência aos recursos Patient, Practitioner, Encounter and Organization
+%StructureDefinition/BRIndividuo-1.0%
+%StructureDefinition/BREstabelecimentoSaude-1.0%
+%StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0%

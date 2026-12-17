@@ -1,4 +1,312 @@
 [{
+  "id" : "BRCBO",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO",
+  "version" : "1.0.0",
+  "name" : "BRCBO"
+},
+{
+  "id" : "BRCIAP2",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCIAP2",
+  "version" : "1.0.0",
+  "name" : "BRCIAP2"
+},
+{
+  "id" : "BRCID10",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCID10",
+  "version" : "1.0.0",
+  "name" : "BRCID10"
+},
+{
+  "id" : "BRCaraterAtendimento",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCaraterAtendimento",
+  "version" : "1.0.0",
+  "name" : "BRCaraterAtendimento"
+},
+{
+  "id" : "BREstabelecimentosCNPJ",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BREstabelecimentosCNPJ",
+  "version" : "1.0.0",
+  "name" : "BREstabelecimentoCNPJ"
+},
+{
+  "id" : "BRFornecedoresAnvisa",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRFornecedoresAnvisa",
+  "version" : "1.0.0",
+  "name" : "BRFornecedoresAnvisa"
+},
+{
+  "id" : "BRJustificativaIndividuoNaoIdentificado",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRJustificativaIndividuoNaoIdentificado",
+  "version" : "1.0.0",
+  "name" : "BRJustificativaIndividuoNaoIdentificado"
+},
+{
+  "id" : "BRModalidadeAssistencial",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRModalidadeAssistencial",
+  "version" : "1.0.0",
+  "name" : "BRModalidadeAssistencial"
+},
+{
+  "id" : "BRPapelProblemaDiagnostico",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRPapelProblemaDiagnostico",
+  "version" : "1.0.0",
+  "name" : "BRPapelProblemaDiagnostico"
+},
+{
+  "id" : "BRProcedencia",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRProcedencia",
+  "version" : "1.0.0",
+  "name" : "BRProcedencia"
+},
+{
+  "id" : "BRResponsabilidadeParticipante",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRResponsabilidadeParticipante",
+  "version" : "1.0.0",
+  "name" : "BRResponsabilidadeParticipante"
+},
+{
+  "id" : "BRTerceirosBrasil",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTerceirosBrasil",
+  "version" : "1.0.0",
+  "name" : "BRTerceirosBrasil"
+},
+{
+  "id" : "BRTipoDocumento",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoDocumento",
+  "version" : "1.0.0",
+  "name" : "BRTipoDocumento"
+},
+{
+  "id" : "BRTipoIdentificador",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoIdentificador",
+  "version" : "1.0.0",
+  "name" : "BRTipoIdentificador"
+},
+{
+  "id" : "BRConjuntoMinimoDados-1.1",
+  "type" : "StructureDefinition",
+  "url" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1",
+  "version" : "1.0.0",
+  "name" : "BRConjuntoMinimoDados"
+},
+{
+  "id" : "BRContatoAssistencial-1.0",
+  "type" : "StructureDefinition",
+  "url" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRContatoAssistencial-1.0",
+  "version" : "1.0.0",
+  "name" : "BRContatoAssistencial"
+},
+{
+  "id" : "BREntregaSuprimentos",
+  "type" : "StructureDefinition",
+  "url" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BREntregaSuprimentos",
+  "version" : "1.0.0",
+  "name" : "BREntregaSuprimentos"
+},
+{
+  "id" : "BRFinanciamento-1.0",
+  "type" : "StructureDefinition",
+  "url" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRFinanciamento-1.0",
+  "version" : "1.0.0",
+  "name" : "BRFinanciamento"
+},
+{
+  "id" : "BRIdentificacaoEquipe-1.0",
+  "type" : "StructureDefinition",
+  "url" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIdentificacaoEquipe-1.0",
+  "version" : "1.0.0",
+  "name" : "BRIdentificacaoEquipe"
+},
+{
+  "id" : "BRIndividuoNaoIdentificado-1.0",
+  "type" : "StructureDefinition",
+  "url" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuoNaoIdentificado-1.0",
+  "version" : "1.0.0",
+  "name" : "BRIndividuoNaoIdentificado"
+},
+{
+  "id" : "BROcupacao-1.0",
+  "type" : "StructureDefinition",
+  "url" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BROcupacao-1.0",
+  "version" : "1.0.0",
+  "name" : "BROcupacao"
+},
+{
+  "id" : "BROutrasInformacoes",
+  "type" : "StructureDefinition",
+  "url" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BROutrasInformacoes",
+  "version" : "1.0.0",
+  "name" : "BROutrasInformacoes"
+},
+{
+  "id" : "BRProblemaDiagnostico",
+  "type" : "StructureDefinition",
+  "url" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProblemaDiagnostico",
+  "version" : "1.0.0",
+  "name" : "BRProblemaDiagnostico"
+},
+{
+  "id" : "BRProcedimentoRealizado-1.0",
+  "type" : "StructureDefinition",
+  "url" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProcedimentoRealizado-1.0",
+  "version" : "1.0.0",
+  "name" : "BRProcedimentoRealizado"
+},
+{
+  "id" : "BRQuantidade-1.0",
+  "type" : "StructureDefinition",
+  "url" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRQuantidade-1.0",
+  "version" : "1.0.0",
+  "name" : "BRQuantidade"
+},
+{
+  "id" : "BRCaraterAtendimento-1.0",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRCaraterAtendimento-1.0",
+  "version" : "1.0.0",
+  "name" : "BRCaraterAtendimento"
+},
+{
+  "id" : "BRCategoriaCondicao",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRCategoriaCondicao",
+  "version" : "1.0.0",
+  "name" : "BRCategoriaCondicao"
+},
+{
+  "id" : "BREstadoContatoAssistencial-1.0",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoContatoAssistencial-1.0",
+  "version" : "1.0.0",
+  "name" : "BREstadoContatoAssistencial"
+},
+{
+  "id" : "BREstadoDocumento-1.0",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoDocumento-1.0",
+  "version" : "1.0.0",
+  "name" : "BREstadoDocumento"
+},
+{
+  "id" : "BREstadoEvento-1.0",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoEvento-1.0",
+  "version" : "1.0.0",
+  "name" : "BREstadoEvento"
+},
+{
+  "id" : "BREstadoResolucaoDiagnosticoProblema-1.0",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoResolucaoDiagnosticoProblema-1.0",
+  "version" : "1.0.0",
+  "name" : "BREstadoResolucaoDiagnosticoProblema"
+},
+{
+  "id" : "BRJustificativaIndividuoNaoIdentificado-1.0",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRJustificativaIndividuoNaoIdentificado-1.0",
+  "version" : "1.0.0",
+  "name" : "BRJustificativaIndividuoNaoIdentificado"
+},
+{
+  "id" : "BRModalidadeAssistencial-1.0",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRModalidadeAssistencial-1.0",
+  "version" : "1.0.0",
+  "name" : "BRModalidadeAssistencial"
+},
+{
+  "id" : "BRMotivoDesfecho-1.0",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRMotivoDesfecho-1.0",
+  "version" : "1.0.0",
+  "name" : "BRMotivoDesfecho"
+},
+{
+  "id" : "BROcupacao-1.0",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BROcupacao-1.0",
+  "version" : "1.0.0",
+  "name" : "BROcupacao"
+},
+{
+  "id" : "BRPapelProblemaDiagnostico",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRPapelProblemaDiagnostico",
+  "version" : "1.0.0",
+  "name" : "BRPapelProblemaDiagnostico"
+},
+{
+  "id" : "BRProblemaDiagnostico",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRProblemaDiagnostico",
+  "version" : "1.0.0",
+  "name" : "BRProblemaDiagnostico"
+},
+{
+  "id" : "BRProcedencia-1.0",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRProcedencia-1.0",
+  "version" : "1.0.0",
+  "name" : "BRProcedencia"
+},
+{
+  "id" : "BRProcedimentosNacionais-1.0",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRProcedimentosNacionais-1.0",
+  "version" : "1.0.0",
+  "name" : "BRProcedimentosNacionais"
+},
+{
+  "id" : "BRResponsabilidadeParticipante-1.0",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRResponsabilidadeParticipante-1.0",
+  "version" : "1.0.0",
+  "name" : "BRResponsabilidadeParticipante"
+},
+{
+  "id" : "BRSexo-1.0",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRSexo-1.0",
+  "version" : "1.0.0",
+  "name" : "BRSexo"
+},
+{
+  "id" : "BRTipoDocumento-1.0",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRTipoDocumento-1.0",
+  "version" : "1.0.0",
+  "name" : "BRTipoDocumento"
+},
+{
+  "id" : "BRTipoIdentificadorProcedimento-1.0",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRTipoIdentificadorProcedimento-1.0",
+  "version" : "1.0.0",
+  "name" : "BRTipoIdentificadorProcedimento"
+},
+{
+  "id" : "FornecedoresOPM",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/FornecedoresOPM",
+  "version" : "1.0.0",
+  "name" : "FornecedoresOPM"
+},
+{
   "id" : "br.gov.saude.cmd.fhir",
   "type" : "ImplementationGuide",
   "url" : "https://fhir.saude.gov.br/cmd/ImplementationGuide/br.gov.saude.cmd.fhir",

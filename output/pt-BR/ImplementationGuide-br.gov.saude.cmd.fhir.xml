@@ -13,7 +13,7 @@
   <title value="Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2026-12-16T15:02:43-03:00"/>
+  <date value="2026-12-17T15:41:54-03:00"/>
   <publisher value="Ministério da Saúde do Brasil"/>
   <contact>
     <name value="Ministério da Saúde do Brasil"/>
@@ -214,6 +214,22 @@
       </extension>
       <extension url="value">
         <valueString value="https://br-core.saude.gov.br/fhir/StructureDefinition/br-core-relatedperson"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="excludettl"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="wantGen-ttl-html"/>
+      </extension>
+      <extension url="value">
+        <valueString value="false"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -424,6 +440,508 @@
         <valueString value="true"/>
       </extension>
     </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="wantGen-ttl"/>
+      </extension>
+      <extension url="value">
+        <valueString value="false"/>
+      </extension>
+    </extension>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/BRConjuntoMinimoDados-1.1"/>
+      </reference>
+      <name value="Conjunto Mínimo de Dados (CMD)"/>
+      <description value="O Conjunto Mínimo de Dados da Atenção à Saúde (CMD) é o documento público que coleta os dados dos atendimentos em saúde realizados em qualquer estabelecimento de saúde do país, público ou privado, em cada contato assistencial."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/Example-CMD-01-identificado"/>
+      </reference>
+      <name value="Bundle 1 de exemplo do CMD (Identificado)"/>
+      <description value="Bundle de exemplo do CMD identificado"/>
+      <exampleCanonical value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/Example-CMD-02-nao-identificado"/>
+      </reference>
+      <name value="Bundle 2 de exemplo do CMD (Não Identificado)"/>
+      <description value="Bundle de exemplo do CMD não identificado"/>
+      <exampleCanonical value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/Example-CMD-03"/>
+      </reference>
+      <name value="Bundle 3 de exemplo do CMD"/>
+      <description value="Bundle de exemplo do CMD"/>
+      <exampleCanonical value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/Example-CMD-04"/>
+      </reference>
+      <name value="Bundle 4 de exemplo do CMD"/>
+      <description value="Bundle de exemplo do CMD"/>
+      <exampleCanonical value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/Example-CMD-05"/>
+      </reference>
+      <name value="Bundle 5 de exemplo do CMD"/>
+      <description value="Bundle de exemplo do CMD"/>
+      <exampleCanonical value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/BRCBO"/>
+      </reference>
+      <name value="Classificação Brasileira de Ocupações (CBO)"/>
+      <description value="Classifica as profissões do mercado de trabalho brasileiro."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/BRCIAP2"/>
+      </reference>
+      <name value="Classificação Internacional de Atenção Primária - Segunda Edição (CIAP2)"/>
+      <description value="Classifica os problemas identificados no contato assistencial pelos profissionais de saúde, os motivos da contato assistencial e as respostas propostas pela equipe seguindo a sistematização SOAP."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/BRCID10"/>
+      </reference>
+      <name value="Classificação Internacional de Doenças - Décima Revisão (CID-10)"/>
+      <description value="Classifica as doenças e outros problemas em saúde registrados em diversos tipos de documentos clínicos."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/BRCaraterAtendimento"/>
+      </reference>
+      <name value="Caráter de Atendimento"/>
+      <description value="Terminologia que classifica a prioridade de realização de um Contato Assistencial."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/BREstabelecimentosCNPJ"/>
+      </reference>
+      <name value="CNPJ dos Estabelecimentos de Saúde"/>
+      <description value="Número do CNPJ e Razão Social dos Estabelecimentos de Saúde, extraídos do arquivo 'tbEstabelecimentoAAAAMM.csv'. Fonte: https://cnes.datasus.gov.br/pages/downloads/arquivosBaseDados.jsp"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/BRFornecedoresAnvisa"/>
+      </reference>
+      <name value="Fornecedores Anvisa"/>
+      <description value="O arquivo Fornecedores Anvisa contém todos os Fornecedores cadastrados para utilização nos Sistemas de Informação em Saúde"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/BRJustificativaIndividuoNaoIdentificado"/>
+      </reference>
+      <name value="Justificativa da Impossibilidade de Identificação do Indivíduo"/>
+      <description value="Classifica as razões pelo qual não foi possível obter os dados de identificação do indivíduo em um contato assistencial. (Port. nº 84/SAS/MS/1997 e Port. nº02/SAS/SGEP/MS/2012)"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/BRModalidadeAssistencial"/>
+      </reference>
+      <name value="Modalidade Assistencial"/>
+      <description value="Classifica os contatos assistenciais de acordo com as especificidades do modo, local e duração do atendimento"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/BRPapelProblemaDiagnostico"/>
+      </reference>
+      <name value="Classificação do papel de um problema/diagnóstico"/>
+      <description value="Classificação do papel de um problema/diagnóstico"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/BRProcedencia"/>
+      </reference>
+      <name value="Procedência"/>
+      <description value="Identifica o serviço que encaminhou o indivíduo ou a sua iniciativa/de seu responsável na busca pelo acesso ao serviço de saúde."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/BRResponsabilidadeParticipante"/>
+      </reference>
+      <name value="Responsabilidade no Contato Assistencial"/>
+      <description value="Classifica o tipo de responsabilidade de indivíduos ou profissionais no Contato Assisntecial."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/BRTerceirosBrasil"/>
+      </reference>
+      <name value="Estabelecimentos Terceiros"/>
+      <description value="O arquivo de Terceiros Brasil contém todos os CNES que são cadastrados como terceiros de outros CNES, que deve ser atualizado sempre que houver necessidade de vincular novos estabelecimentos como terceirizados. Fonte: https://cnes.datasus.gov.br/pages/downloads/arquivosAplicacao.jsp"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/BRTipoDocumento"/>
+      </reference>
+      <name value="Tipo de Documento"/>
+      <description value="Classificação dos tipos de documentos compartilhados no Brasil."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/BRTipoIdentificador"/>
+      </reference>
+      <name value="Tipo de Identificador"/>
+      <description value="Classifica o tipo de indicador que está sendo utilizado."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/BRContatoAssistencial-1.0"/>
+      </reference>
+      <name value="Contato Assistencial"/>
+      <description value="Resumo ou sumário referente a um atendimento ininterrupto dispensado a um indivíduo em uma mesma modalidade assistencial e em um mesmo estabelecimento de saúde, gerado após a conclusão deste atendimento. Referência: https://wiki.saude.gov.br/cmd/index.php/Página_principal#Contato_Assistencial"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/BREntregaSuprimentos"/>
+      </reference>
+      <name value="Entrega de Suprimentos"/>
+      <description value="Record of delivery of what is supplied."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/BRFinanciamento-1.0"/>
+      </reference>
+      <name value="Financiamento"/>
+      <description value="Extensão utilizada para identificar financiamento."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/BRIdentificacaoEquipe-1.0"/>
+      </reference>
+      <name value="Identificador Nacional de Equipe"/>
+      <description value="Extensão para permitir informar o código do Identificador Nacional de Equipe."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/BRIndividuoNaoIdentificado-1.0"/>
+      </reference>
+      <name value="Informações Complementares de Indivíduos Não Identificados"/>
+      <description value="Informações complementares necessárias ao Contato Assistencial na hipótese do indivíduo não poder ser identificado."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/BROcupacao-1.0"/>
+      </reference>
+      <name value="Ocupação"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/BROutrasInformacoes"/>
+      </reference>
+      <name value="Outras Informações"/>
+      <description value="Representa quaisquer outras informações acerca dos dados de desfecho do atendimento registrad."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/BRProblemaDiagnostico"/>
+      </reference>
+      <name value="ProblemaDiagnóstico"/>
+      <description value="Problema e/ou diagnóstico atribuído pelo profissional de saúde ao indivíduo no contato assistencial."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/BRProcedimentoRealizado-1.0"/>
+      </reference>
+      <name value="Procedimento Realizado"/>
+      <description value="Procedimento realizado em um indivíduo."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/BRQuantidade-1.0"/>
+      </reference>
+      <name value="Quantidade"/>
+      <description value="Extensão para identificar quantidades."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BRCaraterAtendimento-1.0"/>
+      </reference>
+      <name value="Caráter de atendimento do Contato Assistencial"/>
+      <description value="ValueSet utilizado para classificar a prioridade de realização de um Contato Assistencial."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BRCategoriaCondicao"/>
+      </reference>
+      <name value="Classificação de uma condição"/>
+      <description value="Tradução para o português do brasil da classificação de uma condição"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BREstadoContatoAssistencial-1.0"/>
+      </reference>
+      <name value="Estado do Contato Assistencial"/>
+      <description value="Classifica o estado de um Contato Assistencial."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BREstadoDocumento-1.0"/>
+      </reference>
+      <name value="Estado do Documento"/>
+      <description value="Classifica o tipo de documento que está sendo trafegado."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BREstadoEvento-1.0"/>
+      </reference>
+      <name value="Estado do Evento"/>
+      <description value="Identificação do estado de um evento."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BREstadoResolucaoDiagnosticoProblema-1.0"/>
+      </reference>
+      <name value="Estado da Resolução de Diagnóstico ou Problema"/>
+      <description value="Estado da resolução de um diagnóstico ou problema."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/FornecedoresOPM"/>
+      </reference>
+      <name value="Fornecedores OPM"/>
+      <description value="Fornecedores de órteses, próteses e materiais especiais"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BRJustificativaIndividuoNaoIdentificado-1.0"/>
+      </reference>
+      <name value="Justificativa da Impossibilidade de Identificação do Indivíduo"/>
+      <description value="Classifica as razões pelo qual não foi possível obter os dados de identificação do indivíduo em um contato assistencial. (Port. nº 84/SAS/MS/1997 e Port. nº02/SAS/SGEP/MS/2012)"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BRModalidadeAssistencial-1.0"/>
+      </reference>
+      <name value="Modalidade Assistencial"/>
+      <description value="Classificação dos documentos e contatos assistenciais de acordo com as especificidades do modo, local e duração do atendimento."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BRMotivoDesfecho-1.0"/>
+      </reference>
+      <name value="Motivo do desfecho do Contato assistencial"/>
+      <description value="ValueSet utilizado para classificar o motivo de conclusão total ou parcial do contato assistencial."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BROcupacao-1.0"/>
+      </reference>
+      <name value="Classificação Brasileira de Ocupações (CBO)"/>
+      <description value="Classifica as profissões do mercado de trabalho brasileiro."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BRPapelProblemaDiagnostico"/>
+      </reference>
+      <name value="Classificação do papel de um problema/diagnóstico"/>
+      <description value="Tradução para o português do brasil da classificação do papel de um problema/diagnóstico."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BRProblemaDiagnostico"/>
+      </reference>
+      <name value="Classificação Internacional de Doenças (Atenção Primária)"/>
+      <description value="Código Internacional de Atenção Primária (CIAP2) e Classificação Internacional de Doenças (CID10)"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BRProcedencia-1.0"/>
+      </reference>
+      <name value="Procedência do Contato Assistencial"/>
+      <description value="Classifica o serviço que encaminhou o indivíduo ou a sua iniciativa/de seu responsável na busca pelo acesso ao serviço de saúde."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BRProcedimentosNacionais-1.0"/>
+      </reference>
+      <name value="Procedimento realizado"/>
+      <description value="ValueSet das classificações brasileiras para procedimentos adotadas em contexto nacional, os codesystems apresentam os códigos da competência atual, para o envio de competência anterior os códigos devem ser consultados na RTS"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BRResponsabilidadeParticipante-1.0"/>
+      </reference>
+      <name value="Responsabilidade no Contato Assistencial"/>
+      <description value="Classifica o tipo de responsabilidade de indivíduos ou profissionais no Contato Assistencial."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BRSexo-1.0"/>
+      </reference>
+      <name value="Sexo"/>
+      <description value="Sexo de um indivíduo."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BRTipoDocumento-1.0"/>
+      </reference>
+      <name value="Tipo de Documento"/>
+      <description value="Classifica o tipo de documento que está sendo trafegado."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/BRTipoIdentificadorProcedimento-1.0"/>
+      </reference>
+      <name value="Tipo de Identificador do Procedimento"/>
+      <description value="Classifica o tipo de identificador que está sendo utilizado para o procedimento."/>
+    </resource>
     <page>
       <nameUrl value="toc.html"/>
       <title value="Índice"/>

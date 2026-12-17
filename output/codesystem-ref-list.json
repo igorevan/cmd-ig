@@ -1,3 +1,240 @@
 {
-  "codeSystems" : []
+  "codeSystems" : [{
+    "url" : "http://hl7.org/fhir/administrative-gender",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "AdministrativeGender",
+    "title" : "AdministrativeGender",
+    "description" : "The gender of a person used for administrative purposes.",
+    "oids" : ["2.16.840.1.113883.4.642.4.2"],
+    "uses" : {
+    },
+    "ValueSet-BRSexo-1.0.html" : "Sexo"
+  },
+  {
+    "url" : "http://hl7.org/fhir/composition-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "CompositionStatus",
+    "title" : "CompositionStatus",
+    "description" : "The workflow/clinical status of the composition.",
+    "oids" : ["2.16.840.1.113883.4.642.4.242"],
+    "uses" : {
+    },
+    "ValueSet-BREstadoDocumento-1.0.html" : "Estado do Documento"
+  },
+  {
+    "url" : "http://hl7.org/fhir/encounter-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "EncounterStatus",
+    "title" : "EncounterStatus",
+    "description" : "Current state of the encounter.",
+    "oids" : ["2.16.840.1.113883.4.642.4.247"],
+    "uses" : {
+    },
+    "ValueSet-BREstadoContatoAssistencial-1.0.html" : "Estado do Contato Assistencial"
+  },
+  {
+    "url" : "http://hl7.org/fhir/event-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "EventStatus",
+    "title" : "EventStatus",
+    "description" : "Codes identifying the lifecycle stage of an event.",
+    "oids" : ["2.16.840.1.113883.4.642.4.110"],
+    "uses" : {
+    },
+    "ValueSet-BREstadoEvento-1.0.html" : "Estado do Evento"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/condition-category",
+    "version" : "2.0.0",
+    "status" : "active",
+    "name" : "ConditionCategoryCodes",
+    "title" : "Condition Category Codes",
+    "description" : "Preferred value set for Condition Categories.",
+    "oids" : ["2.16.840.1.113883.4.642.1.1073"],
+    "uses" : {
+    },
+    "ValueSet-BRCategoriaCondicao.html" : "Classificação de uma condição"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/condition-clinical",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "ConditionClinicalStatusCodes",
+    "title" : "Condition Clinical Status Codes",
+    "description" : "Preferred value set for Condition Clinical Status.",
+    "oids" : ["2.16.840.1.113883.4.642.1.1074"],
+    "uses" : {
+    },
+    "ValueSet-BREstadoResolucaoDiagnosticoProblema-1.0.html" : "Estado da Resolução de Diagnóstico ou Problema"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/diagnosis-role",
+    "version" : "1.1.1",
+    "status" : "active",
+    "name" : "DiagnosisRole",
+    "title" : "Diagnosis Role",
+    "description" : "This value set defines a set of codes that can be used to express the role of a diagnosis on the Encounter or EpisodeOfCare record.",
+    "oids" : ["2.16.840.1.113883.4.642.1.1054"],
+    "uses" : {
+    },
+    "ValueSet-BRPapelProblemaDiagnostico.html" : "Classificação do papel de um problema/diagnóstico"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BRCBO",
+    "title" : "Classificação Brasileira de Ocupações (CBO)",
+    "description" : "Classifica as profissões do mercado de trabalho brasileiro.",
+    "uses" : {
+    },
+    "ValueSet-BROcupacao-1.0.html" : "Classificação Brasileira de Ocupações (CBO)"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCIAP2",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BRCIAP2",
+    "title" : "Classificação Internacional de Atenção Primária - Segunda Edição (CIAP2)",
+    "description" : "Classifica os problemas identificados no contato assistencial pelos profissionais de saúde, os motivos da contato assistencial e as respostas propostas pela equipe seguindo a sistematização SOAP.",
+    "uses" : {
+    },
+    "ValueSet-BRProblemaDiagnostico.html" : "Classificação Internacional de Doenças (Atenção Primária)"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCID10",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BRCID10",
+    "title" : "Classificação Internacional de Doenças - Décima Revisão (CID-10)",
+    "description" : "Classifica as doenças e outros problemas em saúde registrados em diversos tipos de documentos clínicos.",
+    "uses" : {
+    },
+    "ValueSet-BRProblemaDiagnostico.html" : "Classificação Internacional de Doenças (Atenção Primária)"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCaraterAtendimento",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BRCaraterAtendimento",
+    "title" : "Caráter de Atendimento",
+    "description" : "Terminologia que classifica a prioridade de realização de um Contato Assistencial.",
+    "uses" : {
+    },
+    "ValueSet-BRCaraterAtendimento-1.0.html" : "Caráter de atendimento do Contato Assistencial"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BREstabelecimentosCNPJ",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BREstabelecimentoCNPJ",
+    "title" : "CNPJ dos Estabelecimentos de Saúde",
+    "description" : "Número do CNPJ e Razão Social dos Estabelecimentos de Saúde, extraídos do arquivo 'tbEstabelecimentoAAAAMM.csv'. Fonte: https://cnes.datasus.gov.br/pages/downloads/arquivosBaseDados.jsp",
+    "uses" : {
+    },
+    "ValueSet-FornecedoresOPM.html" : "Fornecedores OPM"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRFornecedoresAnvisa",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BRFornecedoresAnvisa",
+    "title" : "Fornecedores Anvisa",
+    "description" : "O arquivo Fornecedores Anvisa contém todos os Fornecedores cadastrados para utilização nos Sistemas de Informação em Saúde",
+    "uses" : {
+    },
+    "ValueSet-FornecedoresOPM.html" : "Fornecedores OPM"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRJustificativaIndividuoNaoIdentificado",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BRJustificativaIndividuoNaoIdentificado",
+    "title" : "Justificativa da Impossibilidade de Identificação do Indivíduo",
+    "description" : "Classifica as razões pelo qual não foi possível obter os dados de identificação do indivíduo em um contato assistencial. (Port. nº 84/SAS/MS/1997 e Port. nº02/SAS/SGEP/MS/2012)",
+    "uses" : {
+    },
+    "ValueSet-BRJustificativaIndividuoNaoIdentificado-1.0.html" : "Justificativa da Impossibilidade de Identificação do Indivíduo"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRModalidadeAssistencial",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BRModalidadeAssistencial",
+    "title" : "Modalidade Assistencial",
+    "description" : "Classifica os contatos assistenciais de acordo com as especificidades do modo, local e duração do atendimento",
+    "uses" : {
+    },
+    "ValueSet-BRModalidadeAssistencial-1.0.html" : "Modalidade Assistencial"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRPapelProblemaDiagnostico",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BRPapelProblemaDiagnostico",
+    "title" : "Classificação do papel de um problema/diagnóstico",
+    "description" : "Classificação do papel de um problema/diagnóstico",
+    "uses" : {
+    },
+    "ValueSet-BRPapelProblemaDiagnostico.html" : "Classificação do papel de um problema/diagnóstico"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRProcedencia",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BRProcedencia",
+    "title" : "Procedência",
+    "description" : "Identifica o serviço que encaminhou o indivíduo ou a sua iniciativa/de seu responsável na busca pelo acesso ao serviço de saúde.",
+    "uses" : {
+    },
+    "ValueSet-BRProcedencia-1.0.html" : "Procedência do Contato Assistencial"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRResponsabilidadeParticipante",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BRResponsabilidadeParticipante",
+    "title" : "Responsabilidade no Contato Assistencial",
+    "description" : "Classifica o tipo de responsabilidade de indivíduos ou profissionais no Contato Assisntecial.",
+    "uses" : {
+    },
+    "ValueSet-BRResponsabilidadeParticipante-1.0.html" : "Responsabilidade no Contato Assistencial"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTerceirosBrasil",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BRTerceirosBrasil",
+    "title" : "Estabelecimentos Terceiros",
+    "description" : "O arquivo de Terceiros Brasil contém todos os CNES que são cadastrados como terceiros de outros CNES, que deve ser atualizado sempre que houver necessidade de vincular novos estabelecimentos como terceirizados. Fonte: https://cnes.datasus.gov.br/pages/downloads/arquivosAplicacao.jsp",
+    "uses" : {
+    },
+    "ValueSet-FornecedoresOPM.html" : "Fornecedores OPM"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoDocumento",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BRTipoDocumento",
+    "title" : "Tipo de Documento",
+    "description" : "Classificação dos tipos de documentos compartilhados no Brasil.",
+    "uses" : {
+    },
+    "ValueSet-BRTipoDocumento-1.0.html" : "Tipo de Documento"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoIdentificador",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BRTipoIdentificador",
+    "title" : "Tipo de Identificador",
+    "description" : "Classifica o tipo de indicador que está sendo utilizado.",
+    "uses" : {
+    },
+    "ValueSet-BRTipoIdentificadorProcedimento-1.0.html" : "Tipo de Identificador do Procedimento"
+  }]
 }

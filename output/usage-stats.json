@@ -3,9 +3,187 @@
   "version": "1.0.0",
   "fhirVersion": "4.0.1",
   "jurisdiction": "BR",
-  "extensions": [],
-  "profiles": {},
+  "extensions": [
+    {
+      "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRFinanciamento-1.0",
+      "title": "Financiamento",
+      "types": [
+        "CodeableConcept",
+        "string",
+        "Extension",
+        "Coding",
+        "string",
+        "Extension",
+        "uri",
+        "string",
+        "code",
+        "string",
+        "boolean",
+        "string"
+      ]
+    },
+    {
+      "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIdentificacaoEquipe-1.0",
+      "title": "Identificador Nacional de Equipe",
+      "types": [
+        "integer"
+      ]
+    },
+    {
+      "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuoNaoIdentificado-1.0",
+      "title": "Informações Complementares de Indivíduos Não Identificados",
+      "types": [
+        "code",
+        "date",
+        "CodeableConcept",
+        "base64Binary",
+        "boolean",
+        "canonical",
+        "code",
+        "date",
+        "dateTime",
+        "decimal",
+        "id",
+        "instant",
+        "integer",
+        "markdown",
+        "oid",
+        "positiveInt",
+        "string",
+        "time",
+        "unsignedInt",
+        "uri",
+        "url",
+        "uuid",
+        "Address",
+        "Age",
+        "Annotation",
+        "Attachment",
+        "CodeableConcept",
+        "Coding",
+        "ContactPoint",
+        "Count",
+        "Distance",
+        "Duration",
+        "HumanName",
+        "Identifier",
+        "Money",
+        "Period",
+        "Quantity",
+        "Range",
+        "Ratio",
+        "Reference",
+        "SampledData",
+        "Signature",
+        "Timing",
+        "ContactDetail",
+        "Contributor",
+        "DataRequirement",
+        "Expression",
+        "ParameterDefinition",
+        "RelatedArtifact",
+        "TriggerDefinition",
+        "UsageContext",
+        "Dosage",
+        "Meta"
+      ]
+    },
+    {
+      "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BROcupacao-1.0",
+      "title": "Ocupação",
+      "types": [
+        "CodeableConcept",
+        "string",
+        "Extension",
+        "Coding",
+        "string",
+        "Extension",
+        "uri",
+        "string",
+        "code",
+        "string",
+        "boolean",
+        "string"
+      ]
+    },
+    {
+      "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BROutrasInformacoes",
+      "title": "Outras Informações",
+      "types": [
+        "Annotation"
+      ]
+    },
+    {
+      "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRQuantidade-1.0",
+      "title": "Quantidade",
+      "types": [
+        "decimal",
+        "integer",
+        "positiveInt",
+        "unsignedInt"
+      ]
+    }
+  ],
+  "profiles": {
+    "Composition": [
+      {
+        "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1",
+        "title": "Conjunto Mínimo de Dados (CMD)"
+      }
+    ],
+    "Encounter": [
+      {
+        "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRContatoAssistencial-1.0",
+        "title": "Contato Assistencial"
+      }
+    ],
+    "SupplyDelivery": [
+      {
+        "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BREntregaSuprimentos",
+        "title": "Entrega de Suprimentos"
+      }
+    ],
+    "Condition": [
+      {
+        "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProblemaDiagnostico",
+        "title": "ProblemaDiagnóstico"
+      }
+    ],
+    "Procedure": [
+      {
+        "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProcedimentoRealizado-1.0",
+        "title": "Procedimento Realizado"
+      }
+    ]
+  },
   "usage": {
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice": [
+      "StructureDefinition.snapshot.element.constraint"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice-explanation": [
+      "StructureDefinition.snapshot.element.constraint"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-bindingName": [
+      "StructureDefinition.snapshot.element.binding"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet": [
+      "StructureDefinition.snapshot.element.binding"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-translatable": [
+      "StructureDefinition.differential.element",
+      "StructureDefinition.snapshot.element"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/structuredefinition-fhir-type": [
+      "StructureDefinition.snapshot.element.type"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/structuredefinition-normative-version": [
+      "StructureDefinition.differential.element",
+      "StructureDefinition.snapshot.element"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status": [
+      "StructureDefinition.differential.element",
+      "StructureDefinition.snapshot.element"
+    ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
       "ImplementationGuide.definition"
     ],
@@ -14,6 +192,42 @@
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment": [
       "ImplementationGuide.dependsOn"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/resource-information": [
+      "ImplementationGuide.definition.resource"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version": [
+      "StructureDefinition.snapshot"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/type-profile-constraints": [
+      "StructureDefinition.snapshot.element.type.profile"
+    ],
+    "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRFinanciamento-1.0": [
+      "Bundle.entry.resource.diagnosis.condition",
+      "Encounter.diagnosis.condition"
+    ],
+    "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIdentificacaoEquipe-1.0": [
+      "Encounter.participant",
+      "Procedure.performer"
+    ],
+    "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuoNaoIdentificado-1.0": [
+      "Bundle.entry.resource.subject",
+      "Composition.subject",
+      "Condition.subject",
+      "Encounter.subject",
+      "Procedure.subject",
+      "SupplyDelivery.patient"
+    ],
+    "http://www.saude.gov.br/fhir/r4/StructureDefinition/BROcupacao-1.0": [
+      "Bundle.entry.resource.participant",
+      "Encounter.participant"
+    ],
+    "http://www.saude.gov.br/fhir/r4/StructureDefinition/BROutrasInformacoes": [
+      "Encounter.hospitalization"
+    ],
+    "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRQuantidade-1.0": [
+      "Bundle.entry.resource",
+      "Procedure"
     ]
   }
 }

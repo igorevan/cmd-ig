@@ -1,0 +1,86 @@
+# Estado da Resolução de Diagnóstico ou Problema - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
+
+## ValueSet: Estado da Resolução de Diagnóstico ou Problema 
+
+ **References** 
+
+* [ProblemaDiagnóstico](StructureDefinition-BRProblemaDiagnostico.md)
+
+### Definição lógica (CLD)
+
+ 
+
+### Expansão
+
+-------
+
+ [Descrição do(s) quadro(s) acima](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology). 
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "ValueSet",
+  "id" : "BREstadoResolucaoDiagnosticoProblema-1.0",
+  "language" : "pt-BR",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoResolucaoDiagnosticoProblema-1.0",
+  "version" : "1.0.0",
+  "name" : "BREstadoResolucaoDiagnosticoProblema",
+  "title" : "Estado da Resolução de Diagnóstico ou Problema",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2020-03-12T13:09:53.3447193+00:00",
+  "publisher" : "Ministério da Saúde do Brasil",
+  "contact" : [{
+    "name" : "Ministério da Saúde do Brasil",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "http://www.saude.gov.br"
+    },
+    {
+      "system" : "email",
+      "value" : "cgiis.datasus@saude.gov.br"
+    }]
+  }],
+  "description" : "Estado da resolução de um diagnóstico ou problema.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "BR"
+    }]
+  }],
+  "immutable" : false,
+  "compose" : {
+    "include" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/condition-clinical",
+      "concept" : [{
+        "code" : "active",
+        "display" : "Ativo"
+      },
+      {
+        "code" : "recurrence",
+        "display" : "Recorrente"
+      },
+      {
+        "code" : "relapse",
+        "display" : "Recidiva"
+      },
+      {
+        "code" : "inactive",
+        "display" : "Inativo"
+      },
+      {
+        "code" : "remission",
+        "display" : "Remissão"
+      },
+      {
+        "code" : "resolved",
+        "display" : "Resolvido"
+      }]
+    }]
+  }
+}
+
+```

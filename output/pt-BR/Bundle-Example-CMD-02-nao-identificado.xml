@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="Example-CMD-02-nao-identificado"/>
+  <language value="pt-BR"/>
+  <identifier>
+    <system value="http://www.saude.gov.br/fhir/r4/NamingSystem/BRRNDS-4457"/>
+    <value value="999500ab-0b36-4964-a7ab-ca92d346dd5c"/>
+  </identifier>
+  <type value="document"/>
+  <timestamp value="2025-10-29T12:28:04.498-03:00"/>
+  <entry>
+    <fullUrl value="urn:uuid:0bff2b00-fc31-4911-b442-8a1f1c06c0cb"/>
+    <resource>
+      <Composition>
+        <meta>
+          <lastUpdated value="2025-10-29T12:28:04.498-03:00"/>
+          <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1"/>
+        </meta>
+        <language value="pt-BR"/>
+        <status value="final"/>
+        <type>
+          <coding>
+            <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoDocumento"/>
+            <code value="CMD"/>
+          </coding>
+        </type>
+        <category>
+          <coding>
+            <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRModalidadeAssistencial"/>
+            <code value="07"/>
+          </coding>
+        </category>
+        <subject>
+          <extension url="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuoNaoIdentificado-1.0">
+            <extension url="gender">
+              <valueCode value="male"/>
+            </extension>
+            <extension url="birthYear">
+              <valueDate value="1980"/>
+            </extension>
+            <extension url="reason">
+              <valueCodeableConcept>
+                <coding>
+                  <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRJustificativaIndividuoNaoIdentificado"/>
+                  <version value="01"/>
+                  <code value="04"/>
+                </coding>
+              </valueCodeableConcept>
+            </extension>
+          </extension>
+        </subject>
+        <date value="2025-10-29"/>
+        <author>
+          <identifier>
+            <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0"/>
+            <value value="0010456"/>
+          </identifier>
+        </author>
+        <title value="Conjunto Mínimo de Dados"/>
+        <attester>
+          <mode value="professional"/>
+          <party>
+            <identifier>
+              <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0"/>
+              <value value="55615542047"/>
+            </identifier>
+          </party>
+        </attester>
+        <section>
+          <entry>
+            <reference value="urn:uuid:b6d508b3-3ea1-464f-bf80-53ebe243d555"/>
+          </entry>
+        </section>
+        <section>
+          <entry>
+            <reference value="urn:uuid:d8733bbf-3015-4ddc-a7c6-cf7ca1302c3e"/>
+          </entry>
+        </section>
+        <section>
+          <entry>
+            <reference value="urn:uuid:d66ddab9-785d-45c5-b553-445e0bde71a5"/>
+          </entry>
+        </section>
+      </Composition>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:b6d508b3-3ea1-464f-bf80-53ebe243d555"/>
+    <resource>
+      <Encounter>
+        <meta>
+          <lastUpdated value="2025-10-29T12:28:04.498-03:00"/>
+          <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRContatoAssistencial-1.0"/>
+        </meta>
+        <language value="pt-BR"/>
+        <status value="finished"/>
+        <class>
+          <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRModalidadeAssistencial"/>
+          <code value="07"/>
+        </class>
+        <priority>
+          <coding>
+            <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRCaraterAtendimento"/>
+            <code value="01"/>
+          </coding>
+        </priority>
+        <subject>
+          <extension url="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuoNaoIdentificado-1.0">
+            <extension url="gender">
+              <valueCode value="male"/>
+            </extension>
+            <extension url="birthYear">
+              <valueDate value="1980"/>
+            </extension>
+            <extension url="reason">
+              <valueCodeableConcept>
+                <coding>
+                  <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRJustificativaIndividuoNaoIdentificado"/>
+                  <version value="01"/>
+                  <code value="04"/>
+                </coding>
+              </valueCodeableConcept>
+            </extension>
+          </extension>
+        </subject>
+        <participant>
+          <extension url="http://www.saude.gov.br/fhir/r4/StructureDefinition/BROcupacao-1.0">
+            <valueCodeableConcept>
+              <coding>
+                <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO"/>
+                <code value="225103"/>
+              </coding>
+            </valueCodeableConcept>
+          </extension>
+          <individual>
+            <identifier>
+              <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0"/>
+              <value value="706406670784287"/>
+            </identifier>
+          </individual>
+        </participant>
+        <period>
+          <start value="2025-09-08T10:00:00-03:00"/>
+          <end value="2025-09-08T10:30:00-03:00"/>
+        </period>
+        <diagnosis>
+          <condition>
+            <reference value="urn:uuid:d8733bbf-3015-4ddc-a7c6-cf7ca1302c3e"/>
+          </condition>
+          <use>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/diagnosis-role"/>
+              <code value="AD"/>
+            </coding>
+          </use>
+          <rank value="1"/>
+        </diagnosis>
+        <diagnosis>
+          <condition>
+            <extension url="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRFinanciamento-1.0">
+              <valueCodeableConcept>
+                <coding>
+                  <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento"/>
+                  <code value="01"/>
+                </coding>
+              </valueCodeableConcept>
+            </extension>
+            <reference value="urn:uuid:d66ddab9-785d-45c5-b553-445e0bde71a5"/>
+          </condition>
+        </diagnosis>
+        <hospitalization>
+          <admitSource>
+            <coding>
+              <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRProcedencia"/>
+              <code value="12"/>
+            </coding>
+          </admitSource>
+          <dischargeDisposition>
+            <coding>
+              <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRMotivoDesfecho"/>
+              <code value="09"/>
+            </coding>
+          </dischargeDisposition>
+        </hospitalization>
+        <serviceProvider>
+          <identifier>
+            <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0"/>
+            <value value="0010456"/>
+          </identifier>
+        </serviceProvider>
+      </Encounter>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:d8733bbf-3015-4ddc-a7c6-cf7ca1302c3e"/>
+    <resource>
+      <Condition>
+        <meta>
+          <lastUpdated value="2025-10-29T12:28:04.499-03:00"/>
+          <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProblemaDiagnostico"/>
+        </meta>
+        <language value="pt-BR"/>
+        <code>
+          <coding>
+            <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRCID10"/>
+            <code value="H61"/>
+            <display value="Transtornos do ouvido externo"/>
+          </coding>
+        </code>
+        <subject>
+          <extension url="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuoNaoIdentificado-1.0">
+            <extension url="gender">
+              <valueCode value="male"/>
+            </extension>
+            <extension url="birthYear">
+              <valueDate value="1980"/>
+            </extension>
+            <extension url="reason">
+              <valueCodeableConcept>
+                <coding>
+                  <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRJustificativaIndividuoNaoIdentificado"/>
+                  <version value="01"/>
+                  <code value="04"/>
+                </coding>
+              </valueCodeableConcept>
+            </extension>
+          </extension>
+        </subject>
+      </Condition>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:d66ddab9-785d-45c5-b553-445e0bde71a5"/>
+    <resource>
+      <Procedure>
+        <meta>
+          <lastUpdated value="2025-10-29T12:28:04.499-03:00"/>
+          <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProcedimentoRealizado-1.0"/>
+        </meta>
+        <language value="pt-BR"/>
+        <extension url="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRQuantidade-1.0">
+          <valuePositiveInt value="1"/>
+        </extension>
+        <status value="completed"/>
+        <code>
+          <coding>
+            <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRTabelaSUS"/>
+            <code value="0201010089"/>
+          </coding>
+        </code>
+        <subject>
+          <extension url="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuoNaoIdentificado-1.0">
+            <extension url="gender">
+              <valueCode value="male"/>
+            </extension>
+            <extension url="birthYear">
+              <valueDate value="1980"/>
+            </extension>
+            <extension url="reason">
+              <valueCodeableConcept>
+                <coding>
+                  <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRJustificativaIndividuoNaoIdentificado"/>
+                  <version value="01"/>
+                  <code value="04"/>
+                </coding>
+              </valueCodeableConcept>
+            </extension>
+          </extension>
+        </subject>
+        <performedDateTime value="2025-09-08T10:00:00-03:00"/>
+        <performer>
+          <function>
+            <coding>
+              <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO"/>
+              <code value="225103"/>
+            </coding>
+          </function>
+          <actor>
+            <identifier>
+              <system value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0"/>
+              <value value="706406670784287"/>
+            </identifier>
+          </actor>
+        </performer>
+      </Procedure>
+    </resource>
+  </entry>
+</Bundle>
