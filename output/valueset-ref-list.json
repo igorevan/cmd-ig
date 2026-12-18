@@ -81,7 +81,7 @@
     "systems" : ["http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento"],
     "uses" : {
     },
-    "StructureDefinition-BRFinanciamento-1.0.html" : "Financiamento"
+    "StructureDefinition-BRFinanciamento-1.0.html" : "Financiamento (Extension)"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRJustificativaIndividuoNaoIdentificado-1.0",

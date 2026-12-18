@@ -1,10 +1,10 @@
 CMDRNDSIG : Validation Results
 =========================================
 
-err = 3, warn = 192, info = 54, broken links = 0
+err = 2, warn = 192, info = 54, broken links = 0
 $--
 Generated $--. FHIR version $-- for br.gov.saude.cmd.fhir#$-- (canonical = https://fhir.saude.gov.br/cmd)
- Build Errors : 2 / 9 / 0
+ Build Errors : 1 / 9 / 0
  /home/igor/cmd-ig/input/examples/Example-CMD-01-identificado : 0 / 3 / 2
  /home/igor/cmd-ig/input/examples/Example-CMD-02-nao-identificado : 0 / 3 / 2
  /home/igor/cmd-ig/input/examples/Example-CMD-03 : 0 / 7 / 6
@@ -66,7 +66,6 @@ Generated $--. FHIR version $-- for br.gov.saude.cmd.fhir#$-- (canonical = https
 
 == n/a ==
 ERROR: ImplementationGuide: The IG's repository has 10 scripts or programs in its root folder (/home/igor/cmd-ig): _build.bat, _build.sh, _gencontinuous.bat, _gencontinuous.sh, _genonce.bat, _genonce.sh, _updatePublisher.bat, _updatePublisher.sh, genonce.bat, genonce.sh. Scripts and programs don't belong in an IG's repository: they arrive with every pull, and people run them out of habit, so anyone who can change the repository can run code on the computer of everyone who builds the IG. Remove them from the repository (people who want them can get them from their source, and keep them out of the IG's repository). IMPORTANT: in a future version of the IG Publisher, the build will stop here, and the ci-build will refuse to build the IG. If you accept these as they are, you can say so now by running the IG Publisher with '-allow-committed-scripts' (recorded in /home/igor/.fhir/fhir-settings.json, for this IG), and local builds will go on then (but not the ci-build). The IG Publisher doesn't check what they do: accepting them is your decision
-ERROR: There are multiple resources with the same title [Financiamento].  This is not allowed because it produces duplicate entries in the table of contents.
 WARNING: /home/igor/cmd-ig/output/pt-BR/index.xml#/div: The element 'style' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
 WARNING: /home/igor/cmd-ig/output/pt-BR/forms.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
 WARNING: /home/igor/cmd-ig/output/index.xml#/div: The element 'style' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)

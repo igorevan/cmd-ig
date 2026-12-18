@@ -1,6 +1,6 @@
-# Financiamento - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
+# Financiamento (CodeSystem) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
-## CodeSystem: Financiamento 
+## CodeSystem: Financiamento (CodeSystem) 
 
 Este sistema de códigos é referenciado na definição dos seguintes conjuntos de valores:
 
@@ -22,7 +22,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
   "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento",
   "version" : "1.0.0",
   "name" : "BRFinanciamento",
-  "title" : "Financiamento",
+  "title" : "Financiamento (CodeSystem)",
   "status" : "draft",
   "experimental" : false,
   "date" : "2020-03-11T18:12:46.5570008+00:00",

@@ -1,8 +1,8 @@
 {
   "resourceType" : "Bundle",
-  "id" : "10aacd67-816b-4e99-bf2c-6d0f89191cdf",
+  "id" : "4c7f5e53-caf5-4121-a098-8a1f45832a0c",
   "meta" : {
-    "lastUpdated" : "2026-12-17T21:57:28.776-03:00"
+    "lastUpdated" : "2026-12-17T22:40:29.739-03:00"
   },
   "type" : "collection",
   "entry" : [{
@@ -29,8 +29,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:62d644ab-7538-4c87-8a96-62f828bb9d45",
-        "timestamp" : "2026-12-17T22:02:19-03:00",
+        "identifier" : "urn:uuid:176fdeb6-04d6-4ab6-9044-b24d69bc20cc",
+        "timestamp" : "2026-12-17T22:45:21-03:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -115,8 +115,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:62d644ab-7538-4c87-8a96-62f828bb9d45",
-        "timestamp" : "2026-12-17T22:02:19-03:00",
+        "identifier" : "urn:uuid:176fdeb6-04d6-4ab6-9044-b24d69bc20cc",
+        "timestamp" : "2026-12-17T22:45:21-03:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -201,8 +201,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:075dbf06-5d39-4105-a528-6f193563b030",
-        "timestamp" : "2026-12-17T22:02:19-03:00",
+        "identifier" : "urn:uuid:f1b2388a-03d4-405a-82cf-bd5aa51c6748",
+        "timestamp" : "2026-12-17T22:45:21-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -262,8 +262,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:075dbf06-5d39-4105-a528-6f193563b030",
-        "timestamp" : "2026-12-17T22:02:19-03:00",
+        "identifier" : "urn:uuid:f1b2388a-03d4-405a-82cf-bd5aa51c6748",
+        "timestamp" : "2026-12-17T22:45:21-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -323,8 +323,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:75e5af65-20fd-4621-9e1f-38c2c3ed5f63",
-        "timestamp" : "2026-12-17T22:02:19-03:00",
+        "identifier" : "urn:uuid:aba6895f-5dae-4a5e-b1b7-9dccee505f46",
+        "timestamp" : "2026-12-17T22:45:21-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -388,8 +388,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:75e5af65-20fd-4621-9e1f-38c2c3ed5f63",
-        "timestamp" : "2026-12-17T22:02:19-03:00",
+        "identifier" : "urn:uuid:aba6895f-5dae-4a5e-b1b7-9dccee505f46",
+        "timestamp" : "2026-12-17T22:45:21-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -453,8 +453,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:5dea6e4b-1ca1-4719-acd4-bb22dc47883f",
-        "timestamp" : "2026-12-17T22:02:19-03:00",
+        "identifier" : "urn:uuid:17a4e3d8-0c4e-4d9e-895d-bae5a72b3fb3",
+        "timestamp" : "2026-12-17T22:45:21-03:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -528,8 +528,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:5dea6e4b-1ca1-4719-acd4-bb22dc47883f",
-        "timestamp" : "2026-12-17T22:02:19-03:00",
+        "identifier" : "urn:uuid:17a4e3d8-0c4e-4d9e-895d-bae5a72b3fb3",
+        "timestamp" : "2026-12-17T22:45:21-03:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -603,8 +603,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:5ac65785-2f88-431f-a89f-00a9dea72447",
-        "timestamp" : "2026-12-17T22:02:19-03:00",
+        "identifier" : "urn:uuid:41c5c005-9bb3-43f4-99ac-38369424ddfe",
+        "timestamp" : "2026-12-17T22:45:21-03:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -698,8 +698,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:5ac65785-2f88-431f-a89f-00a9dea72447",
-        "timestamp" : "2026-12-17T22:02:19-03:00",
+        "identifier" : "urn:uuid:41c5c005-9bb3-43f4-99ac-38369424ddfe",
+        "timestamp" : "2026-12-17T22:45:21-03:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -793,8 +793,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:3193c060-afef-4186-a39b-834026021fd7",
-        "timestamp" : "2026-12-17T22:02:19-03:00",
+        "identifier" : "urn:uuid:a016b3e4-91b2-4f7c-b34c-677df115af3a",
+        "timestamp" : "2026-12-17T22:45:21-03:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -874,8 +874,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:3193c060-afef-4186-a39b-834026021fd7",
-        "timestamp" : "2026-12-17T22:02:19-03:00",
+        "identifier" : "urn:uuid:a016b3e4-91b2-4f7c-b34c-677df115af3a",
+        "timestamp" : "2026-12-17T22:45:21-03:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -938,7 +938,7 @@
       "language" : "pt-BR",
       "text" : {
         "status" : "generated",
-        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"pt-BR\" lang=\"pt-BR\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansão efectuada internamente com base em <a href=\"CodeSystem-BRFinanciamento.html\">codesystem Financiamento v1.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento|1.0.0\" title=\"Clique para copiar o URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>Este conjunto de valores contém 8 conceitos</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>Sistema</b></td><td style=\"white-space:nowrap\"><b>Código</b></td><td><b>Ecrã (pt-BR)</b> - Portuguese (Brazil) (pt)</td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-01\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-01\">01</a></td><td>Federal SUS</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;01&quot;, &quot;display&quot;: &quot;Federal SUS&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;01&quot;/&gt;&lt;display value=&quot;Federal SUS&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-02\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-02\">02</a></td><td>Plano de Saúde Público</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;02&quot;, &quot;display&quot;: &quot;Plano de Saúde Público&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;02&quot;/&gt;&lt;display value=&quot;Plano de Saúde Público&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-03\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-03\">03</a></td><td>Plano de Saúde Privado</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;03&quot;, &quot;display&quot;: &quot;Plano de Saúde Privado&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;03&quot;/&gt;&lt;display value=&quot;Plano de Saúde Privado&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-04\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-04\">04</a></td><td>Particular</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;04&quot;, &quot;display&quot;: &quot;Particular&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;04&quot;/&gt;&lt;display value=&quot;Particular&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-05\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-05\">05</a></td><td>Gratuidade</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;05&quot;, &quot;display&quot;: &quot;Gratuidade&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;05&quot;/&gt;&lt;display value=&quot;Gratuidade&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-06\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-06\">06</a></td><td>Estadual SUS</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;06&quot;, &quot;display&quot;: &quot;Estadual SUS&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;06&quot;/&gt;&lt;display value=&quot;Estadual SUS&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-07\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-07\">07</a></td><td>Municipal SUS</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;07&quot;, &quot;display&quot;: &quot;Municipal SUS&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;07&quot;/&gt;&lt;display value=&quot;Municipal SUS&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-08\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-08\">08</a></td><td>Programas e Projetos Federais</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;08&quot;, &quot;display&quot;: &quot;Programas e Projetos Federais&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;08&quot;/&gt;&lt;display value=&quot;Programas e Projetos Federais&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"pt-BR\" lang=\"pt-BR\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansão efectuada internamente com base em <a href=\"CodeSystem-BRFinanciamento.html\">codesystem Financiamento (CodeSystem) v1.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento|1.0.0\" title=\"Clique para copiar o URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>Este conjunto de valores contém 8 conceitos</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>Sistema</b></td><td style=\"white-space:nowrap\"><b>Código</b></td><td><b>Ecrã (pt-BR)</b> - Portuguese (Brazil) (pt)</td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-01\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-01\">01</a></td><td>Federal SUS</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;01&quot;, &quot;display&quot;: &quot;Federal SUS&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;01&quot;/&gt;&lt;display value=&quot;Federal SUS&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-02\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-02\">02</a></td><td>Plano de Saúde Público</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;02&quot;, &quot;display&quot;: &quot;Plano de Saúde Público&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;02&quot;/&gt;&lt;display value=&quot;Plano de Saúde Público&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-03\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-03\">03</a></td><td>Plano de Saúde Privado</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;03&quot;, &quot;display&quot;: &quot;Plano de Saúde Privado&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;03&quot;/&gt;&lt;display value=&quot;Plano de Saúde Privado&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-04\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-04\">04</a></td><td>Particular</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;04&quot;, &quot;display&quot;: &quot;Particular&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;04&quot;/&gt;&lt;display value=&quot;Particular&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-05\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-05\">05</a></td><td>Gratuidade</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;05&quot;, &quot;display&quot;: &quot;Gratuidade&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;05&quot;/&gt;&lt;display value=&quot;Gratuidade&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-06\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-06\">06</a></td><td>Estadual SUS</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;06&quot;, &quot;display&quot;: &quot;Estadual SUS&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;06&quot;/&gt;&lt;display value=&quot;Estadual SUS&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-07\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-07\">07</a></td><td>Municipal SUS</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;07&quot;, &quot;display&quot;: &quot;Municipal SUS&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;07&quot;/&gt;&lt;display value=&quot;Municipal SUS&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-08\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-08\">08</a></td><td>Programas e Projetos Federais</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;08&quot;, &quot;display&quot;: &quot;Programas e Projetos Federais&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;08&quot;/&gt;&lt;display value=&quot;Programas e Projetos Federais&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
       },
       "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRFinanciamento-1.0",
       "version" : "1.0.0",
@@ -955,8 +955,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:ecb55860-e075-4af3-a2c7-afc5a4986497",
-        "timestamp" : "2026-12-17T22:02:19-03:00",
+        "identifier" : "urn:uuid:a6549410-fae4-452e-9a61-101f624df1c4",
+        "timestamp" : "2026-12-17T22:45:21-03:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -1033,7 +1033,7 @@
       "language" : "pt-BR",
       "text" : {
         "status" : "generated",
-        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"pt-BR\" lang=\"pt-BR\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansão efectuada internamente com base em <a href=\"CodeSystem-BRFinanciamento.html\">codesystem Financiamento v1.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento|1.0.0\" title=\"Clique para copiar o URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>Este conjunto de valores contém 8 conceitos</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>Sistema</b></td><td style=\"white-space:nowrap\"><b>Código</b></td><td><b>Ecrã (pt-BR)</b> - Portuguese (Brazil) (pt)</td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-01\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-01\">01</a></td><td>Federal SUS</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;01&quot;, &quot;display&quot;: &quot;Federal SUS&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;01&quot;/&gt;&lt;display value=&quot;Federal SUS&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-02\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-02\">02</a></td><td>Plano de Saúde Público</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;02&quot;, &quot;display&quot;: &quot;Plano de Saúde Público&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;02&quot;/&gt;&lt;display value=&quot;Plano de Saúde Público&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-03\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-03\">03</a></td><td>Plano de Saúde Privado</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;03&quot;, &quot;display&quot;: &quot;Plano de Saúde Privado&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;03&quot;/&gt;&lt;display value=&quot;Plano de Saúde Privado&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-04\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-04\">04</a></td><td>Particular</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;04&quot;, &quot;display&quot;: &quot;Particular&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;04&quot;/&gt;&lt;display value=&quot;Particular&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-05\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-05\">05</a></td><td>Gratuidade</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;05&quot;, &quot;display&quot;: &quot;Gratuidade&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;05&quot;/&gt;&lt;display value=&quot;Gratuidade&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-06\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-06\">06</a></td><td>Estadual SUS</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;06&quot;, &quot;display&quot;: &quot;Estadual SUS&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;06&quot;/&gt;&lt;display value=&quot;Estadual SUS&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-07\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-07\">07</a></td><td>Municipal SUS</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;07&quot;, &quot;display&quot;: &quot;Municipal SUS&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;07&quot;/&gt;&lt;display value=&quot;Municipal SUS&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-08\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-08\">08</a></td><td>Programas e Projetos Federais</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;08&quot;, &quot;display&quot;: &quot;Programas e Projetos Federais&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;08&quot;/&gt;&lt;display value=&quot;Programas e Projetos Federais&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"pt-BR\" lang=\"pt-BR\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansão efectuada internamente com base em <a href=\"CodeSystem-BRFinanciamento.html\">codesystem Financiamento (CodeSystem) v1.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento|1.0.0\" title=\"Clique para copiar o URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>Este conjunto de valores contém 8 conceitos</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>Sistema</b></td><td style=\"white-space:nowrap\"><b>Código</b></td><td><b>Ecrã (pt-BR)</b> - Portuguese (Brazil) (pt)</td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-01\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-01\">01</a></td><td>Federal SUS</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;01&quot;, &quot;display&quot;: &quot;Federal SUS&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;01&quot;/&gt;&lt;display value=&quot;Federal SUS&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-02\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-02\">02</a></td><td>Plano de Saúde Público</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;02&quot;, &quot;display&quot;: &quot;Plano de Saúde Público&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;02&quot;/&gt;&lt;display value=&quot;Plano de Saúde Público&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-03\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-03\">03</a></td><td>Plano de Saúde Privado</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;03&quot;, &quot;display&quot;: &quot;Plano de Saúde Privado&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;03&quot;/&gt;&lt;display value=&quot;Plano de Saúde Privado&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-04\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-04\">04</a></td><td>Particular</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;04&quot;, &quot;display&quot;: &quot;Particular&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;04&quot;/&gt;&lt;display value=&quot;Particular&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-05\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-05\">05</a></td><td>Gratuidade</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;05&quot;, &quot;display&quot;: &quot;Gratuidade&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;05&quot;/&gt;&lt;display value=&quot;Gratuidade&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-06\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-06\">06</a></td><td>Estadual SUS</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;06&quot;, &quot;display&quot;: &quot;Estadual SUS&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;06&quot;/&gt;&lt;display value=&quot;Estadual SUS&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-07\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-07\">07</a></td><td>Municipal SUS</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;07&quot;, &quot;display&quot;: &quot;Municipal SUS&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;07&quot;/&gt;&lt;display value=&quot;Municipal SUS&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento-08\"> </a><code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-BRFinanciamento.html#BRFinanciamento-08\">08</a></td><td>Programas e Projetos Federais</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;08&quot;, &quot;display&quot;: &quot;Programas e Projetos Federais&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;08&quot;/&gt;&lt;display value=&quot;Programas e Projetos Federais&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
       },
       "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRFinanciamento-1.0",
       "version" : "1.0.0",
@@ -1050,8 +1050,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:ecb55860-e075-4af3-a2c7-afc5a4986497",
-        "timestamp" : "2026-12-17T22:02:19-03:00",
+        "identifier" : "urn:uuid:a6549410-fae4-452e-9a61-101f624df1c4",
+        "timestamp" : "2026-12-17T22:45:21-03:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -1145,8 +1145,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:a1442b2c-f946-4231-a44a-4bded27cafff",
-        "timestamp" : "2026-12-17T22:02:19-03:00",
+        "identifier" : "urn:uuid:52e7312f-1857-414d-8ebb-32098295047d",
+        "timestamp" : "2026-12-17T22:45:21-03:00",
         "total" : 483442,
         "offset" : 0,
         "parameter" : [{
@@ -6208,8 +6208,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:a1442b2c-f946-4231-a44a-4bded27cafff",
-        "timestamp" : "2026-12-17T22:02:19-03:00",
+        "identifier" : "urn:uuid:52e7312f-1857-414d-8ebb-32098295047d",
+        "timestamp" : "2026-12-17T22:45:21-03:00",
         "total" : 483442,
         "offset" : 0,
         "parameter" : [{
@@ -11271,8 +11271,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:5d20bd5b-c081-4a06-8f38-e5ed66037b6d",
-        "timestamp" : "2026-12-17T22:02:20-03:00",
+        "identifier" : "urn:uuid:44ebe8c6-5ea2-48a9-afd3-7375b25d1972",
+        "timestamp" : "2026-12-17T22:45:22-03:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -11352,8 +11352,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:5d20bd5b-c081-4a06-8f38-e5ed66037b6d",
-        "timestamp" : "2026-12-17T22:02:20-03:00",
+        "identifier" : "urn:uuid:44ebe8c6-5ea2-48a9-afd3-7375b25d1972",
+        "timestamp" : "2026-12-17T22:45:22-03:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -11433,8 +11433,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:a74fb747-97fd-4a16-811d-81323b91553c",
-        "timestamp" : "2026-12-17T22:02:20-03:00",
+        "identifier" : "urn:uuid:47637229-5ffa-41aa-a9f8-25a42d722edf",
+        "timestamp" : "2026-12-17T22:45:22-03:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -11529,8 +11529,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:a74fb747-97fd-4a16-811d-81323b91553c",
-        "timestamp" : "2026-12-17T22:02:20-03:00",
+        "identifier" : "urn:uuid:47637229-5ffa-41aa-a9f8-25a42d722edf",
+        "timestamp" : "2026-12-17T22:45:22-03:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -11625,8 +11625,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:6c914889-0612-46eb-9d1a-081eebbc7e60",
-        "timestamp" : "2026-12-17T22:02:20-03:00",
+        "identifier" : "urn:uuid:ade7c223-119b-48c4-be8f-9f0fe282be35",
+        "timestamp" : "2026-12-17T22:45:22-03:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -11726,8 +11726,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:6c914889-0612-46eb-9d1a-081eebbc7e60",
-        "timestamp" : "2026-12-17T22:02:20-03:00",
+        "identifier" : "urn:uuid:ade7c223-119b-48c4-be8f-9f0fe282be35",
+        "timestamp" : "2026-12-17T22:45:22-03:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -11827,8 +11827,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:3cb172e6-c33b-4e2b-bb6a-8df15bd45383",
-        "timestamp" : "2026-12-17T22:02:20-03:00",
+        "identifier" : "urn:uuid:bd3bba6e-a74f-47f6-9bc6-0441cf2cfe24",
+        "timestamp" : "2026-12-17T22:45:22-03:00",
         "total" : 2714,
         "offset" : 0,
         "parameter" : [{
@@ -16878,8 +16878,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:3cb172e6-c33b-4e2b-bb6a-8df15bd45383",
-        "timestamp" : "2026-12-17T22:02:20-03:00",
+        "identifier" : "urn:uuid:bd3bba6e-a74f-47f6-9bc6-0441cf2cfe24",
+        "timestamp" : "2026-12-17T22:45:22-03:00",
         "total" : 2714,
         "offset" : 0,
         "parameter" : [{
@@ -21929,8 +21929,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:b9239a03-79f2-41e9-a2a0-d4c4a50e9d5f",
-        "timestamp" : "2026-12-17T22:02:20-03:00",
+        "identifier" : "urn:uuid:e045e65f-6428-4d71-96c2-f5ac37574ffa",
+        "timestamp" : "2026-12-17T22:45:23-03:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -22029,8 +22029,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:b9239a03-79f2-41e9-a2a0-d4c4a50e9d5f",
-        "timestamp" : "2026-12-17T22:02:20-03:00",
+        "identifier" : "urn:uuid:e045e65f-6428-4d71-96c2-f5ac37574ffa",
+        "timestamp" : "2026-12-17T22:45:23-03:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -22129,8 +22129,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:4acb49bf-b28f-4282-842d-0093d1655f87",
-        "timestamp" : "2026-12-17T22:02:20-03:00",
+        "identifier" : "urn:uuid:60829133-18f7-4b6f-8a6f-1c40fb165288",
+        "timestamp" : "2026-12-17T22:45:23-03:00",
         "total" : 14926,
         "offset" : 0,
         "parameter" : [{
@@ -27184,8 +27184,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:4acb49bf-b28f-4282-842d-0093d1655f87",
-        "timestamp" : "2026-12-17T22:02:20-03:00",
+        "identifier" : "urn:uuid:60829133-18f7-4b6f-8a6f-1c40fb165288",
+        "timestamp" : "2026-12-17T22:45:23-03:00",
         "total" : 14926,
         "offset" : 0,
         "parameter" : [{
@@ -32239,8 +32239,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:09489928-9ecd-4191-a6a3-6e7abe1012cb",
-        "timestamp" : "2026-12-17T22:02:20-03:00",
+        "identifier" : "urn:uuid:49d9c7e1-bf4a-4e44-81e0-d77dc6f9ceda",
+        "timestamp" : "2026-12-17T22:45:23-03:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -32315,8 +32315,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:09489928-9ecd-4191-a6a3-6e7abe1012cb",
-        "timestamp" : "2026-12-17T22:02:20-03:00",
+        "identifier" : "urn:uuid:49d9c7e1-bf4a-4e44-81e0-d77dc6f9ceda",
+        "timestamp" : "2026-12-17T22:45:23-03:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -32391,8 +32391,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:de04a79a-50c1-4799-9f9b-9e5531314b03",
-        "timestamp" : "2026-12-17T22:02:20-03:00",
+        "identifier" : "urn:uuid:2e8c7fb0-0645-4bb0-80be-1ddb040a111c",
+        "timestamp" : "2026-12-17T22:45:23-03:00",
         "total" : 55963,
         "offset" : 0,
         "parameter" : [{
@@ -37446,8 +37446,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:de04a79a-50c1-4799-9f9b-9e5531314b03",
-        "timestamp" : "2026-12-17T22:02:20-03:00",
+        "identifier" : "urn:uuid:2e8c7fb0-0645-4bb0-80be-1ddb040a111c",
+        "timestamp" : "2026-12-17T22:45:23-03:00",
         "total" : 55963,
         "offset" : 0,
         "parameter" : [{
@@ -42501,8 +42501,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:f25bc9e1-363e-4324-9069-2ad499f37e0c",
-        "timestamp" : "2026-12-17T22:02:21-03:00",
+        "identifier" : "urn:uuid:b8030695-8fa9-4017-bdae-6280fa5262f0",
+        "timestamp" : "2026-12-17T22:45:23-03:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -42577,8 +42577,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:f25bc9e1-363e-4324-9069-2ad499f37e0c",
-        "timestamp" : "2026-12-17T22:02:21-03:00",
+        "identifier" : "urn:uuid:b8030695-8fa9-4017-bdae-6280fa5262f0",
+        "timestamp" : "2026-12-17T22:45:23-03:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -42653,8 +42653,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:7231d2d0-00d8-4a37-8029-6baa9b443cc1",
-        "timestamp" : "2026-12-17T22:02:21-03:00",
+        "identifier" : "urn:uuid:57cd953b-29cc-4e84-9e8b-b68e706fb5b2",
+        "timestamp" : "2026-12-17T22:45:23-03:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -42719,8 +42719,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:7231d2d0-00d8-4a37-8029-6baa9b443cc1",
-        "timestamp" : "2026-12-17T22:02:21-03:00",
+        "identifier" : "urn:uuid:57cd953b-29cc-4e84-9e8b-b68e706fb5b2",
+        "timestamp" : "2026-12-17T22:45:23-03:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -42785,8 +42785,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:50197f31-a44d-4401-ad93-0a80ecdfa1ee",
-        "timestamp" : "2026-12-17T22:02:21-03:00",
+        "identifier" : "urn:uuid:f9a77b69-366d-4d6d-b9bd-a4a12bb9f079",
+        "timestamp" : "2026-12-17T22:45:23-03:00",
         "total" : 11,
         "offset" : 0,
         "parameter" : [{
@@ -42891,8 +42891,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:50197f31-a44d-4401-ad93-0a80ecdfa1ee",
-        "timestamp" : "2026-12-17T22:02:21-03:00",
+        "identifier" : "urn:uuid:f9a77b69-366d-4d6d-b9bd-a4a12bb9f079",
+        "timestamp" : "2026-12-17T22:45:23-03:00",
         "total" : 11,
         "offset" : 0,
         "parameter" : [{
@@ -42997,8 +42997,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:4b7ddf05-602a-482b-b0ac-16e841a79023",
-        "timestamp" : "2026-12-17T22:02:21-03:00",
+        "identifier" : "urn:uuid:a4cf7744-16bf-493a-b1cb-029822ae0c2f",
+        "timestamp" : "2026-12-17T22:45:23-03:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -43053,8 +43053,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:4b7ddf05-602a-482b-b0ac-16e841a79023",
-        "timestamp" : "2026-12-17T22:02:21-03:00",
+        "identifier" : "urn:uuid:a4cf7744-16bf-493a-b1cb-029822ae0c2f",
+        "timestamp" : "2026-12-17T22:45:23-03:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{

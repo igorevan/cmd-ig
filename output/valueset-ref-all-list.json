@@ -11,8 +11,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.141"],
     "uses" : {
     },
-    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
-    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado"
+    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
+    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/composition-attestation-mode",
@@ -335,11 +335,11 @@
     "sources" : ["2.16.840.1.113883.4.642.3.45"],
     "uses" : {
     },
-    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
     "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais",
-    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
+    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BREntregaSuprimentos.html" : "Entrega de Suprimentos",
+    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
     "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial"
   },
   {
@@ -354,11 +354,11 @@
     "sources" : ["2.16.840.1.113883.4.642.3.57"],
     "uses" : {
     },
-    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
     "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais",
-    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
+    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BREntregaSuprimentos.html" : "Entrega de Suprimentos",
+    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
     "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial"
   },
   {
@@ -373,11 +373,11 @@
     "sources" : ["2.16.840.1.113883.4.642.3.20"],
     "uses" : {
     },
-    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
     "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais",
-    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
+    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BREntregaSuprimentos.html" : "Entrega de Suprimentos",
+    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
     "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial"
   },
   {
@@ -532,11 +532,11 @@
     "sources" : ["2.16.840.1.113883.4.642.3.27"],
     "uses" : {
     },
-    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
     "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais",
-    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
+    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BREntregaSuprimentos.html" : "Entrega de Suprimentos",
+    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
     "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial"
   },
   {
@@ -731,7 +731,7 @@
     "systems" : ["http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento"],
     "uses" : {
     },
-    "StructureDefinition-BRFinanciamento-1.0.html" : "Financiamento"
+    "StructureDefinition-BRFinanciamento-1.0.html" : "Financiamento (Extension)"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRJustificativaIndividuoNaoIdentificado-1.0",
@@ -743,12 +743,12 @@
     "systems" : ["http://www.saude.gov.br/fhir/r4/CodeSystem/BRJustificativaIndividuoNaoIdentificado"],
     "uses" : {
     },
-    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
     "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais",
-    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
-    "StructureDefinition-BRIndividuoNaoIdentificado-1.0.html" : "Informações Complementares de Indivíduos Não Identificados",
+    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BREntregaSuprimentos.html" : "Entrega de Suprimentos",
+    "StructureDefinition-BRIndividuoNaoIdentificado-1.0.html" : "Informações Complementares de Indivíduos Não Identificados",
+    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
     "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial"
   },
   {
@@ -863,12 +863,12 @@
     "systems" : ["http://hl7.org/fhir/administrative-gender"],
     "uses" : {
     },
-    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
     "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais",
-    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
-    "StructureDefinition-BRIndividuoNaoIdentificado-1.0.html" : "Informações Complementares de Indivíduos Não Identificados",
+    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BREntregaSuprimentos.html" : "Entrega de Suprimentos",
+    "StructureDefinition-BRIndividuoNaoIdentificado-1.0.html" : "Informações Complementares de Indivíduos Não Identificados",
+    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
     "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial"
   },
   {

@@ -26,7 +26,7 @@
 * [Classificação Internacional de Doenças - Décima Revisão (CID-10)](pt-BR/CodeSystem-BRCID10.md)
 * [Caráter de Atendimento](pt-BR/CodeSystem-BRCaraterAtendimento.md)
 * [CNPJ dos Estabelecimentos de Saúde](pt-BR/CodeSystem-BREstabelecimentosCNPJ.md)
-* [Financiamento](pt-BR/CodeSystem-BRFinanciamento.md)
+* [Financiamento (CodeSystem)](pt-BR/CodeSystem-BRFinanciamento.md)
 * [Fornecedores Anvisa](pt-BR/CodeSystem-BRFornecedoresAnvisa.md)
 * [Justificativa da Impossibilidade de Identificação do Indivíduo (CodeSystem)](pt-BR/CodeSystem-BRJustificativaIndividuoNaoIdentificado.md)
 * [Mantenedoras](pt-BR/CodeSystem-BRMantenedoras.md)
@@ -74,7 +74,7 @@
 
 ### Extensions
 
-* [Financiamento](pt-BR/StructureDefinition-BRFinanciamento-1.0.md)
+* [Financiamento (Extension)](pt-BR/StructureDefinition-BRFinanciamento-1.0.md)
 * [Identificador Nacional de Equipe](pt-BR/StructureDefinition-BRIdentificacaoEquipe-1.0.md)
 * [Informações Complementares de Indivíduos Não Identificados](pt-BR/StructureDefinition-BRIndividuoNaoIdentificado-1.0.md)
 * [Ocupação](pt-BR/StructureDefinition-BROcupacao-1.0.md)

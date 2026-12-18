@@ -12,7 +12,7 @@
   "title" : "Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T21:57:28-03:00",
+  "date" : "2026-12-17T22:40:29-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
@@ -755,7 +755,7 @@
       "reference" : {
         "reference" : "CodeSystem/BRFinanciamento"
       },
-      "name" : "Financiamento",
+      "name" : "Financiamento (CodeSystem)",
       "description" : "Terminologia que descreve o agente, instituição ou entidade responsável por custear as ações e serviços de saúde."
     },
     {
@@ -920,7 +920,7 @@
       "reference" : {
         "reference" : "StructureDefinition/BRFinanciamento-1.0"
       },
-      "name" : "Financiamento",
+      "name" : "Financiamento (Extension)",
       "description" : "Extensão utilizada para identificar financiamento."
     },
     {

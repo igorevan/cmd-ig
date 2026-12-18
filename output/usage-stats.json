@@ -6,7 +6,7 @@
   "extensions": [
     {
       "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRFinanciamento-1.0",
-      "title": "Financiamento",
+      "title": "Financiamento (Extension)",
       "types": [
         "CodeableConcept",
         "string",

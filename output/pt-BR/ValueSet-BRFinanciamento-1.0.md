@@ -4,7 +4,7 @@
 
  **References** 
 
-* [Financiamento](StructureDefinition-BRFinanciamento-1.0.md)
+* [Financiamento (Extension)](StructureDefinition-BRFinanciamento-1.0.md)
 
 ### Definição lógica (CLD)
 

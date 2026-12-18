@@ -1,6 +1,6 @@
-# Financiamento - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
+# Financiamento (Extension) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
-## Extensão: Financiamento 
+## Extensão: Financiamento (Extension) 
 
 **Context of Use**
 
@@ -65,7 +65,7 @@ Outras representações do perfil: [CSV](../StructureDefinition-BRFinanciamento-
   "url" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRFinanciamento-1.0",
   "version" : "1.0.0",
   "name" : "BRFinanciamento",
-  "title" : "Financiamento",
+  "title" : "Financiamento (Extension)",
   "status" : "active",
   "date" : "2020-04-07T17:02:17.5770638+00:00",
   "publisher" : "Ministério da Saúde do Brasil",

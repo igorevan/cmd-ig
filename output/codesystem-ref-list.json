@@ -154,7 +154,7 @@
     "version" : "1.0.0",
     "status" : "draft",
     "name" : "BRFinanciamento",
-    "title" : "Financiamento",
+    "title" : "Financiamento (CodeSystem)",
     "description" : "Terminologia que descreve o agente, instituição ou entidade responsável por custear as ações e serviços de saúde.",
     "uses" : {
     },
