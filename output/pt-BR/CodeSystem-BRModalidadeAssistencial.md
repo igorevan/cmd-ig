@@ -1,10 +1,10 @@
-# Modalidade Assistencial - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
+# Modalidade Assistencial (CodeSystem) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
-## CodeSystem: Modalidade Assistencial 
+## CodeSystem: Modalidade Assistencial (CodeSystem) 
 
 Este sistema de códigos é referenciado na definição dos seguintes conjuntos de valores:
 
-* [Modalidade Assistencial](ValueSet-BRModalidadeAssistencial-1.0.md)
+* [Modalidade Assistencial (ValueSet)](ValueSet-BRModalidadeAssistencial-1.0.md)
 
 -------
 
@@ -22,7 +22,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
   "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRModalidadeAssistencial",
   "version" : "1.0.0",
   "name" : "BRModalidadeAssistencial",
-  "title" : "Modalidade Assistencial",
+  "title" : "Modalidade Assistencial (CodeSystem)",
   "status" : "active",
   "experimental" : false,
   "date" : "2020-03-11T18:16:19.9468275+00:00",

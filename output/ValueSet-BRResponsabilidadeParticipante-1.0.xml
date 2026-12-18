@@ -9,7 +9,7 @@
   <url value="http://www.saude.gov.br/fhir/r4/ValueSet/BRResponsabilidadeParticipante-1.0"/>
   <version value="1.0.0"/>
   <name value="BRResponsabilidadeParticipante"/>
-  <title value="Responsabilidade no Contato Assistencial"/>
+  <title value="Responsabilidade no Contato Assistencial (ValueSet)"/>
   <status value="active"/>
   <experimental value="false"/>
   <date value="2020-03-12T13:25:53.2469711+00:00"/>

@@ -143,6 +143,12 @@
         "title": "Entrega de Suprimentos"
       }
     ],
+    "Device": [
+      {
+        "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BROrtesesProtesesMateriais",
+        "title": "Órteses, Próteses e Materiais"
+      }
+    ],
     "Condition": [
       {
         "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProblemaDiagnostico",
@@ -214,6 +220,7 @@
       "Bundle.entry.resource.subject",
       "Composition.subject",
       "Condition.subject",
+      "Device.patient",
       "Encounter.subject",
       "Procedure.subject",
       "SupplyDelivery.patient"

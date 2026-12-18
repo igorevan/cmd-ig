@@ -1,10 +1,10 @@
-# Justificativa da Impossibilidade de Identificação do Indivíduo - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
+# Justificativa da Impossibilidade de Identificação do Indivíduo (CodeSystem) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
-## CodeSystem: Justificativa da Impossibilidade de Identificação do Indivíduo 
+## CodeSystem: Justificativa da Impossibilidade de Identificação do Indivíduo (CodeSystem) 
 
 Este sistema de códigos é referenciado na definição dos seguintes conjuntos de valores:
 
-* [Justificativa da Impossibilidade de Identificação do Indivíduo](ValueSet-BRJustificativaIndividuoNaoIdentificado-1.0.md)
+* [Justificativa da Impossibilidade de Identificação do Indivíduo (ValueSet)](ValueSet-BRJustificativaIndividuoNaoIdentificado-1.0.md)
 
 -------
 
@@ -22,7 +22,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
   "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRJustificativaIndividuoNaoIdentificado",
   "version" : "1.0.0",
   "name" : "BRJustificativaIndividuoNaoIdentificado",
-  "title" : "Justificativa da Impossibilidade de Identificação do Indivíduo",
+  "title" : "Justificativa da Impossibilidade de Identificação do Indivíduo (CodeSystem)",
   "status" : "active",
   "experimental" : false,
   "date" : "2020-03-11T18:15:25.4061393+00:00",

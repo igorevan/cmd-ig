@@ -4,6 +4,7 @@
 
  **References** 
 
+* [Órteses, Próteses e Materiais](StructureDefinition-BROrtesesProtesesMateriais.md)
 * [Procedimento Realizado](StructureDefinition-BRProcedimentoRealizado-1.0.md)
 
 ### Definição lógica (CLD)
@@ -11,8 +12,6 @@
  
 
 ### Expansão
-
-No Expansion for this valueset (Unknown Code System)
 
 -------
 

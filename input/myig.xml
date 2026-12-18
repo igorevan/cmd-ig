@@ -272,6 +272,10 @@
       <code value="wantGen-ttl-html" />
       <value value="false" />
     </parameter>
+    <parameter>
+      <code value="no-ig-database" />
+      <value value="true" />
+    </parameter>
     <!-- <parameter>
       <code value="special-url-base" />
       <value value="https://terminologia.saude.gov.br/fhir" />

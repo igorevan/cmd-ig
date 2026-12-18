@@ -1,10 +1,10 @@
-# Classificação Brasileira de Ocupações (CBO) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
+# Classificação Brasileira de Ocupações - CBO (CodeSystem) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
-## CodeSystem: Classificação Brasileira de Ocupações (CBO) 
+## CodeSystem: Classificação Brasileira de Ocupações - CBO (CodeSystem) 
 
 Este sistema de códigos é referenciado na definição dos seguintes conjuntos de valores:
 
-* [Classificação Brasileira de Ocupações (CBO)](ValueSet-BROcupacao-1.0.md)
+* [Classificação Brasileira de Ocupações - CBO (ValueSet)](ValueSet-BROcupacao-1.0.md)
 
 -------
 
@@ -22,7 +22,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
   "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO",
   "version" : "1.0.0",
   "name" : "BRCBO",
-  "title" : "Classificação Brasileira de Ocupações (CBO)",
+  "title" : "Classificação Brasileira de Ocupações - CBO (CodeSystem)",
   "status" : "active",
   "experimental" : false,
   "date" : "2020-03-11T12:05:18.2868027+00:00",

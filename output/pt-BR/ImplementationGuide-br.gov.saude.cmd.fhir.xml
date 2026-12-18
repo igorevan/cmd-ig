@@ -13,7 +13,7 @@
   <title value="Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2026-12-17T15:41:54-03:00"/>
+  <date value="2026-12-17T21:57:28-03:00"/>
   <publisher value="Ministério da Saúde do Brasil"/>
   <contact>
     <name value="Ministério da Saúde do Brasil"/>
@@ -230,6 +230,14 @@
       </extension>
       <extension url="value">
         <valueString value="false"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-ig-database"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -518,9 +526,19 @@
         <valueString value="CodeSystem"/>
       </extension>
       <reference>
+        <reference value="CodeSystem/BRCBHPMTUSS"/>
+      </reference>
+      <name value="Classificação Brasileira Hierarquizada de Procedimentos Médicos - CBHPM e da Terminologia Unificada da Saúde Suplementar - TUSS"/>
+      <description value="Classificações de procedimentos utilizadas no Brasil, no contexto da assistência à saúde privada, não complementar ao SUS, e eventualmente no SUS para classificar procedimento inexistente na Tabela SUS."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
         <reference value="CodeSystem/BRCBO"/>
       </reference>
-      <name value="Classificação Brasileira de Ocupações (CBO)"/>
+      <name value="Classificação Brasileira de Ocupações - CBO (CodeSystem)"/>
       <description value="Classifica as profissões do mercado de trabalho brasileiro."/>
     </resource>
     <resource>
@@ -568,6 +586,16 @@
         <valueString value="CodeSystem"/>
       </extension>
       <reference>
+        <reference value="CodeSystem/BRFinanciamento"/>
+      </reference>
+      <name value="Financiamento"/>
+      <description value="Terminologia que descreve o agente, instituição ou entidade responsável por custear as ações e serviços de saúde."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
         <reference value="CodeSystem/BRFornecedoresAnvisa"/>
       </reference>
       <name value="Fornecedores Anvisa"/>
@@ -580,8 +608,18 @@
       <reference>
         <reference value="CodeSystem/BRJustificativaIndividuoNaoIdentificado"/>
       </reference>
-      <name value="Justificativa da Impossibilidade de Identificação do Indivíduo"/>
+      <name value="Justificativa da Impossibilidade de Identificação do Indivíduo (CodeSystem)"/>
       <description value="Classifica as razões pelo qual não foi possível obter os dados de identificação do indivíduo em um contato assistencial. (Port. nº 84/SAS/MS/1997 e Port. nº02/SAS/SGEP/MS/2012)"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/BRMantenedoras"/>
+      </reference>
+      <name value="Mantenedoras"/>
+      <description value="Número do CNPJ e Razão Social das Mantenedoras dos Estabelecimentos de Saúde, extraídos do arquivo 'tbEstabelecimentoAAAAMM.csv'. Fonte: https://cnes.datasus.gov.br/pages/downloads/arquivosBaseDados.jsp"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -590,8 +628,18 @@
       <reference>
         <reference value="CodeSystem/BRModalidadeAssistencial"/>
       </reference>
-      <name value="Modalidade Assistencial"/>
+      <name value="Modalidade Assistencial (CodeSystem)"/>
       <description value="Classifica os contatos assistenciais de acordo com as especificidades do modo, local e duração do atendimento"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/BRMotivoDesfecho"/>
+      </reference>
+      <name value="Motivo do Desfecho"/>
+      <description value="Caracteriza o motivo de conclusão total ou parcial do contato assistencial."/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -600,7 +648,7 @@
       <reference>
         <reference value="CodeSystem/BRPapelProblemaDiagnostico"/>
       </reference>
-      <name value="Classificação do papel de um problema/diagnóstico"/>
+      <name value="Classificação do papel de um problema/diagnóstico (CodeSystem)"/>
       <description value="Classificação do papel de um problema/diagnóstico"/>
     </resource>
     <resource>
@@ -620,8 +668,18 @@
       <reference>
         <reference value="CodeSystem/BRResponsabilidadeParticipante"/>
       </reference>
-      <name value="Responsabilidade no Contato Assistencial"/>
+      <name value="Responsabilidade no Contato Assistencial (CodeSystem)"/>
       <description value="Classifica o tipo de responsabilidade de indivíduos ou profissionais no Contato Assisntecial."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/BRTabelaSUS"/>
+      </reference>
+      <name value="Tabela de procedimentos, medicamentos e OPM do SUS"/>
+      <description value="Padroniza os códigos e as nomenclaturas dos procedimentos, medicamentos e OPM para as informações trafegadas no SUS"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -640,7 +698,7 @@
       <reference>
         <reference value="CodeSystem/BRTipoDocumento"/>
       </reference>
-      <name value="Tipo de Documento"/>
+      <name value="Tipo de Documento (CodeSystem)"/>
       <description value="Classificação dos tipos de documentos compartilhados no Brasil."/>
     </resource>
     <resource>
@@ -711,6 +769,17 @@
         <reference value="StructureDefinition/BROcupacao-1.0"/>
       </reference>
       <name value="Ocupação"/>
+      <description value="Ocupação"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/BROrtesesProtesesMateriais"/>
+      </reference>
+      <name value="Órteses, Próteses e Materiais"/>
+      <description value="A type of a manufactured item that is used in the provision of healthcare without being substantially changed through that activity. The device may be a medical or non-medical device."/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -720,7 +789,7 @@
         <reference value="StructureDefinition/BROutrasInformacoes"/>
       </reference>
       <name value="Outras Informações"/>
-      <description value="Representa quaisquer outras informações acerca dos dados de desfecho do atendimento registrad."/>
+      <description value="Representa quaisquer outras informações acerca dos dados de desfecho do atendimento registrado."/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -817,6 +886,16 @@
         <valueString value="ValueSet"/>
       </extension>
       <reference>
+        <reference value="ValueSet/BRFinanciamento-1.0"/>
+      </reference>
+      <name value="Financiamento do procedimento realizado"/>
+      <description value="Descreve o agente, instituição ou entidade responsável por custear as ações e serviços de saúde."/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
         <reference value="ValueSet/FornecedoresOPM"/>
       </reference>
       <name value="Fornecedores OPM"/>
@@ -829,7 +908,7 @@
       <reference>
         <reference value="ValueSet/BRJustificativaIndividuoNaoIdentificado-1.0"/>
       </reference>
-      <name value="Justificativa da Impossibilidade de Identificação do Indivíduo"/>
+      <name value="Justificativa da Impossibilidade de Identificação do Indivíduo (ValueSet)"/>
       <description value="Classifica as razões pelo qual não foi possível obter os dados de identificação do indivíduo em um contato assistencial. (Port. nº 84/SAS/MS/1997 e Port. nº02/SAS/SGEP/MS/2012)"/>
     </resource>
     <resource>
@@ -839,7 +918,7 @@
       <reference>
         <reference value="ValueSet/BRModalidadeAssistencial-1.0"/>
       </reference>
-      <name value="Modalidade Assistencial"/>
+      <name value="Modalidade Assistencial (ValueSet)"/>
       <description value="Classificação dos documentos e contatos assistenciais de acordo com as especificidades do modo, local e duração do atendimento."/>
     </resource>
     <resource>
@@ -859,7 +938,7 @@
       <reference>
         <reference value="ValueSet/BROcupacao-1.0"/>
       </reference>
-      <name value="Classificação Brasileira de Ocupações (CBO)"/>
+      <name value="Classificação Brasileira de Ocupações - CBO (ValueSet)"/>
       <description value="Classifica as profissões do mercado de trabalho brasileiro."/>
     </resource>
     <resource>
@@ -869,7 +948,7 @@
       <reference>
         <reference value="ValueSet/BRPapelProblemaDiagnostico"/>
       </reference>
-      <name value="Classificação do papel de um problema/diagnóstico"/>
+      <name value="Classificação do papel de um problema/diagnóstico (ValueSet)"/>
       <description value="Tradução para o português do brasil da classificação do papel de um problema/diagnóstico."/>
     </resource>
     <resource>
@@ -909,7 +988,7 @@
       <reference>
         <reference value="ValueSet/BRResponsabilidadeParticipante-1.0"/>
       </reference>
-      <name value="Responsabilidade no Contato Assistencial"/>
+      <name value="Responsabilidade no Contato Assistencial (ValueSet)"/>
       <description value="Classifica o tipo de responsabilidade de indivíduos ou profissionais no Contato Assistencial."/>
     </resource>
     <resource>
@@ -929,7 +1008,7 @@
       <reference>
         <reference value="ValueSet/BRTipoDocumento-1.0"/>
       </reference>
-      <name value="Tipo de Documento"/>
+      <name value="Tipo de Documento (ValueSet)"/>
       <description value="Classifica o tipo de documento que está sendo trafegado."/>
     </resource>
     <resource>

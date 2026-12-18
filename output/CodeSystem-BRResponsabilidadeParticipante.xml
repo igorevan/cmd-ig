@@ -9,7 +9,7 @@
   <url value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRResponsabilidadeParticipante"/>
   <version value="1.0.0"/>
   <name value="BRResponsabilidadeParticipante"/>
-  <title value="Responsabilidade no Contato Assistencial"/>
+  <title value="Responsabilidade no Contato Assistencial (CodeSystem)"/>
   <status value="active"/>
   <experimental value="false"/>
   <date value="2020-03-11T18:20:48.9276301+00:00"/>

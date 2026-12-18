@@ -13,7 +13,7 @@
   <type value="document"/>
   <timestamp value="2026-11-03T06:01:44.867-03:00"/>
   <entry>
-    <fullUrl value="612b899a-7797-4891-b04a-ab86630c0640-c0m1"/>
+    <fullUrl value="urn:uuid:612b899a-7797-4891-b04a-ab86630c0640-c0m1"/>
     <resource>
       <Composition>
         <id value="612b899a-7797-4891-b04a-ab86630c0640-c0m1"/>
@@ -87,7 +87,7 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="612b899a-7797-4891-b04a-ab86630c0640-c0m1-1"/>
+    <fullUrl value="urn:uuid:612b899a-7797-4891-b04a-ab86630c0640-c0m1-1"/>
     <resource>
       <Encounter>
         <id value="612b899a-7797-4891-b04a-ab86630c0640-c0m1-1"/>
@@ -282,7 +282,7 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="612b899a-7797-4891-b04a-ab86630c0640-c0m1-2"/>
+    <fullUrl value="urn:uuid:612b899a-7797-4891-b04a-ab86630c0640-c0m1-2"/>
     <resource>
       <Condition>
         <id value="612b899a-7797-4891-b04a-ab86630c0640-c0m1-2"/>
@@ -311,7 +311,7 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="612b899a-7797-4891-b04a-ab86630c0640-c0m1-3"/>
+    <fullUrl value="urn:uuid:612b899a-7797-4891-b04a-ab86630c0640-c0m1-3"/>
     <resource>
       <Condition>
         <id value="612b899a-7797-4891-b04a-ab86630c0640-c0m1-3"/>
@@ -340,7 +340,7 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="612b899a-7797-4891-b04a-ab86630c0640-c0m1-4"/>
+    <fullUrl value="urn:uuid:612b899a-7797-4891-b04a-ab86630c0640-c0m1-4"/>
     <resource>
       <Condition>
         <id value="612b899a-7797-4891-b04a-ab86630c0640-c0m1-4"/>
@@ -369,7 +369,7 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="612b899a-7797-4891-b04a-ab86630c0640-c0m1-5"/>
+    <fullUrl value="urn:uuid:612b899a-7797-4891-b04a-ab86630c0640-c0m1-5"/>
     <resource>
       <Procedure>
         <id value="612b899a-7797-4891-b04a-ab86630c0640-c0m1-5"/>
@@ -413,7 +413,7 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="612b899a-7797-4891-b04a-ab86630c0640-c0m1-6"/>
+    <fullUrl value="urn:uuid:612b899a-7797-4891-b04a-ab86630c0640-c0m1-6"/>
     <resource>
       <Procedure>
         <id value="612b899a-7797-4891-b04a-ab86630c0640-c0m1-6"/>
@@ -457,7 +457,7 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="612b899a-7797-4891-b04a-ab86630c0640-c0m1-7"/>
+    <fullUrl value="urn:uuid:612b899a-7797-4891-b04a-ab86630c0640-c0m1-7"/>
     <resource>
       <Procedure>
         <id value="612b899a-7797-4891-b04a-ab86630c0640-c0m1-7"/>

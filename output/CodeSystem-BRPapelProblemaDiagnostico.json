@@ -9,7 +9,7 @@
   "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRPapelProblemaDiagnostico",
   "version" : "1.0.0",
   "name" : "BRPapelProblemaDiagnostico",
-  "title" : "Classificação do papel de um problema/diagnóstico",
+  "title" : "Classificação do papel de um problema/diagnóstico (CodeSystem)",
   "status" : "active",
   "experimental" : false,
   "date" : "2020-03-11T18:16:28.3110021+00:00",

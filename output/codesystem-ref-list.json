@@ -81,18 +81,29 @@
     "oids" : ["2.16.840.1.113883.4.642.1.1054"],
     "uses" : {
     },
-    "ValueSet-BRPapelProblemaDiagnostico.html" : "Classificação do papel de um problema/diagnóstico"
+    "ValueSet-BRPapelProblemaDiagnostico.html" : "Classificação do papel de um problema/diagnóstico (ValueSet)"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBHPMTUSS",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BRCBHPMTUSS",
+    "title" : "Classificação Brasileira Hierarquizada de Procedimentos Médicos - CBHPM e da Terminologia Unificada da Saúde Suplementar - TUSS",
+    "description" : "Classificações de procedimentos utilizadas no Brasil, no contexto da assistência à saúde privada, não complementar ao SUS, e eventualmente no SUS para classificar procedimento inexistente na Tabela SUS.",
+    "uses" : {
+    },
+    "ValueSet-BRProcedimentosNacionais-1.0.html" : "Procedimento realizado"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO",
     "version" : "1.0.0",
     "status" : "active",
     "name" : "BRCBO",
-    "title" : "Classificação Brasileira de Ocupações (CBO)",
+    "title" : "Classificação Brasileira de Ocupações - CBO (CodeSystem)",
     "description" : "Classifica as profissões do mercado de trabalho brasileiro.",
     "uses" : {
     },
-    "ValueSet-BROcupacao-1.0.html" : "Classificação Brasileira de Ocupações (CBO)"
+    "ValueSet-BROcupacao-1.0.html" : "Classificação Brasileira de Ocupações - CBO (ValueSet)"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCIAP2",
@@ -139,6 +150,17 @@
     "ValueSet-FornecedoresOPM.html" : "Fornecedores OPM"
   },
   {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento",
+    "version" : "1.0.0",
+    "status" : "draft",
+    "name" : "BRFinanciamento",
+    "title" : "Financiamento",
+    "description" : "Terminologia que descreve o agente, instituição ou entidade responsável por custear as ações e serviços de saúde.",
+    "uses" : {
+    },
+    "ValueSet-BRFinanciamento-1.0.html" : "Financiamento do procedimento realizado"
+  },
+  {
     "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRFornecedoresAnvisa",
     "version" : "1.0.0",
     "status" : "active",
@@ -154,33 +176,55 @@
     "version" : "1.0.0",
     "status" : "active",
     "name" : "BRJustificativaIndividuoNaoIdentificado",
-    "title" : "Justificativa da Impossibilidade de Identificação do Indivíduo",
+    "title" : "Justificativa da Impossibilidade de Identificação do Indivíduo (CodeSystem)",
     "description" : "Classifica as razões pelo qual não foi possível obter os dados de identificação do indivíduo em um contato assistencial. (Port. nº 84/SAS/MS/1997 e Port. nº02/SAS/SGEP/MS/2012)",
     "uses" : {
     },
-    "ValueSet-BRJustificativaIndividuoNaoIdentificado-1.0.html" : "Justificativa da Impossibilidade de Identificação do Indivíduo"
+    "ValueSet-BRJustificativaIndividuoNaoIdentificado-1.0.html" : "Justificativa da Impossibilidade de Identificação do Indivíduo (ValueSet)"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRMantenedoras",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BRMantenedoras",
+    "title" : "Mantenedoras",
+    "description" : "Número do CNPJ e Razão Social das Mantenedoras dos Estabelecimentos de Saúde, extraídos do arquivo 'tbEstabelecimentoAAAAMM.csv'. Fonte: https://cnes.datasus.gov.br/pages/downloads/arquivosBaseDados.jsp",
+    "uses" : {
+    },
+    "ValueSet-FornecedoresOPM.html" : "Fornecedores OPM"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRModalidadeAssistencial",
     "version" : "1.0.0",
     "status" : "active",
     "name" : "BRModalidadeAssistencial",
-    "title" : "Modalidade Assistencial",
+    "title" : "Modalidade Assistencial (CodeSystem)",
     "description" : "Classifica os contatos assistenciais de acordo com as especificidades do modo, local e duração do atendimento",
     "uses" : {
     },
-    "ValueSet-BRModalidadeAssistencial-1.0.html" : "Modalidade Assistencial"
+    "ValueSet-BRModalidadeAssistencial-1.0.html" : "Modalidade Assistencial (ValueSet)"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRMotivoDesfecho",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BRMotivoDesfecho",
+    "title" : "Motivo do Desfecho",
+    "description" : "Caracteriza o motivo de conclusão total ou parcial do contato assistencial.",
+    "uses" : {
+    },
+    "ValueSet-BRMotivoDesfecho-1.0.html" : "Motivo do desfecho do Contato assistencial"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRPapelProblemaDiagnostico",
     "version" : "1.0.0",
     "status" : "active",
     "name" : "BRPapelProblemaDiagnostico",
-    "title" : "Classificação do papel de um problema/diagnóstico",
+    "title" : "Classificação do papel de um problema/diagnóstico (CodeSystem)",
     "description" : "Classificação do papel de um problema/diagnóstico",
     "uses" : {
     },
-    "ValueSet-BRPapelProblemaDiagnostico.html" : "Classificação do papel de um problema/diagnóstico"
+    "ValueSet-BRPapelProblemaDiagnostico.html" : "Classificação do papel de um problema/diagnóstico (ValueSet)"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRProcedencia",
@@ -198,11 +242,22 @@
     "version" : "1.0.0",
     "status" : "active",
     "name" : "BRResponsabilidadeParticipante",
-    "title" : "Responsabilidade no Contato Assistencial",
+    "title" : "Responsabilidade no Contato Assistencial (CodeSystem)",
     "description" : "Classifica o tipo de responsabilidade de indivíduos ou profissionais no Contato Assisntecial.",
     "uses" : {
     },
-    "ValueSet-BRResponsabilidadeParticipante-1.0.html" : "Responsabilidade no Contato Assistencial"
+    "ValueSet-BRResponsabilidadeParticipante-1.0.html" : "Responsabilidade no Contato Assistencial (ValueSet)"
+  },
+  {
+    "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTabelaSUS",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "BRTabelaSUS",
+    "title" : "Tabela de procedimentos, medicamentos e OPM do SUS",
+    "description" : "Padroniza os códigos e as nomenclaturas dos procedimentos, medicamentos e OPM para as informações trafegadas no SUS",
+    "uses" : {
+    },
+    "ValueSet-BRProcedimentosNacionais-1.0.html" : "Procedimento realizado"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTerceirosBrasil",
@@ -220,11 +275,11 @@
     "version" : "1.0.0",
     "status" : "active",
     "name" : "BRTipoDocumento",
-    "title" : "Tipo de Documento",
+    "title" : "Tipo de Documento (CodeSystem)",
     "description" : "Classificação dos tipos de documentos compartilhados no Brasil.",
     "uses" : {
     },
-    "ValueSet-BRTipoDocumento-1.0.html" : "Tipo de Documento"
+    "ValueSet-BRTipoDocumento-1.0.html" : "Tipo de Documento (ValueSet)"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoIdentificador",

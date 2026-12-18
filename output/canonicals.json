@@ -1,4 +1,11 @@
 [{
+  "id" : "BRCBHPMTUSS",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBHPMTUSS",
+  "version" : "1.0.0",
+  "name" : "BRCBHPMTUSS"
+},
+{
   "id" : "BRCBO",
   "type" : "CodeSystem",
   "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO",
@@ -34,6 +41,13 @@
   "name" : "BREstabelecimentoCNPJ"
 },
 {
+  "id" : "BRFinanciamento",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento",
+  "version" : "1.0.0",
+  "name" : "BRFinanciamento"
+},
+{
   "id" : "BRFornecedoresAnvisa",
   "type" : "CodeSystem",
   "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRFornecedoresAnvisa",
@@ -48,11 +62,25 @@
   "name" : "BRJustificativaIndividuoNaoIdentificado"
 },
 {
+  "id" : "BRMantenedoras",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRMantenedoras",
+  "version" : "1.0.0",
+  "name" : "BRMantenedoras"
+},
+{
   "id" : "BRModalidadeAssistencial",
   "type" : "CodeSystem",
   "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRModalidadeAssistencial",
   "version" : "1.0.0",
   "name" : "BRModalidadeAssistencial"
+},
+{
+  "id" : "BRMotivoDesfecho",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRMotivoDesfecho",
+  "version" : "1.0.0",
+  "name" : "BRMotivoDesfecho"
 },
 {
   "id" : "BRPapelProblemaDiagnostico",
@@ -74,6 +102,13 @@
   "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRResponsabilidadeParticipante",
   "version" : "1.0.0",
   "name" : "BRResponsabilidadeParticipante"
+},
+{
+  "id" : "BRTabelaSUS",
+  "type" : "CodeSystem",
+  "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTabelaSUS",
+  "version" : "1.0.0",
+  "name" : "BRTabelaSUS"
 },
 {
   "id" : "BRTerceirosBrasil",
@@ -146,6 +181,13 @@
   "name" : "BROcupacao"
 },
 {
+  "id" : "BROrtesesProtesesMateriais",
+  "type" : "StructureDefinition",
+  "url" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BROrtesesProtesesMateriais",
+  "version" : "1.0.0",
+  "name" : "BROrtesesProtesesMateriais"
+},
+{
   "id" : "BROutrasInformacoes",
   "type" : "StructureDefinition",
   "url" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BROutrasInformacoes",
@@ -214,6 +256,13 @@
   "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoResolucaoDiagnosticoProblema-1.0",
   "version" : "1.0.0",
   "name" : "BREstadoResolucaoDiagnosticoProblema"
+},
+{
+  "id" : "BRFinanciamento-1.0",
+  "type" : "ValueSet",
+  "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRFinanciamento-1.0",
+  "version" : "1.0.0",
+  "name" : "BRFinanciamento"
 },
 {
   "id" : "BRJustificativaIndividuoNaoIdentificado-1.0",

@@ -41,7 +41,6 @@
               <valueCodeableConcept>
                 <coding>
                   <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRJustificativaIndividuoNaoIdentificado"/>
-                  <version value="01"/>
                   <code value="04"/>
                 </coding>
               </valueCodeableConcept>

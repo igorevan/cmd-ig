@@ -1,6 +1,6 @@
-# Classificação do papel de um problema/diagnóstico - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
+# Classificação do papel de um problema/diagnóstico (ValueSet) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
-## ValueSet: Classificação do papel de um problema/diagnóstico 
+## ValueSet: Classificação do papel de um problema/diagnóstico (ValueSet) 
 
  **References** 
 
@@ -28,7 +28,7 @@
   "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRPapelProblemaDiagnostico",
   "version" : "1.0.0",
   "name" : "BRPapelProblemaDiagnostico",
-  "title" : "Classificação do papel de um problema/diagnóstico",
+  "title" : "Classificação do papel de um problema/diagnóstico (ValueSet)",
   "status" : "active",
   "experimental" : false,
   "date" : "2020-03-11T19:15:12.2909517+00:00",

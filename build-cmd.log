@@ -1,0 +1,126 @@
+FHIR IG Publisher Version 3.0.11 (Git# faaea65c941a). Built 2026-12-09T22:18:56.871Z (8 days old)   
+Detected Java version: 21.0.13.1 from /usr/lib/jvm/java-21-openjdk-amd64 on Linux/amd64 (64bit). 10240MB available
+dir = /home/igor/cmd-ig, path = /home/igor/gems/bin:/home/igor/.local/bin:/home/igor/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin
+Parameters: -ig .                                                                                   
+Character encoding = UTF-8 / UTF-8                                                                  
+Start Clock @ quinta-feira, 17 de dezembro de 2026 21:34:59 Horário Padrão de Brasília (2026-12-17T21:34:59-03:00)
+                                                                                                    
+Build FHIR IG from /home/igor/cmd-ig/.                                                               (00:00.015 / 00:00.015, 96Mb)
+FHIR settings loaded from /home/igor/.fhir/fhir-settings.json                                        (00:00.001 / 00:00.016, 96Mb)
+Package Cache: /home/igor/.fhir/packages                                                             (00:00.003 / 00:00.020, 96Mb)
+Error: The IG's repository has 10 scripts or programs in its root folder (/home/igor/cmd-ig): _build.bat, _build.sh, _gencontinuous.bat, _gencontinuous.sh, _genonce.bat, _genonce.sh, _updatePublisher.bat, _updatePublisher.sh, genonce.bat, genonce.sh. Scripts and programs don't belong in an IG's repository: they arrive with every pull, and people run them out of habit, so anyone who can change the repository can run code on the computer of everyone who builds the IG. Remove them from the repository (people who want them can get them from their source, and keep them out of the IG's repository). IMPORTANT: in a future version of the IG Publisher, the build will stop here, and the ci-build will refuse to build the IG. If you accept these as they are, you can say so now by running the IG Publisher with '-allow-committed-scripts' (recorded in /home/igor/.fhir/fhir-settings.json, for this IG), and local builds will go on then (but not the ci-build). The IG Publisher doesn't check what they do: accepting them is your decision (00:00.062 / 00:00.083, 102Mb)
+File access limited to the folders: /home/igor/cmd-ig, /tmp, /home/igor/.fhir                        (00:00.002 / 00:00.085, 102Mb)
+Root directory: /home/igor/cmd-ig                                                                    (00:00.003 / 00:00.089, 102Mb)
+Load Template from fhir2.base.template#current                                                       (00:00.772 / 00:00.862, 47Mb)
+Scanning directory: /home/igor/cmd-ig/template
+======================================================================
+Terminology Cache is at /home/igor/cmd-ig/input-cache/txcache. 9 files in cache                      (00:04.301 / 00:05.163, 371Mb)
+Core Package hl7.fhir.r4.core#4.0.1                                                                  (00:00.000 / 00:05.164, 371Mb)
+[1;31mPerfil DocumentStructure (http://hl7.org/fhir/StructureDefinition/example-composition), elemento StructureDefinition.snapshot.element[40]. Erro ao gerar o instantâneo: The slice definition for Composition.section has a minimum of 0 but the slices add up to a minimum of 2
+[0;39mRunning Terminology Log: /tmp/ohfu-fhir-ig-9657154967499584481.html
+Connect to Terminology Server at https://tx.fhir.org (ecosystem: https://ecosystem.hl7.org/tx-reg)   (00:02.714 / 00:07.878, 431Mb)
+[39mLoad Package hl7.fhir.pubpack#0.2.14
+[0;39m[39mLoad Package hl7.fhir.xver-extensions#0.1.0
+[0;39m[39mLoad Package hl7.terminology.r4#7.5.0
+[0;39m[39mLoad Package hl7.fhir.uv.extensions.r4#5.4.1
+[0;39m[39mLoad Package hl7.fhir.uv.tools.r4#1.3.1
+[0;39mLoad R5 Specials
+Initialization complete                                                                              (00:04.007 / 00:11.886, 1Gb)
+Load IG                                                                                              (00:00.000 / 00:11.886, 1Gb)
+Load Translations                                                                                    (00:00.004 / 00:11.891, 1Gb)
+Load Content                                                                                         (00:00.000 / 00:11.891, 1Gb)
+Using pt-BR as the default narrative language. (Implementation Guide param i18n-default-lang)        (00:00.027 / 00:11.919, 1Gb)
+Process Loaded Resources                                                                             (00:11.665 / 00:23.584, 3Gb)
+Generating Snapshots                                                                                 (00:05.141 / 00:28.725, 3Gb)
+
+Signing Certificate: EC key for Subject: OU=IG Publisher, L=Ann Arbor, CN=hl7.org, O=HL7, ST=Michigan, C=us from: OU=IG Publisher, L=Ann Arbor, CN=hl7.org, O=HL7, ST=Michigan, C=us
+Fetch https://fhir.saude.gov.br/cmd/package-list.json for version check                              (00:00.499 / 00:29.225, 3Gb)
+Checking Language                                                                                    (00:00.444 / 00:29.670, 3Gb)
+Load Dependency Info                                                                                 (00:00.001 / 00:29.671, 3Gb)
+Load Info                                                                                            (00:00.000 / 00:29.672, 3Gb)
+Load Paths                                                                                           (00:00.000 / 00:29.673, 3Gb)
+Check R4 / R4B                                                                                       (00:00.000 / 00:29.673, 3Gb)
+Assign Comparison Ids                                                                                (00:02.580 / 00:32.253, 4Gb)
+Propagating status                                                                                   (00:00.000 / 00:32.254, 4Gb)
+Generating Narratives                                                                                (00:00.000 / 00:32.254, 4Gb)
+Validating Conformance Resources                                                                     (00:09.969 / 00:42.223, 6Gb)
+Check profiles & code systems                                                                        (00:37.662 / 01:19.886, 8Gb)
+Check realm rules                                                                                    (00:00.121 / 01:20.007, 8Gb)
+Previous Version Comparison                                                                          (00:00.000 / 01:20.007, 8Gb)
+.. loaded. Process                                                                                   (00:00.000 / 01:20.007, 8Gb)
+finish previous version comparison                                                                   (00:00.000 / 01:20.007, 8Gb)
+finish ipa version                                                                                   (00:00.000 / 01:20.008, 8Gb)
+finish ips version                                                                                   (00:00.000 / 01:20.008, 8Gb)
+comparisons done                                                                                     (00:00.000 / 01:20.008, 8Gb)
+Checking for Bundles to sign                                                                         (00:00.152 / 01:20.161, 8Gb)
+Validating Resources                                                                                 (00:00.000 / 01:20.161, 8Gb)
+Processing Provenance Records                                                                        (00:03.641 / 01:23.803, 9Gb)
+Generating Translation artifacts                                                                     (00:00.000 / 01:23.803, 9Gb)
+Generating Outputs in /home/igor/cmd-ig/output                                                       (00:00.001 / 01:23.805, 9Gb)
+Generate Native Outputs                                                                              (00:00.364 / 01:24.169, 9Gb)
+Render Image Sources                                                                                 (00:29.144 / 01:53.313, 9Gb)
+Run Template                                                                                         (00:00.000 / 01:53.314, 9Gb)
+Generate HTML Outputs                                                                                (00:02.511 / 01:55.825, 7Gb)
+Generate Spreadsheets                                                                                (02:34.464 / 04:30.290, 8Gb)
+Generate Summaries                                                                                   (00:01.503 / 04:31.793, 7Gb)
+Generating Summary Outputs (pt-BR)                                                                   (00:00.000 / 04:31.794, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code EU - European Union      (00:06.256 / 04:38.050, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code AN - Netherlands Antilles (00:00.000 / 04:38.050, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code BU - Burma               (00:00.000 / 04:38.050, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code CS - Serbia and Montenegro (earlier, Czechoslovakia) (00:00.000 / 04:38.051, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code CT - Canton and Enderbury Islands (00:00.000 / 04:38.051, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code DD - German Democratic Republic (00:00.000 / 04:38.051, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code DY - Dahomey             (00:00.000 / 04:38.051, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code FQ - French Southern and Antarctic Territories (00:00.000 / 04:38.051, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code FX - France, Metropolitan (00:00.000 / 04:38.051, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code HV - Upper Volta         (00:00.000 / 04:38.051, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code JT - Johnston Island     (00:00.000 / 04:38.052, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code MI - Midway Islands      (00:00.000 / 04:38.052, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code NH - New Hebrides        (00:00.000 / 04:38.052, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code NQ - Dronning Maud Land  (00:00.000 / 04:38.052, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code NT - Neutral Zone        (00:00.000 / 04:38.052, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code PC - Pacific Islands (Trust Territory) (00:00.000 / 04:38.052, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code PU - United States Miscellaneous Pacific Islands (00:00.000 / 04:38.052, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code PZ - Panama Canal Zone   (00:00.000 / 04:38.053, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code RH - Southern Rhodesia   (00:00.000 / 04:38.053, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code SU - USSR                (00:00.000 / 04:38.053, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code TP - East Timor          (00:00.000 / 04:38.053, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code VD - Viet-Nam, Democratic Republic of (00:00.000 / 04:38.053, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code WK - Wake Island         (00:00.000 / 04:38.053, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code YD - Yemen, Democratic   (00:00.000 / 04:38.053, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code YU - Yugoslavia          (00:00.000 / 04:38.054, 7Gb)
+Unable to find 3-character code having same country code as ISO 2-char code ZR - Zaire               (00:00.000 / 04:38.054, 7Gb)
+Sending Usage Stats to Server                                                                        (00:00.200 / 04:38.254, 7Gb)
+## Memory (MB): Use = 8159, Free = 2080, Total = 10240, Max = 10240                                  (00:00.003 / 04:38.257, 7Gb)
+Reclaiming memory...                                                                                 (00:00.000 / 04:38.257, 7Gb)
+## Memory (MB): Use = 6802, Free = 3437, Total = 10240, Max = 10240                                  (00:01.420 / 04:39.677, 6Gb)
+Run jekyll: jekyll build --safe --source "/home/igor/cmd-ig/temp/pages" --config "/tmp/jekyll-publisher-14543725427724551033.yml" --destination "/home/igor/cmd-ig/output" (in folder /home/igor/cmd-ig/temp/pages) (00:00.016 / 04:39.694, 6Gb)
+Troubleshooting Note: usual cases for Jekyll to fail are:                                            (00:00.004 / 04:39.698, 6Gb)
+* A failure to produce a fragment that is already logged in the output above                         (00:00.000 / 04:39.699, 6Gb)
+* A reference to a manually edited file that hasn't been provided                                    (00:00.000 / 04:39.699, 6Gb)
+Jekyll: Source: /home/igor/cmd-ig/temp/pages                                                         (00:00.284 / 04:39.984, 6Gb)
+Jekyll: Generating...                                                                                (00:00.000 / 04:39.984, 6Gb)
+Jekyll: done in 14.753 seconds.                                                                      (00:14.758 / 04:54.745, 6Gb)
+Generating combined package                                                                          (00:11.632 / 05:06.375, 8Gb)
+[33mExpanding http://www.saude.gov.br/fhir/r4/ValueSet/BRFinanciamento-1.0|1.0.0: Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento' could not be found, so the value set cannot be expanded
+[0;39m[39mProducing Output Package in /home/igor/cmd-ig/output/package-combined.tgz
+[0;39m[39mDone
+[0;39m[39m
+[0;39m[39mInstalling br.gov.saude.cmd.fhir#dev
+[0;39m[39m done.
+[0;39m[39m loaded @ /home/igor/.fhir/packages/br.gov.saude.cmd.fhir#dev
+[0;39mChecking Output HTML                                                                                 (00:37.716 / 05:44.091, 7Gb)
+AI format for /home/igor/cmd-ig/output/pt-BR - % reduction = 96
+found 2351 files                                                                                     (00:07.377 / 05:51.469, 9Gb)
+........................................
+........................................
+  ... 2351 html files, 0 pages invalid xhtml (0%)                                                    (01:18.707 / 07:10.177, 9Gb)
+  ... 4909335 links, 0 broken links (0%)                                                             (00:00.000 / 07:10.177, 9Gb)
+Generate fragment-usage-analysis.csv                                                                 (00:00.000 / 07:10.178, 9Gb)
+Build final .zip                                                                                     (00:00.009 / 07:10.187, 9Gb)
+Final .zip built                                                                                     (00:42.697 / 07:52.884, 9Gb)
+Built. Times: loading: 00:17.779, generate: 07:37.481, narrative generation: 00:09.969, realm-rules: 00:00.000, previous-version: 00:00.000, jekyll: 00:15.209, validation: 00:40.789 (#56), template: 00:02.586 (#3) (00:14.268 / 08:07.152, 8Gb)
+Generating QA                                                                                        (00:00.000 / 08:07.152, 8Gb)
+Validation output in /home/igor/cmd-ig/output/qa.html
+Errors: 1, Warnings: 3341, Info: 15, Broken Links: 0 (00:01.003 / 08:08.156, 8Gb)
+Finished @ 17/12/2026 21:43. Max Memory Used = 9Gb. Log file saved in /tmp/fhir-ig-publisher-tmp.log (00:00.011 / 08:08.167, 8Gb)

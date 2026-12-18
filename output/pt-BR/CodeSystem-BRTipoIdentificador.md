@@ -50,7 +50,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
   "property" : [{
     "code" : "use",
     "description" : "Uso do Tipo do Identificador",
-    "type" : "code"
+    "type" : "string"
   }],
   "concept" : [{
     "code" : "AUTH",
@@ -58,7 +58,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "definition" : "Identificador da permissão para a realização de um procedimento.",
     "property" : [{
       "code" : "use",
-      "valueCode" : "procedure"
+      "valueString" : "procedure"
     }]
   },
   {
@@ -66,7 +66,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Administração (CRA)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -74,7 +74,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Serviço Social (CRESS)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -82,7 +82,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Biblioteconomia (CRB)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -90,7 +90,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Contabilidade (CRC)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -98,7 +98,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Corretores de Imóveis (CRECI)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -106,7 +106,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Economia (CORECON)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -114,7 +114,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Engenharia e Agronomia (CREA)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -122,7 +122,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Estatística (CONRE)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -130,7 +130,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Farmácia (CRF)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -138,7 +138,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Fisioterapia e Terapia Ocupacional (CREFITO)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -146,7 +146,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Medicina Veterinária (CRMV)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -154,7 +154,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Nutrição (CRN)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -162,7 +162,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Reçações Públicas (CONRERP)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -170,7 +170,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Psicologia (CRP)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -178,7 +178,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Química (CRQ)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -186,7 +186,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Representantes Comerciais (CORE)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -194,7 +194,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Educação Física (CREF)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -202,7 +202,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Arquitetura e Urbanismo (CAU)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -210,7 +210,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Conselho Regional de Biologia (CRBio)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -218,7 +218,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número da inscrição no Conselho Regional de Biomedicina (CRBM)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -226,7 +226,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número da inscrição no Conselho Regional de Fonoaudiologia (CRFa/CREFONO)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -234,7 +234,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número da inscrição no Conselho Regional de Técnicos em Radiologia (CRTR)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -242,7 +242,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número da inscrição no Conselho Regional dos Técnicos Industriais (CRT)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -250,7 +250,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição na Ordem dos Advogados do BRAasil (OAB)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -258,7 +258,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número da Identidade Militar",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -266,7 +266,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número da Identidade Funcional",
     "property" : [{
       "code" : "use",
-      "valueCode" : "patient"
+      "valueString" : "patient"
     }]
   },
   {
@@ -274,7 +274,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "display" : "Número de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ)",
     "property" : [{
       "code" : "use",
-      "valueCode" : "organization"
+      "valueString" : "organization"
     }]
   }]
 }

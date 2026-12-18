@@ -57,10 +57,10 @@
       "system" : "http://hl7.org/fhir/administrative-gender",
       "concept" : [{
         "code" : "male",
-        "display" : "Masculino",
+        "display" : "Male",
         "designation" : [{
-          "language" : "en",
-          "value" : "Male"
+          "language" : "pt-BR",
+          "value" : "Masculino"
         },
         {
           "language" : "es",
@@ -69,10 +69,10 @@
       },
       {
         "code" : "female",
-        "display" : "Feminino",
+        "display" : "Female",
         "designation" : [{
-          "language" : "en",
-          "value" : "Female"
+          "language" : "pt-BR",
+          "value" : "Feminino"
         },
         {
           "language" : "es",
@@ -81,10 +81,10 @@
       },
       {
         "code" : "unknown",
-        "display" : "Ignorado",
+        "display" : "Unknown",
         "designation" : [{
-          "language" : "en",
-          "value" : "Unknow"
+          "language" : "pt-BR",
+          "value" : "Ignorado"
         },
         {
           "language" : "es",

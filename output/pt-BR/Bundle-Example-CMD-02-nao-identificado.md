@@ -52,7 +52,6 @@
             "valueCodeableConcept" : {
               "coding" : [{
                 "system" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRJustificativaIndividuoNaoIdentificado",
-                "version" : "01",
                 "code" : "04"
               }]
             }

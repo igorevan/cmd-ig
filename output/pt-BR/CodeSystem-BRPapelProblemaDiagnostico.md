@@ -1,10 +1,10 @@
-# Classificação do papel de um problema/diagnóstico - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
+# Classificação do papel de um problema/diagnóstico (CodeSystem) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
-## CodeSystem: Classificação do papel de um problema/diagnóstico 
+## CodeSystem: Classificação do papel de um problema/diagnóstico (CodeSystem) 
 
 Este sistema de códigos é referenciado na definição dos seguintes conjuntos de valores:
 
-* [Classificação do papel de um problema/diagnóstico](ValueSet-BRPapelProblemaDiagnostico.md)
+* [Classificação do papel de um problema/diagnóstico (ValueSet)](ValueSet-BRPapelProblemaDiagnostico.md)
 
 -------
 
@@ -22,7 +22,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
   "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRPapelProblemaDiagnostico",
   "version" : "1.0.0",
   "name" : "BRPapelProblemaDiagnostico",
-  "title" : "Classificação do papel de um problema/diagnóstico",
+  "title" : "Classificação do papel de um problema/diagnóstico (CodeSystem)",
   "status" : "active",
   "experimental" : false,
   "date" : "2020-03-11T18:16:28.3110021+00:00",

@@ -13,7 +13,7 @@
   <type value="document"/>
   <timestamp value="2026-11-07T14:57:41.889-03:00"/>
   <entry>
-    <fullUrl value="1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1"/>
+    <fullUrl value="urn:uuid:1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1"/>
     <resource>
       <Composition>
         <id value="1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1"/>
@@ -82,7 +82,7 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-1"/>
+    <fullUrl value="urn:uuid:1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-1"/>
     <resource>
       <Encounter>
         <id value="1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-1"/>
@@ -218,7 +218,7 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-2"/>
+    <fullUrl value="urn:uuid:1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-2"/>
     <resource>
       <Condition>
         <id value="1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-2"/>
@@ -247,7 +247,7 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-3"/>
+    <fullUrl value="urn:uuid:1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-3"/>
     <resource>
       <Procedure>
         <id value="1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-3"/>
@@ -291,7 +291,7 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-4"/>
+    <fullUrl value="urn:uuid:1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-4"/>
     <resource>
       <Procedure>
         <id value="1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-4"/>

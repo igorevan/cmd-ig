@@ -57,35 +57,67 @@
       "system" : "http://hl7.org/fhir/event-status",
       "concept" : [{
         "code" : "preparation",
-        "display" : "Pré-procedimento"
+        "display" : "Preparation",
+        "designation" : [{
+          "language" : "pt-BR",
+          "value" : "Pré-procedimento"
+        }]
       },
       {
         "code" : "in-progress",
-        "display" : "Em andamento"
+        "display" : "In Progress",
+        "designation" : [{
+          "language" : "pt-BR",
+          "value" : "Em andamento"
+        }]
       },
       {
         "code" : "not-done",
-        "display" : "Não Realizado"
+        "display" : "Not Done",
+        "designation" : [{
+          "language" : "pt-BR",
+          "value" : "Não Realizado"
+        }]
       },
       {
         "code" : "on-hold",
-        "display" : "Suspenso"
+        "display" : "On Hold",
+        "designation" : [{
+          "language" : "pt-BR",
+          "value" : "Suspenso"
+        }]
       },
       {
         "code" : "stopped",
-        "display" : "Cancelado"
+        "display" : "Stopped",
+        "designation" : [{
+          "language" : "pt-BR",
+          "value" : "Cancelado"
+        }]
       },
       {
         "code" : "completed",
-        "display" : "Completado"
+        "display" : "Completed",
+        "designation" : [{
+          "language" : "pt-BR",
+          "value" : "Completado"
+        }]
       },
       {
         "code" : "unknown",
-        "display" : "Desconhecido"
+        "display" : "Unknown",
+        "designation" : [{
+          "language" : "pt-BR",
+          "value" : "Desconhecido"
+        }]
       },
       {
         "code" : "entered-in-error",
-        "display" : "Entrada com erro"
+        "display" : "Entered in Error",
+        "designation" : [{
+          "language" : "pt-BR",
+          "value" : "Entrada com erro"
+        }]
       }]
     }]
   }

@@ -1,10 +1,10 @@
-# Tipo de Documento - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
+# Tipo de Documento (CodeSystem) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
-## CodeSystem: Tipo de Documento 
+## CodeSystem: Tipo de Documento (CodeSystem) 
 
 Este sistema de códigos é referenciado na definição dos seguintes conjuntos de valores:
 
-* [Tipo de Documento](ValueSet-BRTipoDocumento-1.0.md)
+* [Tipo de Documento (ValueSet)](ValueSet-BRTipoDocumento-1.0.md)
 
 -------
 
@@ -22,7 +22,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
   "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoDocumento",
   "version" : "1.0.0",
   "name" : "BRTipoDocumento",
-  "title" : "Tipo de Documento",
+  "title" : "Tipo de Documento (CodeSystem)",
   "status" : "active",
   "experimental" : false,
   "date" : "2020-03-26T13:19:46.9743559+00:00",

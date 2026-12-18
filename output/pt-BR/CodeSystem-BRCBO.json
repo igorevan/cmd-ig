@@ -9,7 +9,7 @@
   "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO",
   "version" : "1.0.0",
   "name" : "BRCBO",
-  "title" : "Classificação Brasileira de Ocupações (CBO)",
+  "title" : "Classificação Brasileira de Ocupações - CBO (CodeSystem)",
   "status" : "active",
   "experimental" : false,
   "date" : "2020-03-11T12:05:18.2868027+00:00",

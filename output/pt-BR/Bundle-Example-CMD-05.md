@@ -20,7 +20,7 @@
   "type" : "document",
   "timestamp" : "2026-11-09T11:07:34.335-03:00",
   "entry" : [{
-    "fullUrl" : "41ed1311-dab9-42e8-9950-d243449dca4e-c0m1",
+    "fullUrl" : "urn:uuid:41ed1311-dab9-42e8-9950-d243449dca4e-c0m1",
     "resource" : {
       "resourceType" : "Composition",
       "id" : "41ed1311-dab9-42e8-9950-d243449dca4e-c0m1",
@@ -92,7 +92,7 @@
     }
   },
   {
-    "fullUrl" : "41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-1",
+    "fullUrl" : "urn:uuid:41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-1",
     "resource" : {
       "resourceType" : "Encounter",
       "id" : "41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-1",
@@ -267,7 +267,7 @@
     }
   },
   {
-    "fullUrl" : "41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-2",
+    "fullUrl" : "urn:uuid:41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-2",
     "resource" : {
       "resourceType" : "Condition",
       "id" : "41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-2",
@@ -294,7 +294,7 @@
     }
   },
   {
-    "fullUrl" : "41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-3",
+    "fullUrl" : "urn:uuid:41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-3",
     "resource" : {
       "resourceType" : "Procedure",
       "id" : "41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-3",
@@ -337,7 +337,7 @@
     }
   },
   {
-    "fullUrl" : "41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-4",
+    "fullUrl" : "urn:uuid:41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-4",
     "resource" : {
       "resourceType" : "Procedure",
       "id" : "41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-4",
@@ -380,7 +380,7 @@
     }
   },
   {
-    "fullUrl" : "41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-5",
+    "fullUrl" : "urn:uuid:41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-5",
     "resource" : {
       "resourceType" : "Procedure",
       "id" : "41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-5",

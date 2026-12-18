@@ -68,7 +68,7 @@ Outras representações do perfil: [CSV](../StructureDefinition-BROutrasInformac
       "value" : "cgiis.datasus@saude.gov.br"
     }]
   }],
-  "description" : "Representa quaisquer outras informações acerca dos dados de desfecho do atendimento registrad.",
+  "description" : "Representa quaisquer outras informações acerca dos dados de desfecho do atendimento registrado.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

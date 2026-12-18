@@ -8,7 +8,7 @@
 
 **Usos:**
 
-* Usa este Extensão: [Conjunto Mínimo de Dados (CMD)](StructureDefinition-BRConjuntoMinimoDados-1.1.md), [Contato Assistencial](StructureDefinition-BRContatoAssistencial-1.0.md), [Entrega de Suprimentos](StructureDefinition-BREntregaSuprimentos.md), [ProblemaDiagnóstico](StructureDefinition-BRProblemaDiagnostico.md) and [Procedimento Realizado](StructureDefinition-BRProcedimentoRealizado-1.0.md)
+* Usa este Extensão: [Conjunto Mínimo de Dados (CMD)](StructureDefinition-BRConjuntoMinimoDados-1.1.md), [Contato Assistencial](StructureDefinition-BRContatoAssistencial-1.0.md), [Entrega de Suprimentos](StructureDefinition-BREntregaSuprimentos.md), [Órteses, Próteses e Materiais](StructureDefinition-BROrtesesProtesesMateriais.md)... Show 2 more, [ProblemaDiagnóstico](StructureDefinition-BRProblemaDiagnostico.md) and [Procedimento Realizado](StructureDefinition-BRProcedimentoRealizado-1.0.md)
 * Exemplos para este Extensão: [Bundle/Example-CMD-02-nao-identificado](Bundle-Example-CMD-02-nao-identificado.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/br.gov.saude.cmd.fhir|current/StructureDefinition/StructureDefinition-BRIndividuoNaoIdentificado-1.0.json)

@@ -80,6 +80,7 @@ Outras representações do perfil: [CSV](../StructureDefinition-BROcupacao-1.0.c
       "value" : "cgiis.datasus@saude.gov.br"
     }]
   }],
+  "description" : "Ocupação",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

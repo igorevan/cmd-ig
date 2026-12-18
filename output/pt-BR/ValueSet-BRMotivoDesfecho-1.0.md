@@ -12,8 +12,6 @@
 
 ### Expansão
 
-No Expansion for this valueset (Unknown Code System)
-
 -------
 
  [Descrição do(s) quadro(s) acima](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology). 

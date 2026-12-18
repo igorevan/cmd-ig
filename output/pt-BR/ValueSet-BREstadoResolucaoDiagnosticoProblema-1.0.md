@@ -57,27 +57,51 @@
       "system" : "http://terminology.hl7.org/CodeSystem/condition-clinical",
       "concept" : [{
         "code" : "active",
-        "display" : "Ativo"
+        "display" : "Active",
+        "designation" : [{
+          "language" : "pt-BR",
+          "value" : "Ativo"
+        }]
       },
       {
         "code" : "recurrence",
-        "display" : "Recorrente"
+        "display" : "Recurrence",
+        "designation" : [{
+          "language" : "pt-BR",
+          "value" : "Recorrente"
+        }]
       },
       {
         "code" : "relapse",
-        "display" : "Recidiva"
+        "display" : "Relapse",
+        "designation" : [{
+          "language" : "pt-BR",
+          "value" : "Recidiva"
+        }]
       },
       {
         "code" : "inactive",
-        "display" : "Inativo"
+        "display" : "Inactive",
+        "designation" : [{
+          "language" : "pt-BR",
+          "value" : "Inativo"
+        }]
       },
       {
         "code" : "remission",
-        "display" : "Remissão"
+        "display" : "Remission",
+        "designation" : [{
+          "language" : "pt-BR",
+          "value" : "Remissão"
+        }]
       },
       {
         "code" : "resolved",
-        "display" : "Resolvido"
+        "display" : "Resolved",
+        "designation" : [{
+          "language" : "pt-BR",
+          "value" : "Resolvido"
+        }]
       }]
     }]
   }

@@ -1,6 +1,6 @@
-# Classificação Brasileira de Ocupações (CBO) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
+# Classificação Brasileira de Ocupações - CBO (ValueSet) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
-## ValueSet: Classificação Brasileira de Ocupações (CBO) 
+## ValueSet: Classificação Brasileira de Ocupações - CBO (ValueSet) 
 
  **References** 
 
@@ -29,7 +29,7 @@
   "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BROcupacao-1.0",
   "version" : "1.0.0",
   "name" : "BROcupacao",
-  "title" : "Classificação Brasileira de Ocupações (CBO)",
+  "title" : "Classificação Brasileira de Ocupações - CBO (ValueSet)",
   "status" : "active",
   "experimental" : false,
   "date" : "2020-03-12T13:22:05.8261152+00:00",

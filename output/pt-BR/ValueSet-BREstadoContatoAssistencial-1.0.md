@@ -24,7 +24,7 @@
 {
   "resourceType" : "ValueSet",
   "id" : "BREstadoContatoAssistencial-1.0",
-  "language" : "pt-BR",
+  "language" : "en",
   "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoContatoAssistencial-1.0",
   "version" : "1.0.0",
   "name" : "BREstadoContatoAssistencial",
@@ -57,11 +57,19 @@
       "system" : "http://hl7.org/fhir/encounter-status",
       "concept" : [{
         "code" : "finished",
-        "display" : "Contato Assistencial finalizado ou concluído"
+        "display" : "Finished",
+        "designation" : [{
+          "language" : "pt-BR",
+          "value" : "Contato Assistencial finalizado ou concluído"
+        }]
       },
       {
         "code" : "entered-in-error",
-        "display" : "Contato Assistencial anulado por informação errada"
+        "display" : "Entered in Error",
+        "designation" : [{
+          "language" : "pt-BR",
+          "value" : "Contato Assistencial anulado por informação errada"
+        }]
       }]
     }]
   }

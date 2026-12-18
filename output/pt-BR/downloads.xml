@@ -41,9 +41,6 @@
 						{% unless excludejson == 'y' %}
 						<li><a href="../definitions.json.zip">Definições em JSON (.zip)</a></li>
 						{% endunless %}
-						{% unless excludettl == 'y' %}
-						<li><a href="../definitions.ttl.zip">Definições em Turtle/RDF (.zip)</a></li>
-						{% endunless %}
 					</ul>
 				</td>
 			</tr>
@@ -61,9 +58,6 @@
 						{% endunless %}
 						{% unless excludejson == 'y' %}
 						<li><a href="../examples.json.zip">Exemplos em JSON (.zip)</a></li>
-						{% endunless %}
-						{% unless excludettl == 'y' %}
-						<li><a href="../examples.ttl.zip">Exemplos em Turtle/RDF (.zip)</a></li>
 						{% endunless %}
 					</ul>
 				</td>

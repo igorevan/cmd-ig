@@ -1,6 +1,6 @@
-# Responsabilidade no Contato Assistencial - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
+# Responsabilidade no Contato Assistencial (ValueSet) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
-## ValueSet: Responsabilidade no Contato Assistencial 
+## ValueSet: Responsabilidade no Contato Assistencial (ValueSet) 
 
  **References** 
 
@@ -28,7 +28,7 @@
   "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRResponsabilidadeParticipante-1.0",
   "version" : "1.0.0",
   "name" : "BRResponsabilidadeParticipante",
-  "title" : "Responsabilidade no Contato Assistencial",
+  "title" : "Responsabilidade no Contato Assistencial (ValueSet)",
   "status" : "active",
   "experimental" : false,
   "date" : "2020-03-12T13:25:53.2469711+00:00",

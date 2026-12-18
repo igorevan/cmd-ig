@@ -1,10 +1,10 @@
-# Responsabilidade no Contato Assistencial - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
+# Responsabilidade no Contato Assistencial (CodeSystem) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
-## CodeSystem: Responsabilidade no Contato Assistencial 
+## CodeSystem: Responsabilidade no Contato Assistencial (CodeSystem) 
 
 Este sistema de códigos é referenciado na definição dos seguintes conjuntos de valores:
 
-* [Responsabilidade no Contato Assistencial](ValueSet-BRResponsabilidadeParticipante-1.0.md)
+* [Responsabilidade no Contato Assistencial (ValueSet)](ValueSet-BRResponsabilidadeParticipante-1.0.md)
 
 -------
 
@@ -22,7 +22,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
   "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRResponsabilidadeParticipante",
   "version" : "1.0.0",
   "name" : "BRResponsabilidadeParticipante",
-  "title" : "Responsabilidade no Contato Assistencial",
+  "title" : "Responsabilidade no Contato Assistencial (CodeSystem)",
   "status" : "active",
   "experimental" : false,
   "date" : "2020-03-11T18:20:48.9276301+00:00",

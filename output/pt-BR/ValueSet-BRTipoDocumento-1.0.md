@@ -1,6 +1,6 @@
-# Tipo de Documento - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
+# Tipo de Documento (ValueSet) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
-## ValueSet: Tipo de Documento 
+## ValueSet: Tipo de Documento (ValueSet) 
 
  **References** 
 
@@ -28,7 +28,7 @@
   "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRTipoDocumento-1.0",
   "version" : "1.0.0",
   "name" : "BRTipoDocumento",
-  "title" : "Tipo de Documento",
+  "title" : "Tipo de Documento (ValueSet)",
   "status" : "active",
   "experimental" : false,
   "date" : "2020-03-12T13:26:58.6069366+00:00",
