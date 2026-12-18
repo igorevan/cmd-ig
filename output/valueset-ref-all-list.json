@@ -11,8 +11,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.141"],
     "uses" : {
     },
-    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
-    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico"
+    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
+    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/composition-attestation-mode",
@@ -335,12 +335,12 @@
     "sources" : ["2.16.840.1.113883.4.642.3.45"],
     "uses" : {
     },
-    "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais",
-    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
-    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BREntregaSuprimentos.html" : "Entrega de Suprimentos",
+    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
+    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
+    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
-    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial"
+    "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/identifier-use",
@@ -354,12 +354,12 @@
     "sources" : ["2.16.840.1.113883.4.642.3.57"],
     "uses" : {
     },
-    "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais",
-    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
-    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BREntregaSuprimentos.html" : "Entrega de Suprimentos",
+    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
+    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
+    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
-    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial"
+    "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/languages",
@@ -373,12 +373,12 @@
     "sources" : ["2.16.840.1.113883.4.642.3.20"],
     "uses" : {
     },
-    "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais",
-    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
-    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BREntregaSuprimentos.html" : "Entrega de Suprimentos",
+    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
+    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
+    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
-    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial"
+    "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/list-empty-reason",
@@ -532,12 +532,12 @@
     "sources" : ["2.16.840.1.113883.4.642.3.27"],
     "uses" : {
     },
-    "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais",
-    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
-    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BREntregaSuprimentos.html" : "Entrega de Suprimentos",
+    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
+    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
+    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
-    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial"
+    "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/service-type",
@@ -743,13 +743,13 @@
     "systems" : ["http://www.saude.gov.br/fhir/r4/CodeSystem/BRJustificativaIndividuoNaoIdentificado"],
     "uses" : {
     },
-    "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais",
-    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
-    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BREntregaSuprimentos.html" : "Entrega de Suprimentos",
-    "StructureDefinition-BRIndividuoNaoIdentificado-1.0.html" : "Informações Complementares de Indivíduos Não Identificados",
+    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
+    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
+    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
-    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial"
+    "StructureDefinition-BRIndividuoNaoIdentificado-1.0.html" : "Informações Complementares de Indivíduos Não Identificados",
+    "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRModalidadeAssistencial-1.0",
@@ -761,8 +761,8 @@
     "systems" : ["http://www.saude.gov.br/fhir/r4/CodeSystem/BRModalidadeAssistencial"],
     "uses" : {
     },
-    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
-    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial"
+    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial",
+    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRMotivoDesfecho-1.0",
@@ -786,8 +786,8 @@
     "systems" : ["http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO"],
     "uses" : {
     },
-    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
-    "StructureDefinition-BROcupacao-1.0.html" : "Ocupação"
+    "StructureDefinition-BROcupacao-1.0.html" : "Ocupação",
+    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRPapelProblemaDiagnostico",
@@ -838,8 +838,8 @@
     "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBHPMTUSS"],
     "uses" : {
     },
-    "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais",
-    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado"
+    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
+    "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRResponsabilidadeParticipante-1.0",
@@ -863,13 +863,13 @@
     "systems" : ["http://hl7.org/fhir/administrative-gender"],
     "uses" : {
     },
-    "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais",
-    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
-    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
     "StructureDefinition-BREntregaSuprimentos.html" : "Entrega de Suprimentos",
-    "StructureDefinition-BRIndividuoNaoIdentificado-1.0.html" : "Informações Complementares de Indivíduos Não Identificados",
+    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
+    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
+    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados (CMD)",
-    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial"
+    "StructureDefinition-BRIndividuoNaoIdentificado-1.0.html" : "Informações Complementares de Indivíduos Não Identificados",
+    "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRTipoDocumento-1.0",

@@ -77,36 +77,6 @@
       <exampleCanonical
         value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1" />
     </resource>
-    <resource>
-      <reference>
-        <reference value="Bundle/Example-CMD-03" />
-      </reference>
-      <name value="Bundle 3 de exemplo do CMD" />
-      <description
-        value="Bundle de exemplo do CMD" />
-      <exampleCanonical
-        value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1" />
-    </resource>
-    <resource>
-      <reference>
-        <reference value="Bundle/Example-CMD-04" />
-      </reference>
-      <name value="Bundle 4 de exemplo do CMD" />
-      <description
-        value="Bundle de exemplo do CMD" />
-      <exampleCanonical
-        value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1" />
-    </resource>
-    <resource>
-      <reference>
-        <reference value="Bundle/Example-CMD-05" />
-      </reference>
-      <name value="Bundle 5 de exemplo do CMD" />
-      <description
-        value="Bundle de exemplo do CMD" />
-      <exampleCanonical
-        value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1" />
-    </resource>
     <page>
       <nameUrl value="toc.html" />
       <title value="Índice" />

@@ -1,14 +1,23 @@
 <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://hl7.org/fhir ../../input-cache/schemas/R5/fhir-single.xsd">
-  <!-- <a name="lives"> </a>
-  <h3>Lives do REPM</h3>
-  <p> Seguem as lives sobre o REPM realizadas pelo Datasus. Essas transmissões têm teor informativo e
+
+  <a name="lives"> </a>
+  <h3>Lives do CMD</h3>
+  <p> Seguem as lives sobre o CMD realizadas pelo Datasus. Essas transmissões têm teor informativo e
     abordam tanto o contexto negocial quanto técnico do modelo. Os vídeos cobrem detalhadamente as etapas de
     credenciamento, APIs, homologação, além de aprofundar nos modelos informacional e computacional, na montagem dos
     Bundles e em dicas gerais e orientações para a implementação. </p>
 
   <a name="live1"> </a>
-  <h4><a href="https://www.youtube.com/live/zEUuPRm5Hf0?si=mFziGCsVopqu95C9">Live do REDFM (18/02/2025)</a></h4>
+  <div style="background-color: #fff8e6; border-left: 5px solid #e0a800; padding: 14px 18px; margin: 16px 0;">
+    <p style="margin: 0;">
+      <strong>Atenção:</strong> Esse modelo ainda não possui lives publicadas. Assim que houver, elas serão
+      disponibilizadas aqui. Fique atento às atualizações do site e às redes sociais do Ministério da Saúde para não
+      perder nenhuma transmissão.
+    </p>
+  </div>
+
+  <!-- <h4><a href="https://www.youtube.com/live/zEUuPRm5Hf0?si=mFziGCsVopqu95C9">Live do REDFM (18/02/2025)</a></h4>
   <p>Essa live é voltada para desenvolvedores e parceiros do ecossistema de saúde, abordando a implementação técnica dos
     novos modelos de Registro Eletrônico de Prescrição de Medicamentos (REPM) e de Registro Eletrônico de Dispensação ou
     Fornecimento de Medicamentos (REDFM) na RNDS. Durante o evento, especialistas do

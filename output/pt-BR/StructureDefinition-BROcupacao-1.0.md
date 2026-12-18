@@ -9,7 +9,7 @@
 **Usos:**
 
 * Usa este Extensão: [Contato Assistencial](StructureDefinition-BRContatoAssistencial-1.0.md)
-* Exemplos para este Extensão: [Bundle/Example-CMD-01-identificado](Bundle-Example-CMD-01-identificado.md), [Bundle/Example-CMD-02-nao-identificado](Bundle-Example-CMD-02-nao-identificado.md), [Bundle/Example-CMD-03](Bundle-Example-CMD-03.md), [Bundle/Example-CMD-04](Bundle-Example-CMD-04.md) and [Bundle/Example-CMD-05](Bundle-Example-CMD-05.md)
+* Exemplos para este Extensão: [Bundle/Example-CMD-01-identificado](Bundle-Example-CMD-01-identificado.md) and [Bundle/Example-CMD-02-nao-identificado](Bundle-Example-CMD-02-nao-identificado.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/br.gov.saude.cmd.fhir|current/StructureDefinition/StructureDefinition-BROcupacao-1.0.json)
 

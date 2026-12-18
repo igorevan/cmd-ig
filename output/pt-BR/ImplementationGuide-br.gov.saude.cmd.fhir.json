@@ -12,7 +12,7 @@
   "title" : "Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T22:40:29-03:00",
+  "date" : "2026-12-18T11:56:50-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
@@ -643,42 +643,6 @@
       },
       "name" : "Bundle 2 de exemplo do CMD (Não Identificado)",
       "description" : "Bundle de exemplo do CMD não identificado",
-      "exampleCanonical" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      }],
-      "reference" : {
-        "reference" : "Bundle/Example-CMD-03"
-      },
-      "name" : "Bundle 3 de exemplo do CMD",
-      "description" : "Bundle de exemplo do CMD",
-      "exampleCanonical" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      }],
-      "reference" : {
-        "reference" : "Bundle/Example-CMD-04"
-      },
-      "name" : "Bundle 4 de exemplo do CMD",
-      "description" : "Bundle de exemplo do CMD",
-      "exampleCanonical" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      }],
-      "reference" : {
-        "reference" : "Bundle/Example-CMD-05"
-      },
-      "name" : "Bundle 5 de exemplo do CMD",
-      "description" : "Bundle de exemplo do CMD",
       "exampleCanonical" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRConjuntoMinimoDados-1.1"
     },
     {

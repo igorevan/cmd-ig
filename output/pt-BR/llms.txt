@@ -89,6 +89,3 @@
 
 * [Example-CMD-01-identificado (Bundle)](Bundle-Example-CMD-01-identificado.md)
 * [Example-CMD-02-nao-identificado (Bundle)](Bundle-Example-CMD-02-nao-identificado.md)
-* [Example-CMD-03 (Bundle)](Bundle-Example-CMD-03.md)
-* [Example-CMD-04 (Bundle)](Bundle-Example-CMD-04.md)
-* [Example-CMD-05 (Bundle)](Bundle-Example-CMD-05.md)

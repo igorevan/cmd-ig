@@ -1,15 +1,12 @@
 CMDRNDSIG : Validation Results
 =========================================
 
-err = 1, warn = 15, info = 14, broken links = 0
+err = 1, warn = 1, info = 0, broken links = 0
 IG Publisher Version: 3.0.11
-Generated Thu Dec 17 22:49:06 BRT 2026. FHIR version 4.0.1 for br.gov.saude.cmd.fhir#1.0.0 (canonical = https://fhir.saude.gov.br/cmd)
+Generated Fri Dec 18 12:05:29 BRT 2026. FHIR version 4.0.1 for br.gov.saude.cmd.fhir#1.0.0 (canonical = https://fhir.saude.gov.br/cmd)
  Build Errors : 0 / 0 / 0
  /home/igor/cmd-ig/input/examples/Example-CMD-01-identificado : 0 / 3 / 2
  /home/igor/cmd-ig/input/examples/Example-CMD-02-nao-identificado : 0 / 3 / 2
- /home/igor/cmd-ig/input/examples/Example-CMD-03 : 0 / 7 / 6
- /home/igor/cmd-ig/input/examples/Example-CMD-04 : 0 / 8 / 7
- /home/igor/cmd-ig/input/examples/Example-CMD-05 : 0 / 8 / 7
  /home/igor/cmd-ig/input/myig : 0 / 0 / 2
  /home/igor/cmd-ig/input/resources/CodeSystem-BRCBHPMTUSS : 0 / 1 / 1
  /home/igor/cmd-ig/input/resources/CodeSystem-BRCBO : 0 / 1 / 3
@@ -72,43 +69,6 @@ Generated Thu Dec 17 22:49:06 BRT 2026. FHIR version 4.0.1 for br.gov.saude.cmd.
 
 == input/examples/Example-CMD-02-nao-identificado.json ==
 WARNING: Bundle/Example-CMD-02-nao-identificado: Bundle.entry[0].resource.subject: Uma referência sem uma referência ou identificador real deve ter um ecrã
-
-
-== input/examples/Example-CMD-03.json ==
-INFORMATION: Bundle/Example-CMD-03: Bundle.entry[0].resource.section[0].entry[0]: O URL 'Encounter/1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-1' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
-WARNING: Bundle/Example-CMD-03: Bundle.entry[0].resource.section[0].entry[0]: Entry 1 matches the reference Encounter/1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-1 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('urn:uuid:1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1') is not a RESTful URL
-INFORMATION: Bundle/Example-CMD-03: Bundle.entry[0].resource.section[1].entry[0]: O URL 'Condition/1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-2' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
-WARNING: Bundle/Example-CMD-03: Bundle.entry[0].resource.section[1].entry[0]: Entry 2 matches the reference Condition/1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-2 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('urn:uuid:1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1') is not a RESTful URL
-INFORMATION: Bundle/Example-CMD-03: Bundle.entry[0].resource.section[2].entry[0]: O URL 'Procedure/1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-3' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
-WARNING: Bundle/Example-CMD-03: Bundle.entry[0].resource.section[2].entry[0]: Entry 3 matches the reference Procedure/1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-3 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('urn:uuid:1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1') is not a RESTful URL
-INFORMATION: Bundle/Example-CMD-03: Bundle.entry[0].resource.section[3].entry[0]: O URL 'Procedure/1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-4' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
-WARNING: Bundle/Example-CMD-03: Bundle.entry[0].resource.section[3].entry[0]: Entry 4 matches the reference Procedure/1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1-4 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('urn:uuid:1eb78dc6-9215-4eb6-9a03-a32a1955e097-c0m1') is not a RESTful URL
-
-
-== input/examples/Example-CMD-04.json ==
-INFORMATION: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[0].entry[0]: O URL 'Encounter/612b899a-7797-4891-b04a-ab86630c0640-c0m1-1' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
-WARNING: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[0].entry[0]: Entry 1 matches the reference Encounter/612b899a-7797-4891-b04a-ab86630c0640-c0m1-1 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('urn:uuid:612b899a-7797-4891-b04a-ab86630c0640-c0m1') is not a RESTful URL
-INFORMATION: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[1].entry[0]: O URL 'Condition/612b899a-7797-4891-b04a-ab86630c0640-c0m1-2' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
-WARNING: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[1].entry[0]: Entry 2 matches the reference Condition/612b899a-7797-4891-b04a-ab86630c0640-c0m1-2 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('urn:uuid:612b899a-7797-4891-b04a-ab86630c0640-c0m1') is not a RESTful URL
-INFORMATION: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[2].entry[0]: O URL 'Procedure/612b899a-7797-4891-b04a-ab86630c0640-c0m1-5' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
-WARNING: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[2].entry[0]: Entry 5 matches the reference Procedure/612b899a-7797-4891-b04a-ab86630c0640-c0m1-5 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('urn:uuid:612b899a-7797-4891-b04a-ab86630c0640-c0m1') is not a RESTful URL
-INFORMATION: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[3].entry[0]: O URL 'Procedure/612b899a-7797-4891-b04a-ab86630c0640-c0m1-6' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
-WARNING: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[3].entry[0]: Entry 6 matches the reference Procedure/612b899a-7797-4891-b04a-ab86630c0640-c0m1-6 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('urn:uuid:612b899a-7797-4891-b04a-ab86630c0640-c0m1') is not a RESTful URL
-INFORMATION: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[4].entry[0]: O URL 'Procedure/612b899a-7797-4891-b04a-ab86630c0640-c0m1-7' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
-WARNING: Bundle/Example-CMD-04: Bundle.entry[0].resource.section[4].entry[0]: Entry 7 matches the reference Procedure/612b899a-7797-4891-b04a-ab86630c0640-c0m1-7 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('urn:uuid:612b899a-7797-4891-b04a-ab86630c0640-c0m1') is not a RESTful URL
-
-
-== input/examples/Example-CMD-05.json ==
-INFORMATION: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[0].entry[0]: O URL 'Encounter/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-1' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
-WARNING: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[0].entry[0]: Entry 1 matches the reference Encounter/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-1 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('urn:uuid:41ed1311-dab9-42e8-9950-d243449dca4e-c0m1') is not a RESTful URL
-INFORMATION: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[1].entry[0]: O URL 'Condition/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-2' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
-WARNING: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[1].entry[0]: Entry 2 matches the reference Condition/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-2 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('urn:uuid:41ed1311-dab9-42e8-9950-d243449dca4e-c0m1') is not a RESTful URL
-INFORMATION: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[2].entry[0]: O URL 'Procedure/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-3' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
-WARNING: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[2].entry[0]: Entry 3 matches the reference Procedure/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-3 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('urn:uuid:41ed1311-dab9-42e8-9950-d243449dca4e-c0m1') is not a RESTful URL
-INFORMATION: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[3].entry[0]: O URL 'Procedure/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-4' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
-WARNING: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[3].entry[0]: Entry 4 matches the reference Procedure/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-4 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('urn:uuid:41ed1311-dab9-42e8-9950-d243449dca4e-c0m1') is not a RESTful URL
-INFORMATION: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[4].entry[0]: O URL 'Procedure/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-5' não pode ser resolvido a menos que o fullURL seja um URL de base RESTFul, ou que tenha sido fornecido um baseURL e o Bundle seja um lote ou uma transação
-WARNING: Bundle/Example-CMD-05: Bundle.entry[0].resource.section[4].entry[0]: Entry 5 matches the reference Procedure/41ed1311-dab9-42e8-9950-d243449dca4e-c0m1-5 by type and id, but the Bundle resolution rules can't resolve the reference, because the fullUrl of the entry that contains it ('urn:uuid:41ed1311-dab9-42e8-9950-d243449dca4e-c0m1') is not a RESTful URL
 
 
 == input/myig.xml ==
