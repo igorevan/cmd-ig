@@ -70,41 +70,39 @@
         fill="#405875">entry[*].resource</text>
     </g>
     <g>
-      <title>Composition → Encounter: section[0].entry[0]</title>
+      <title>Composition → Encounter: section[*].entry[*]</title>
       <path class="cmd-flow" d="M254 105H444" />
-      <text class="cmd-label" x="350" y="96" text-anchor="middle">section[0].entry[0]</text>
+      <text class="cmd-label" x="350" y="96" text-anchor="middle">section[*].entry[*]</text>
     </g>
     <g>
-      <title>Composition → Condition: section[1].entry[0]</title>
+      <title>Composition → Condition: section[*].entry[*]</title>
       <path class="cmd-flow" d="M210 140V178Q210 186 218 186H278Q286 186 286 194V215" />
-      <text class="cmd-label" x="266" y="174" text-anchor="middle">section[1].entry[0]</text>
+      <text class="cmd-label" x="266" y="174" text-anchor="middle">section[*].entry[*]</text>
     </g>
     <g>
-      <title>Encounter → Condition: diagnosis[0].condition</title>
+      <title>Encounter → Condition: diagnosis[*].condition</title>
       <path class="cmd-flow" d="M490 140V178Q490 186 482 186H422Q414 186 414 194V215" />
-      <text class="cmd-label" x="418" y="174" text-anchor="middle">diagnosis[0].condition</text>
+      <text class="cmd-label" x="418" y="174" text-anchor="middle">diagnosis[*].condition</text>
     </g>
     <g>
-      <title>Encounter → Procedure: diagnosis[1].condition</title>
+      <title>Encounter → Procedure: diagnosis[*].condition</title>
       <path class="cmd-flow" d="M632 140V386" />
-      <text class="cmd-label" x="621" y="255" text-anchor="end">diagnosis[1].condition</text>
+      <text class="cmd-label" x="621" y="255" text-anchor="end">diagnosis[*].condition</text>
     </g>
     <g>
-      <title>Composition → Procedure: section[2].entry[0], section[4].entry[0]</title>
+      <title>Composition → Procedure: section[*].entry[*]</title>
       <path class="cmd-flow" d="M165 140V321Q165 331 175 331H519Q529 331 529 341V386" />
-      <text class="cmd-label" x="350" y="321" text-anchor="middle">section[2].entry[0]</text>
-      <text class="cmd-label" x="350" y="350" text-anchor="middle">section[4].entry[0]</text>
+      <text class="cmd-label" x="350" y="321" text-anchor="middle">section[*].entry[*]</text>
     </g>
     <g>
-      <title>Composition → SupplyDelivery: section[3].entry[0], section[5].entry[0]</title>
+      <title>Composition → SupplyDelivery: section[*].entry[*]</title>
       <path class="cmd-flow" d="M45 140V386" />
-      <text class="cmd-label" x="56" y="245" text-anchor="start">section[3].entry[0]</text>
-      <text class="cmd-label" x="56" y="263" text-anchor="start">section[5].entry[0]</text>
+      <text class="cmd-label" x="56" y="255" text-anchor="start">section[*].entry[*]</text>
     </g>
     <g>
-      <title>Procedure → Device: focalDevice[0].manipulated</title>
+      <title>Procedure → Device: focalDevice[*].manipulated</title>
       <path class="cmd-flow" d="M560 458V512Q560 522 550 522H441Q431 522 431 532V554" />
-      <text class="cmd-label" x="474" y="505" text-anchor="middle">focalDevice[0].manipulated</text>
+      <text class="cmd-label" x="474" y="505" text-anchor="middle">focalDevice[*].manipulated</text>
     </g>
     <g>
       <title>SupplyDelivery → Device: suppliedItem.itemReference</title>
