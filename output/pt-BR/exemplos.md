@@ -2,5 +2,8 @@
 
 ## Exemplos
 
-### Exemplos do REPM
+### Exemplos do CMD
+
+*  [Bundle 1 de exemplo do CMD (Identificado)](Bundle-Example-CMD-01-identificado.md) 
+*  [Bundle 2 de exemplo do CMD (Não Identificado)](Bundle-Example-CMD-02-nao-identificado.md) 
 
