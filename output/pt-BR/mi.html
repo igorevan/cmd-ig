@@ -213,415 +213,557 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   
   
   
-  <div xmlns="http://www.w3.org/1999/xhtml">
-  <!-- The spaces between the open and close "a" tag are mandatory.  (Cuz HTML renderers are dumb...) -->
-
-  <div style="background-color: #fff8e6; border-left: 5px solid #e0a800; padding: 14px 18px; margin: 16px 0;">
-    <p style="margin: 0;">
-      <strong>Atenção:</strong> Essa documentação está em desenvolvimento e logo será publicada.
-    </p>
-  </div>
-
-  <!-- <a name="publico"> </a>
-  <h3>Público Alvo</h3>
-  <p>O público-alvo do guia do Registro Eletrônico de Prescrição
-    de Medicamentos (REPM) são os gestores e profissionais ligados aos Estados, Municípios, Distrito Federal,
-    estabelecimentos de saúde e empresas privadas que desenvolvem e fornecem soluções e softwares na área da saúde. Eles
-    são responsáveis por implementar e operar sistemas de interoperabilidade com a RNDS.</p>
-  <p>Este grupo engloba:</p>
-
-  <ul>
-    <li><b>Gestores de estabelecimentos de saúde</b>, que precisam entender os processos de credenciamento e acesso aos
-      serviços da RNDS.</li>
-    <li><b>Desenvolvedores de software e integradores</b>, que necessitam das orientações técnicas para garantir a
-      conformidade
-      dos sistemas.</li>
-    <li><b>Profissionais de saúde e técnicos envolvidos</b> na transmissão e recepção de informações de prescrição de
-      medicamentos.</li>
-  </ul>
-
-  <a name="objetivo"> </a>
+  <div xmlns="http://www.w3.org/1999/xhtml"><div class="markdown-toc" data-fhir="generated"><p>Conteúdo:</p><ul><li><a href="#objetivo">Objetivo</a></li><li><a href="#marcos">Marcos Legais</a></li><li><a href="#mi">Modelo de Informação</a></li><li><a href="#blocos">Blocos do Modelo de Informação</a></li></ul></div>
+  <!-- Manter um espaço entre as tags de abertura e fechamento das âncoras. -->
+  <a name="objetivo">  </a>
   <h3>Objetivo</h3>
-  <p>O objetivo desse guia é de orientá-los sobre as especificações técnicas, requisitos de segurança, fluxos de
-    integração e interoperabilidade para o envio e gestão do Registro Eletrônico de Prescrição de
-    Medicamentos (REPM) na plataforma RNDS, promovendo maior qualidade e eficiência na área da saúde.</p>
 
-  <a name="marcos"> </a>
+  <p>O Conjunto Mínimo de Dados (CMD) da Atenção à Saúde é o documento público que reúne os dados
+    clínicos e administrativos de cada contato assistencial em estabelecimentos de saúde públicos
+    e privados do país. O CMD padroniza o registro dessas informações e contribui para reduzir a
+    fragmentação dos dados entre os sistemas de informação em saúde.</p>
+
+  <a name="marcos">  </a>
   <h3>Marcos Legais</h3>
-  <p>A <a href="https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt6100_18_12_2024.html">Portaria
-      GM/MS Nº 6.100, de 17 de dezembro de 2024</a>, institui os modelos de informação de Registro Eletrônico da
-    Prescrição de Medicamentos (REPM) e de Registro Eletrônico de Dispensação ou Fornecimento de Medicamentos (REDFM) no
-    âmbito da Rede Nacional de Dados em Saúde (RNDS).</p>
-
-  <a name="mi"> </a>
-  <h3>Modelo de Informação</h3>
-  <p>
-    O modelo de informação é uma representação conceitual e canônica, onde os elementos referentes a
-    um documento específico são modelados em seções e blocos de dados, com seus respectivos tipos
-    de dados a serem informados. Também são apresentadas as referências para o uso de recursos
-    terminológicos, da seguinte maneira:
-  </p>
-
   <ul>
     <li>
-      <b>Nível</b>: indica a relação de dependência do elemento aos demais. Um número maior
-      significa que aquele item depende ou está subordinado ao de número menor e anterior
-      a ele no modelo. Assim, um elemento de nível 2 é subitem de um elemento de nível 1,
-      um de nível 3 é subitem de um de nível 2 e assim sucessivamente;
-    </li>
-    <li>
-      <b>Seção/Item</b>: nome do bloco (seção) ou da informação a ser enviada;
-    </li>
-    <li>
-      <b>Tipo de dado</b>: descreve o tipo de dado a ser preenchido, ou seja, a forma de representar
-      o elemento;
-    </li>
-    <li>
-      <p><b>Ocorrência</b>: descreve o número mínimo e máximo de vezes que o elemento deve/pode
-        ocorrer. Demonstra a obrigatoriedade e a quantidade de ocorrências do elemento:</p>
-      <pre><code>
-          <b>[0..1]</b> - O elemento é opcional e, se ocorrer, aparece uma vez
-          <b>[1..1]</b> - O elemento é obrigatório e deve estar presente uma única vez
-          <b>[0..*]</b> - O elemento é opcional e pode ocorrer várias vezes
-          <b>[1..*]</b> - O elemento é obrigatório e pode ocorrer várias vezes</code>
-        </pre>
-    </li>
-    <li>
-      <b>Conceito/Observações</b>: conceitua ou esclarece a forma de utilizar o elemento;
-    </li>
-    <li>
-      <b>Mapeamento Computacional - FHIR</b>: relaciona o atributo do Modelo Informacional com o
-      Modelo Computacional no padrão HL7 FHIR.
+      <a href="https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-11.952-de-13-de-julho-de-2026-718727333">Portaria GM/MS
+        nº 11.952, de 13 de julho de 2026</a>
     </li>
   </ul>
 
-  <a name="blocos"> </a>
+  <a name="mi">  </a>
+  <h3>Modelo de Informação</h3>
+  <p>O modelo de informação organiza os dados do CMD em seções e subseções. Para cada elemento,
+    a tabela indica a quantidade de ocorrências permitidas, o tipo de dado, as terminologias
+    aplicáveis e o mapeamento para o modelo computacional em FHIR.</p>
+  <ul>
+    <li>
+      <b>Nível</b> indica a posição do elemento na hierarquia. Um item de nível 2 pertence à seção
+      de nível 1 que o antecede, e um item de nível 3 pertence ao item de nível 2 que o antecede.
+    </li>
+    <li>
+      <p><b>Ocorrência</b> indica o número mínimo e máximo de vezes que o elemento pode aparecer
+        no bloco ao qual pertence.</p>
+      <pre style="white-space: pre-wrap;"><code><b>[0..1]</b> - O elemento é opcional e pode aparecer uma única vez.
+<b>[1..1]</b> - O elemento é obrigatório e deve aparecer uma única vez.
+<b>[0..N]</b> - O elemento é opcional e pode aparecer várias vezes.
+<b>[1..N]</b> - O elemento é obrigatório e deve aparecer pelo menos uma vez.</code></pre>
+    </li>
+    <li>
+      <b>Seção/Item</b> identifica o bloco ou a informação a ser enviada.
+    </li>
+    <li>
+      <b>Tipo de Dados</b> indica o formato do dado e, quando aplicável, a terminologia utilizada.
+    </li>
+    <li>
+      <b>Conceito/Observações</b> apresenta a definição do elemento e orientações de preenchimento.
+    </li>
+    <li>
+      <b>Mapeamento Computacional - FHIR</b> relaciona cada elemento do modelo de informação
+      ao recurso ou campo correspondente em FHIR. A indicação <code>N/A</code> identifica os
+      itens para os quais o modelo não apresenta mapeamento direto.
+    </li>
+  </ul>
+
+  <a name="blocos">  </a>
   <h3>Blocos do Modelo de Informação</h3>
 
-  <p>
-    Segue abaixo o modelo de informação para o REPM:
-  </p>
+  <p>O modelo de informação do CMD reúne quatro blocos de dados sobre a identificação do indivíduo,
+    o contato assistencial, os problemas ou diagnósticos avaliados e os procedimentos realizados.</p>
 
-  <table class="grid">
-    <thead>
-      <tr style="background-color: #538ce9;">
-        <th scope="col">Nível</th>
-        <th scope="col">Seção/Item</th>
-        <th scope="col">Tipo de Dados</th>
-        <th scope="col">Ocorrência</th>
-        <th scope="col">Conceito/Observações</th>
-        <th scope="col">Mapeamento Computacional - FHIR</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr class="section" style="background-color: #4dbf4d;">
-        <td>1</td>
-        <td>Identificação da Prescrição</td>
-        <td>SECTION</td>
-        <td>1..1</td>
-        <td>Bloco de informações de identificação do registro enviado à RNDS</td>
-        <td>N/A</td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Identificação da Prescrição no Sistema de Origem</td>
-        <td>II</td>
-        <td>1..1</td>
-        <td>Id no sistema de origem.</td>
-        <td>
-          <code>Bundle.identifier.value</code><br />
-          <code>MedicationRequest.groupIdentifier.value</code>
-        </td>
-      </tr>
-      <tr class="section" style="background-color: #4dbf4d;">
-        <td>1</td>
-        <td>Identificação do Indivíduo da Prescrição</td>
-        <td>SECTION</td>
-        <td>1..1</td>
-        <td>Bloco de informações referentes ao indivíduo ao qual o medicamento foi prescrito e seu respectivo
-          responsável</td>
-        <td>N/A</td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Documento de Identificação do Indivíduo</td>
-        <td>II</td>
-        <td>1..1</td>
-        <td>
-          Identificação unívoca do usuário das ações e serviços de saúde, mediante número único válido em todo o
-          território nacional, sendo:
-          <ul>
-            <li>Cartão Nacional de Saúde (CNS)</li>
-            <li>Cadastro de Pessoa Física (CPF)</li>
-          </ul>
-        </td>
-        <td>
-          <code>Composition.subject.identifier.value</code><br />
-          <code>MedicationRequest.subject.identifier.value</code><br />
-          <code>Condition.subject.identifier.value</code>
-        </td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Documento de Identificação do Responsável pelo Indivíduo</td>
-        <td>II</td>
-        <td>0..1</td>
-        <td>
-          Identificação do responsável pelo usuário das ações e serviços de saúde, quando exigido por legislação,
-          mediante número único válido em todo o território nacional, sendo:
-          <ul>
-            <li>Cartão Nacional de Saúde (CNS)</li>
-            <li>Cadastro de Pessoa Física (CPF)</li>
-          </ul>
-        </td>
-        <td><code>MedicationRequest.supportingInformation.identifier.value</code></td>
-      </tr>
-      <tr class="section" style="background-color: #4dbf4d;">
-        <td>1</td>
-        <td>Motivo de a Prescrição ser realizada</td>
-        <td>SECTION</td>
-        <td>1..1</td>
-        <td>Bloco de informações referentes ao motivo de a prescrição ser realizada</td>
-        <td>N/A</td>
-      </tr>
-      <tr>
-        <td>1</td>
-        <td>Entrada de Motivo da Prescrição</td>
-        <td>N/A</td>
-        <td>1..*</td>
-        <td>N/A</td>
-        <td><code>Composition.section.entry</code></td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Motivo da Prescrição</td>
-        <td>CD</td>
-        <td>1..1</td>
-        <td>
-          Conforme:
-          <ul>
-            <li>Classificação Internacional de Doenças - CID</li>
-            <li>Classificação Internacional de Atenção Primária - CIAP</li>
-          </ul>
-        </td>
-        <td><code>Condition.code.coding.code</code></td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Terminologia</td>
-        <td>URI</td>
-        <td>1..1</td>
-        <td>Terminologia do Motivo de a Prescrição ser realizada.</td>
-        <td><code>Condition.code.coding.system</code></td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Versão da Terminologia</td>
-        <td>ST</td>
-        <td>0..1</td>
-        <td>Versão da Terminologia do Motivo de a Prescrição ser realizada.</td>
-        <td><code>Condition.code.coding.version</code></td>
-      </tr>
-      <tr class="section" style="background-color: #4dbf4d;">
-        <td>1</td>
-        <td>Detalhes da Prescrição de Medicamento</td>
-        <td>SECTION</td>
-        <td>1..1</td>
-        <td>Bloco de informações referentes ao profissional prescritor e estabelecimento de saúde</td>
-        <td>N/A</td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Inscrição no Cadastro Nacional de Estabelecimento de Saúde (CNES)</td>
-        <td>II</td>
-        <td>1..1</td>
-        <td>
-          Identificação unívoca do estabelecimento prescritor, mediante número único válido em todo o território
-          nacional, sendo:
-          <ul>
-            <li>Cadastro Nacional de Estabelecimentos de Saúde (CNES)</li>
-          </ul>
-        </td>
-        <td><code>Organization.identifier.value</code></td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Data e Hora de Emissão da Prescrição</td>
-        <td>TS</td>
-        <td>1..1</td>
-        <td>
-          Data e hora em que a prescrição de medicamento foi emitida, conforme ISO 8601.<br />
-          Ex.: <code>2026-07-21T14:50:50-03:00</code>
-        </td>
-        <td><code>MedicationRequest.authoredOn</code></td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Profissional Responsável pela Prescrição</td>
-        <td>CONTAINER</td>
-        <td>1..1</td>
-        <td>N/A</td>
-        <td><code>MedicationRequest.requester.reference</code></td>
-      </tr>
-      <tr>
-        <td>3</td>
-        <td>Documento de Identificação do Profissional</td>
-        <td>II</td>
-        <td>1..1</td>
-        <td>
-          Identificação unívoca do profissional prescritor, mediante número único válido em todo o território nacional,
-          sendo:
-          <ul>
-            <li>Cartão Nacional de Saúde (CNS)</li>
-            <li>Cadastro de Pessoa Física (CPF)</li>
-          </ul>
-        </td>
-        <td>
-          <code>Practitioner.identifier:cpf.value</code><br />
-          <code>Practitioner.identifier:cns.value</code>
-        </td>
-      </tr>
-      <tr>
-        <td>3</td>
-        <td>Sigla do Conselho Profissional ou RMS</td>
-        <td>CD</td>
-        <td>1..1</td>
-        <td>Indica a entidade de conselho profissional do prescritor.</td>
-        <td><code>Practitioner.identifier.system</code></td>
-      </tr>
-      <tr>
-        <td>3</td>
-        <td>Unidade Federativa do Conselho Profissional ou RMS</td>
-        <td>CD</td>
-        <td>1..1</td>
-        <td>Sigla da Unidade Federativa onde o profissional possui registro.</td>
-        <td><code>Practitioner.identifier.system</code></td>
-      </tr>
-      <tr>
-        <td>3</td>
-        <td>Número do Conselho Profissional ou RMS</td>
-        <td>ST</td>
-        <td>1..1</td>
-        <td>Número do Conselho do profissional prescritor ou Registro Único do Ministério da Saúde para médico
-          intercambista participante do Projeto Mais Médicos para o Brasil.</td>
-        <td><code>Practitioner.identifier.value</code></td>
-      </tr>
-      <tr>
-        <td>3</td>
-        <td>Número do Registro de Qualificação de Especialista (RQE)</td>
-        <td>ST</td>
-        <td>0..1</td>
-        <td>Número do Registro de Qualificação de Especialista emitido pelo respectivo conselho.</td>
-        <td><code>Practitioner.identifier.value</code></td>
-      </tr>
-      <tr>
-        <td>3</td>
-        <td>Especialidade do Profissional</td>
-        <td>CD</td>
-        <td>1..1</td>
-        <td>Atividade desempenhada pelo profissional que realizou a emissão da prescrição, de acordo com a Classificação
-          Brasileira de Ocupações - CBO.</td>
-        <td><code>PractitionerRole.code.coding.code</code></td>
-      </tr>
-      <tr class="section" style="background-color: #4dbf4d;">
-        <td>1</td>
-        <td>Medicamentos Prescritos</td>
-        <td>SECTION</td>
-        <td>1..1</td>
-        <td>Bloco de informações referentes ao medicamento prescrito e como deve ser consumido e/ou administrado</td>
-        <td>N/A</td>
-      </tr>
-      <tr>
-        <td>1</td>
-        <td>Entrada de Medicamentos Prescritos</td>
-        <td>N/A</td>
-        <td>1..*</td>
-        <td>N/A</td>
-        <td><code>Composition.section.entry</code></td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Número da Receita</td>
-        <td>II</td>
-        <td>0..1</td>
-        <td>Número da receita emitido no Sistema Nacional de Controle de Receituários - SNCR.</td>
-        <td><code>MedicationRequest.identifier:sncrNumber.value</code></td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Medicamento Prescrito</td>
-        <td>CD</td>
-        <td>1..1</td>
-        <td>Código do medicamento conforme Ontologia Brasileira de Medicamento - OBM.</td>
-        <td><code>Medication.code.coding.code</code></td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Terminologia do Medicamento</td>
-        <td>URI</td>
-        <td>1..1</td>
-        <td>Terminologia do Medicamento Prescrito.</td>
-        <td><code>Medication.code.coding.system</code></td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Versão da Terminologia</td>
-        <td>ST</td>
-        <td>0..1</td>
-        <td>Versão da Terminologia do Medicamento Prescrito.</td>
-        <td><code>Medication.code.coding.version</code></td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Quantidade da Dose do Medicamento</td>
-        <td>PQ</td>
-        <td>1..1</td>
-        <td>Quantidade da unidade de consumo do medicamento prescrito a cada dose.</td>
-        <td><code>MedicationRequest.dosageInstruction.doseAndRate.doseQuantity</code></td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Duração do Tratamento Medicamentoso</td>
-        <td>PQ</td>
-        <td>1..1</td>
-        <td>Duração do tratamento medicamentoso.</td>
-        <td><code>MedicationRequest.dosageInstruction.timing.repeat</code></td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Frequência de Uso do Medicamento</td>
-        <td>PQ</td>
-        <td>1..1</td>
-        <td>Frequência de uso do medicamento prescrito.</td>
-        <td><code>MedicationRequest.dosageInstruction.timing.repeat.frequency</code></td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Instruções ou Orientações</td>
-        <td>ST</td>
-        <td>0..1</td>
-        <td>Instruções e orientações referentes ao uso do medicamento prescrito, quando necessário.</td>
-        <td><code>MedicationRequest.dosageInstruction.additionalInstruction</code></td>
-      </tr>
-      <tr class="section" style="background-color: #4dbf4d;">
-        <td>1</td>
-        <td>Assinatura Eletrônica</td>
-        <td>SECTION</td>
-        <td>1..1</td>
-        <td>N/A</td>
-        <td>N/A</td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>Assinatura Eletrônica do Profissional Responsável pela Prescrição</td>
-        <td>ED</td>
-        <td>1..1</td>
-        <td>Assinatura eletrônica conforme regras definidas pelo DATASUS.</td>
-        <td><code>Bundle.signature</code></td>
-      </tr>
-    </tbody>
-  </table> -->
-
+  <div style="overflow-x: auto;">
+    <table class="grid" style="width: 100%; min-width: 880px; table-layout: fixed;">
+      <thead>
+        <tr style="background-color: #538ce9">
+          <th scope="col" style="width: 5%;">Nível</th>
+          <th scope="col" style="width: 9%;">Ocorrência</th>
+          <th scope="col" style="width: 16%;">Seção/Item</th>
+          <th scope="col" style="width: 15%;">Tipo de Dados</th>
+          <th scope="col" style="width: 24%;">Conceito/Observações</th>
+          <th scope="col" style="width: 31%;">Mapeamento Computacional - FHIR</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- No perfil BREntregaSuprimentos e na seção 5.7 do manual, a identificação usa SupplyDelivery.patient. -->
+        <tr style="background-color: #4dbf4d">
+          <td>1</td>
+          <td>[1..1]</td>
+          <td>Identificação do Indivíduo</td>
+          <td>Seção</td>
+          <td>Indivíduo: pessoa que recebe o atendimento registrado no contato assistencial. Todos os campos são
+            de preenchimento obrigatório, exceto se o indivíduo não puder ser identificado durante
+            o contato assistencial, sendo preenchida a justificativa da ausência do Cartão
+            Nacional de Saúde (CNS) ou Cadastro de Pessoa Física (CPF).</td>
+          <td style="overflow-wrap: break-word;">
+            <code>Composition.subject <a href="StructureDefinition-BRConjuntoMinimoDados-1.1.html" style="white-space: nowrap;">(BRConjuntoMinimoDados-1.1)</a></code><br/>
+            <code>Encounter.subject <a href="StructureDefinition-BRContatoAssistencial-1.0.html" style="white-space: nowrap;">(BRContatoAssistencial-1.0)</a></code><br/>
+            <code>Condition.subject <a href="StructureDefinition-BRProblemaDiagnostico.html" style="white-space: nowrap;">(BRProblemaDiagnostico)</a></code><br/>
+            <code>Procedure.subject <a href="StructureDefinition-BRProcedimentoRealizado-1.0.html" style="white-space: nowrap;">(BRProcedimentoRealizado-1.0)</a></code><br/>
+            <code>SupplyDelivery.patient <a href="StructureDefinition-BREntregaSuprimentos.html" style="white-space: nowrap;">(BREntregaSuprimentos)</a></code><br/>
+            <code>Device.patient <a href="StructureDefinition-BROrtesesProtesesMateriais.html" style="white-space: nowrap;">(BROrtesesProtesesMateriais)</a></code>
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[0..1]</td>
+          <td>Cartão Nacional de Saúde (CNS) ou Cadastro de Pessoa Física (CPF)</td>
+          <td>Número</td>
+          <td>Identificação unívoca dos usuários das ações e serviços de saúde, com atribuição de um número
+            único válido em todo o território nacional. (Port. nº 940/GM/MS/2011)</td>
+          <td style="overflow-wrap: break-word;">
+            <code><span style="display: inline-block;">Composition.subject.identifier.</span><span style="display: inline-block;">value</span></code><br/>
+            <code>Encounter.subject.identifier.value</code><br/>
+            <code>Condition.subject.identifier.value</code><br/>
+            <code>Procedure.subject.identifier.value</code><br/>
+            <code><span style="display: inline-block;">SupplyDelivery.patient.</span><span style="display: inline-block;">identifier.value</span></code><br/>
+            <code>Device.patient.identifier.value</code>
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[0..1]</td>
+          <td>Justificativa da impossibilidade de identificação do Indivíduo</td>
+          <td>Texto codificado</td>
+          <td>Razão pela qual não foi possível obter os dados de identificação do indivíduo no contato
+            assistencial. (Port. nº 84/SAS/MS/1997 e Port. nº 02/SAS/SGEP/MS/2012)</td>
+          <td style="overflow-wrap: break-word;">
+            <code><span style="display: inline-block;">Composition.subject.extension.</span><span style="display: inline-block;">extension.valueCodeableConcept.</span><span style="display: inline-block;">coding.code</span></code><br/>
+            <code><span style="display: inline-block;">Encounter.subject.extension.</span><span style="display: inline-block;">extension.valueCodeableConcept.</span><span style="display: inline-block;">coding.code</span></code><br/>
+            <code><span style="display: inline-block;">Condition.subject.extension.</span><span style="display: inline-block;">extension.valueCodeableConcept.</span><span style="display: inline-block;">coding.code</span></code><br/>
+            <code><span style="display: inline-block;">Procedure.subject.extension.</span><span style="display: inline-block;">extension.valueCodeableConcept.</span><span style="display: inline-block;">coding.code</span></code><br/>
+            <code><span style="display: inline-block;">SupplyDelivery.patient.</span><span style="display: inline-block;">extension.extension.</span><span style="display: inline-block;">valueCodeableConcept.coding.code</span></code><br/>
+            <code><span style="display: inline-block;">Device.patient.extension.</span><span style="display: inline-block;">extension.valueCodeableConcept.</span><span style="display: inline-block;">coding.code</span></code>
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[0..1]</td>
+          <td>Nome completo</td>
+          <td>Caracteres alfanuméricos</td>
+          <td/>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[0..1]</td>
+          <td>Nome completo da mãe</td>
+          <td>Caracteres alfanuméricos</td>
+          <td/>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[1..1]</td>
+          <td>Sexo</td>
+          <td>Texto codificado:
+            <ul style="padding-left: 1.4em;">
+              <li>Masculino</li>
+              <li>Feminino</li>
+              <li>Ignorado</li>
+            </ul>
+          </td>
+          <td/>
+          <td style="overflow-wrap: break-word;">
+            <code><span style="display: inline-block;">Composition.subject.extension.</span><span style="display: inline-block;">extension.valueCode</span></code><br/>
+            <code><span style="display: inline-block;">Encounter.subject.extension.</span><span style="display: inline-block;">extension.valueCode</span></code><br/>
+            <code><span style="display: inline-block;">Condition.subject.extension.</span><span style="display: inline-block;">extension.valueCode</span></code><br/>
+            <code><span style="display: inline-block;">Procedure.subject.extension.</span><span style="display: inline-block;">extension.valueCode</span></code><br/>
+            <code><span style="display: inline-block;">SupplyDelivery.patient.</span><span style="display: inline-block;">extension.extension.valueCode</span></code><br/>
+            <code><span style="display: inline-block;">Device.patient.extension.</span><span style="display: inline-block;">extension.valueCode</span></code>
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[0..1]</td>
+          <td>Raça/Cor</td>
+          <td>Texto codificado conforme IBGE:
+            <ul style="padding-left: 1.4em;">
+              <li>Branca</li>
+              <li>Preta</li>
+              <li>Parda</li>
+              <li>Amarela</li>
+              <li>Indígena</li>
+              <li>Sem Informação</li>
+            </ul>
+          </td>
+          <td>Característica declarada pelas pessoas. (IBGE)</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[1..1]</td>
+          <td>Data de nascimento</td>
+          <td>Data conforme ISO 8601</td>
+          <td>Estima-se e informa-se apenas o ano de nascimento para contatos assistenciais de indivíduos sem
+            identificação.</td>
+          <td style="overflow-wrap: break-word;">
+            <code><span style="display: inline-block;">Composition.subject.extension.</span><span style="display: inline-block;">extension.valueDate</span></code><br/>
+            <code><span style="display: inline-block;">Encounter.subject.extension.</span><span style="display: inline-block;">extension.valueDate</span></code><br/>
+            <code><span style="display: inline-block;">Condition.subject.extension.</span><span style="display: inline-block;">extension.valueDate</span></code><br/>
+            <code><span style="display: inline-block;">Procedure.subject.extension.</span><span style="display: inline-block;">extension.valueDate</span></code><br/>
+            <code><span style="display: inline-block;">SupplyDelivery.patient.</span><span style="display: inline-block;">extension.extension.valueDate</span></code><br/>
+            <code><span style="display: inline-block;">Device.patient.extension.</span><span style="display: inline-block;">extension.valueDate</span></code>
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[0..1]</td>
+          <td>País de nascimento</td>
+          <td>Texto codificado conforme CNS</td>
+          <td>O CNS utiliza os mesmos códigos do IBGE.</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[0..1]</td>
+          <td>Município de nascimento</td>
+          <td>Texto codificado conforme IBGE</td>
+          <td>Preenchido somente se o país de nascimento for o Brasil.</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[0..1]</td>
+          <td>País de residência</td>
+          <td>Texto codificado conforme CNS</td>
+          <td>O CNS utiliza os mesmos códigos do IBGE.</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[0..1]</td>
+          <td>Município de residência</td>
+          <td>Texto codificado conforme IBGE</td>
+          <td>Preenchido somente se o país de residência for o Brasil.</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[0..1]</td>
+          <td>CEP de residência</td>
+          <td>Texto codificado conforme Correios</td>
+          <td>Preenchido somente se o país de residência for o Brasil.</td>
+          <td>N/A</td>
+        </tr>
+        <tr style="background-color: #4dbf4d">
+          <td>1</td>
+          <td>[1..1]</td>
+          <td>Informações do Contato Assistencial</td>
+          <td>Seção</td>
+          <td/>
+          <td style="overflow-wrap: break-word;">
+            <code>Encounter <a href="StructureDefinition-BRContatoAssistencial-1.0.html" style="white-space: nowrap;">(BRContatoAssistencial-1.0)</a></code>
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[1..1]</td>
+          <td>Estabelecimento de Saúde</td>
+          <td>Número do Cadastro Nacional de Estabelecimentos de Saúde (CNES) válido</td>
+          <td>Número de identificação no CNES do estabelecimento de saúde que realizou o contato assistencial</td>
+          <td style="overflow-wrap: break-word;">
+            <code><span style="display: inline-block;">Encounter.serviceProvider.</span><span style="display: inline-block;">identifier.value</span></code>
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[1..1]</td>
+          <td>Dados da admissão</td>
+          <td>Subseção</td>
+          <td>Admissão: aceitação do indivíduo para assistência em um estabelecimento de saúde. (adaptado de
+            Admissão do Paciente, DeCS)</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>[1..1]</td>
+          <td>Data da admissão</td>
+          <td>Data conforme ISO 8601</td>
+          <td>Data da aceitação do indivíduo para início do contato assistencial.</td>
+          <td style="overflow-wrap: break-word;"><code>Encounter.period.start</code></td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>[1..1]</td>
+          <td>Procedência</td>
+          <td>Texto codificado</td>
+          <td>Identifica o serviço que encaminhou o indivíduo ou a sua iniciativa/de seu responsável na busca
+            pelo acesso ao serviço de saúde.</td>
+          <td style="overflow-wrap: break-word;">
+            <code><span style="display: inline-block;">Encounter.hospitalization.</span><span style="display: inline-block;">admitSource.coding.code</span></code>
+          </td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>[1..1]</td>
+          <td>Modalidade assistencial</td>
+          <td>Texto codificado</td>
+          <td>Classifica os contatos assistenciais de acordo com as especificidades do modo, local e duração do
+            atendimento.</td>
+          <td style="overflow-wrap: break-word;">
+            <code>Composition.category.coding.code</code><br/>
+            <code>Encounter.class.code</code>
+          </td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>[1..1]</td>
+          <td>Caráter do atendimento</td>
+          <td>Texto codificado</td>
+          <td>Identifica o contato assistencial de acordo com a prioridade de sua realização.</td>
+          <td style="overflow-wrap: break-word;"><code>Encounter.priority.coding.code</code></td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[1..1]</td>
+          <td>Dados do desfecho</td>
+          <td>Subseção</td>
+          <td>Desfecho: conclusão do contato assistencial.</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>[1..1]</td>
+          <td>Motivo do desfecho</td>
+          <td>Texto codificado</td>
+          <td>Caracteriza o motivo de conclusão total ou parcial do contato assistencial.</td>
+          <td style="overflow-wrap: break-word;">
+            <code><span style="display: inline-block;">Encounter.hospitalization.</span><span style="display: inline-block;">dischargeDisposition.coding.code</span></code>
+          </td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>[0..1]</td>
+          <td>Data de desfecho</td>
+          <td>Data conforme ISO 8601</td>
+          <td/>
+          <td style="overflow-wrap: break-word;"><code>Encounter.period.end</code></td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[1..1]</td>
+          <td>Identificação do Responsável pelo Registro</td>
+          <td>Número</td>
+          <td>Número no Cadastro de Pessoa Física (CPF) do responsável pelo registro das informações.</td>
+          <td style="overflow-wrap: break-word;">
+            <code><span style="display: inline-block;">Composition.attester.party.</span><span style="display: inline-block;">identifier.value</span></code>
+          </td>
+        </tr>
+        <tr style="background-color: #4dbf4d">
+          <td>1</td>
+          <td>[1..1]</td>
+          <td>Problema(s)/Diagnóstico(s) Avaliado(s)</td>
+          <td>Seção</td>
+          <td>Informações sobre a condição de saúde, lesão, deficiência ou qualquer outra questão que afete o
+            bem-estar físico, mental ou social de um indivíduo identificadas em um contato
+            assistencial. (adaptado do conceito de Problema/Diagnóstico do Clinical Knowledge
+            Manager/OpenEHR).</td>
+          <td style="overflow-wrap: break-word;">
+            <code>Condition <a href="StructureDefinition-BRProblemaDiagnostico.html" style="white-space: nowrap;">(BRProblemaDiagnostico)</a></code>
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[1..N]</td>
+          <td>Terminologia que descreve o problema/diagnóstico</td>
+          <td>Texto codificado conforme OID</td>
+          <td>Identificador da terminologia que será utilizada para informar os problemas/diagnósticos avaliados.</td>
+          <td style="overflow-wrap: break-word;"><code>Condition.code.coding.system</code></td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>[1..1]</td>
+          <td>Versão da terminologia</td>
+          <td>Caracteres numéricos representando uma data em formato YYYYMMDD</td>
+          <td>Identificador da edição da terminologia utilizada para descrever o problema/diagnóstico no contato
+            assistencial.</td>
+          <td style="overflow-wrap: break-word;"><code>Condition.code.coding.version</code></td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>[1..N]</td>
+          <td>Problema/Diagnóstico</td>
+          <td>Texto codificado por terminologia externa</td>
+          <td/>
+          <td style="overflow-wrap: break-word;"><code>Condition.code.coding.code</code></td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>[1..1]</td>
+          <td>Indicador de presença na admissão</td>
+          <td>Texto Codificado:
+            <ul style="padding-left: 1.4em;">
+              <li>Sim</li>
+              <li>Não</li>
+              <li>Desconhecido</li>
+            </ul>
+          </td>
+          <td>Identifica se o problema/diagnóstico é previamente conhecido na admissão do indivíduo para o
+            contato assistencial.</td>
+          <td style="overflow-wrap: break-word;"><code>Encounter.diagnosis.use.coding.code</code></td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>[1..1]</td>
+          <td>Categoria do diagnóstico</td>
+          <td>Texto Codificado:
+            <ul style="padding-left: 1.4em;">
+              <li>Principal</li>
+              <li>Secundário</li>
+            </ul>
+          </td>
+          <td>Condição estabelecida após estudo de forma a esclarecer qual o mais importante ou principal motivo
+            responsável pela demanda do contato assistencial. O diagnóstico principal reflete
+            achados clínicos descobertos durante a permanência do indivíduo no estabelecimento de
+            saúde, podendo, portanto, ser diferente do diagnóstico de admissão. (Port. nº
+            1.324/SAS/MS/2014).</td>
+          <td style="overflow-wrap: break-word;"><code>Encounter.diagnosis.rank</code></td>
+        </tr>
+        <tr style="background-color: #4dbf4d">
+          <td>1</td>
+          <td>[1..1]</td>
+          <td>Procedimento(s) Realizado(s)</td>
+          <td>Seção</td>
+          <td/>
+          <td style="overflow-wrap: break-word;">
+            <code>Procedure <a href="StructureDefinition-BRProcedimentoRealizado-1.0.html" style="white-space: nowrap;">(BRProcedimentoRealizado-1.0)</a></code>
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>[1..N]</td>
+          <td>Financiamento</td>
+          <td>Texto codificado</td>
+          <td>Terminologia que descreve o agente, instituição ou entidade responsável por custear as ações e
+            serviços de saúde.</td>
+          <td style="overflow-wrap: break-word;">
+            <code><span style="display: inline-block;">Encounter.diagnosis.condition.</span><span style="display: inline-block;">extension.valueCodeableConcept.</span><span style="display: inline-block;">coding.code</span></code>
+          </td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>[1..N]</td>
+          <td>Terminologia que descreve o procedimento realizado</td>
+          <td>Texto codificado conforme OID</td>
+          <td>Identificador da terminologia que será utilizada para informar o(s) procedimento(s) realizado(s).</td>
+          <td style="overflow-wrap: break-word;"><code>Procedure.code.coding.system</code></td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>[1..1]</td>
+          <td>Versão da terminologia</td>
+          <td>Caracteres alfanuméricos representando uma data e uma letra ao final em formato YYYYMMDDL</td>
+          <td>Identificador da edição da terminologia utilizada para descrever o procedimento realizado.</td>
+          <td style="overflow-wrap: break-word;"><code>Procedure.code.coding.version</code></td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>[1..N]</td>
+          <td>Procedimento(s) realizado(s)</td>
+          <td>Texto codificado por terminologia externa</td>
+          <td>Ação de saúde realizada no indivíduo durante um contato assistencial.</td>
+          <td style="overflow-wrap: break-word;"><code>Procedure.code.coding.code</code></td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td>[1..1]</td>
+          <td>Quantidade</td>
+          <td>Caracteres numéricos</td>
+          <td>Número de vezes que o procedimento foi realizado na data informada.</td>
+          <td style="overflow-wrap: break-word;">
+            <code><span style="display: inline-block;">Procedure.extension.</span><span style="display: inline-block;">valuePositiveInt</span></code>
+          </td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td>[0..1]</td>
+          <td>CNPJ do Fornecedor da OPM</td>
+          <td>Caracteres numéricos</td>
+          <td>CNPJ do Fornecedor da OPM</td>
+          <td style="overflow-wrap: break-word;">
+            <code><span style="display: inline-block;">SupplyDelivery.supplier.</span><span style="display: inline-block;">identifier.value</span></code>
+          </td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td>[0..1]</td>
+          <td>Número da Nota Fiscal</td>
+          <td>Caracteres numéricos</td>
+          <td>Número da Nota Fiscal</td>
+          <td style="overflow-wrap: break-word;"><code>SupplyDelivery.identifier.value</code></td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td>[0..1]</td>
+          <td>Lote de Fabricação</td>
+          <td>Caracteres alfanuméricos</td>
+          <td>Lote de Fabricação</td>
+          <td style="overflow-wrap: break-word;"><code>Device.lotNumber</code></td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td>[1..1]</td>
+          <td>Data da realização</td>
+          <td>Data conforme ISO 8601</td>
+          <td>Data que o procedimento foi realizado.</td>
+          <td style="overflow-wrap: break-word;"><code>Procedure.performedDateTime</code></td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td>[0..1]</td>
+          <td>Número de autorização</td>
+          <td>Caracteres alfanuméricos</td>
+          <td>Identificador da permissão para a realização de um procedimento.</td>
+          <td style="overflow-wrap: break-word;"><code>Procedure.identifier.value</code></td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td>[1..N]</td>
+          <td>Classificação Brasileira de Ocupação/Ministério do Trabalho e Emprego (CBO/MTE)</td>
+          <td>Texto codificado conforme CBO/MTE</td>
+          <td>Atividade desempenhada pelo profissional que realizou o procedimento.</td>
+          <td style="overflow-wrap: break-word;">
+            <code><span style="display: inline-block;">Procedure.performer.function.</span><span style="display: inline-block;">coding.code</span></code>
+          </td>
+        </tr>
+        <tr>
+          <td>7</td>
+          <td>[0..1]</td>
+          <td>CNS do profissional</td>
+          <td>Número do CNS</td>
+          <td>Número válido do CNS do profissional no CNES do estabelecimento de saúde ou do seu terceiro que
+            identifica de forma unívoca o profissional que realizou o procedimento.</td>
+          <td style="overflow-wrap: break-word;">
+            <code><span style="display: inline-block;">Procedure.performer.actor.</span><span style="display: inline-block;">identifier.value</span></code>
+          </td>
+        </tr>
+        <tr>
+          <td>8</td>
+          <td>[0..1]</td>
+          <td>Estabelecimento de saúde terceiro</td>
+          <td>Número de CNES</td>
+          <td>Número válido de um estabelecimento de saúde que identifica o serviço terceiro do estabelecimento
+            de saúde do contato assistencial.</td>
+          <td style="overflow-wrap: break-word;">
+            <code><span style="display: inline-block;">Procedure.performer.onBehalfOf.</span><span style="display: inline-block;">identifier.value</span></code>
+          </td>
+        </tr>
+        <tr>
+          <td>8</td>
+          <td>[0..1]</td>
+          <td>Equipe de saúde</td>
+          <td>Número do Identificador Nacional de Equipe (INE)</td>
+          <td>Número válido do INE no CNES do estabelecimento de saúde ou do terceiro que realizou o
+            procedimento e que identifica um conjunto de profissionais de saúde destinado a um
+            contato assistencial.</td>
+          <td style="overflow-wrap: break-word;">
+            <code><span style="display: inline-block;">Procedure.performer.extension.</span><span style="display: inline-block;">valueInteger</span></code>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
 </div>
 </div>
         </div>  <!-- /inner-wrapper -->
@@ -670,8 +812,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="http://www.saude.gov.br">Ministério da Saúde do Brasil</a>.  
           Pacote br.gov.saude.cmd.fhir#1.0.0 baseado em <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Gerado 
-  <span title="2026-12-18 11:56:00 -0300">
-    2026-12-18
+  <span title="2026-12-21 14:17:00 -0300">
+    2026-12-21
   </span>
 
           <br/>

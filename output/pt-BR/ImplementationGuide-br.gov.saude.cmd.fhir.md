@@ -15,7 +15,7 @@
   "title" : "Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-18T11:56:50-03:00",
+  "date" : "2026-12-21T14:17:33-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
