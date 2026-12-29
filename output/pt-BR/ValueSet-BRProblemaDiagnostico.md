@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Classificação Internacional de Doenças (Atenção Primária) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
 ## ValueSet: Classificação Internacional de Doenças (Atenção Primária) 

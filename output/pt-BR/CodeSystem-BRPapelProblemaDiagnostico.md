@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Classificação do papel de um problema/diagnóstico (CodeSystem) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
 ## CodeSystem: Classificação do papel de um problema/diagnóstico (CodeSystem) 

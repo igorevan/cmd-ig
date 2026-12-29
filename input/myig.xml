@@ -163,10 +163,6 @@
       <value value="input/resources" />
     </parameter>
     <parameter>
-      <code value="path-pages" />
-      <value value="input/pagecontent" />
-    </parameter>
-    <parameter>
       <code value="i18n-default-lang" />
       <value value="pt-BR" />
     </parameter>

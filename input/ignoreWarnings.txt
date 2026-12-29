@@ -1,15 +1,12 @@
 == Suppressed Messages ==
 
-# Relacionado às documentações dentro do IG
-%is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)%
-
 # Outros erros
 The Implementation Guide contains no examples for this extension
 The Implementation Guide contains no examples for this profile
-%in a future version of the IG Publisher, the build will stop here, and the ci-build will refuse to build the IG%
 %history.html%
 %An HTML fragment from the set%
 %The HTML fragment%
+%Note that the ci-build refuses to build an IG that has these, whatever you accept here%
 
 # Erros relacionados as especificações da RNDS
 %have an OID assigned%
@@ -34,3 +31,5 @@ Esta propriedade tem apenas um código ('use') e não um URI, pelo que não tem 
 
 # Erros relacionados a versão do validador da RNDS
 ident-2: O lado esquerdo é inerentemente uma coleção, pelo que a expressão 'subject.identifier.value = %context.subject.identifier.value' pode falhar ou devolver falso se houver mais do que um item no conteúdo que está a ser avaliado
+cmd-titulo-1: O lado esquerdo é inerentemente uma coleção, pelo que a expressão 'type.coding.code = 'CMD'' pode falhar ou devolver falso se houver mais do que um item no conteúdo que está a ser avaliado
+%The regex%

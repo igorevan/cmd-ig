@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Bundle 2 de exemplo do CMD (Não Identificado) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
 ## Exemplo Bundle: Bundle 2 de exemplo do CMD (Não Identificado)

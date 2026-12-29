@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Informações Complementares de Indivíduos Não Identificados - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
 ## Extensão: Informações Complementares de Indivíduos Não Identificados 

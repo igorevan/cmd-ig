@@ -130,8 +130,8 @@
     "systems" : ["http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO"],
     "uses" : {
     },
-    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
-    "StructureDefinition-BROcupacao-1.0.html" : "Ocupação"
+    "StructureDefinition-BROcupacao-1.0.html" : "Ocupação",
+    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRPapelProblemaDiagnostico",
@@ -182,8 +182,8 @@
     "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBHPMTUSS"],
     "uses" : {
     },
-    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
-    "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais"
+    "StructureDefinition-BROrtesesProtesesMateriais.html" : "Órteses, Próteses e Materiais",
+    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRResponsabilidadeParticipante-1.0",

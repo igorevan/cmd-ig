@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Resource Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS
 
 
@@ -15,7 +17,7 @@
   "title" : "Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-21T16:52:27-03:00",
+  "date" : "2026-12-29T16:13:58-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
@@ -1482,10 +1484,6 @@
     {
       "code" : "path-resource",
       "value" : "input/resources"
-    },
-    {
-      "code" : "path-pages",
-      "value" : "input/pagecontent"
     },
     {
       "code" : "path-resource",

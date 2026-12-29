@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Conjunto Mínimo de Dados (CMD) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
 ## Perfil de recurso: Conjunto Mínimo de Dados (CMD) 
@@ -143,6 +145,12 @@ Outras representações do perfil: [CSV](../StructureDefinition-BRConjuntoMinimo
       "Atendimento",
       "Internação"],
       "constraint" : [{
+        "key" : "cmd-titulo-1",
+        "severity" : "error",
+        "human" : "Quando o tipo de documento for CMD, o título deve ser 'Conjunto Mínimo de Dados'.",
+        "expression" : "(type.coding.code = 'CMD') implies (title = 'Conjunto Mínimo de Dados')"
+      },
+      {
         "key" : "ident-2",
         "severity" : "error",
         "human" : "O número de CPF ou CNS do indivíduo deve ser igual em seus respecitivos elementos dos recursos (subject.identifier.value).",
@@ -197,12 +205,6 @@ Outras representações do perfil: [CSV](../StructureDefinition-BRConjuntoMinimo
       "path" : "Composition.type",
       "short" : "Tipo de Documento",
       "definition" : "Especifica o tipo de documento que está sendo enviado na composição.",
-      "fixedCodeableConcept" : {
-        "coding" : [{
-          "system" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoDocumento",
-          "code" : "CMD"
-        }]
-      },
       "mustSupport" : true,
       "binding" : {
         "strength" : "required",
@@ -220,7 +222,8 @@ Outras representações do perfil: [CSV](../StructureDefinition-BRConjuntoMinimo
     {
       "id" : "Composition.type.coding.system",
       "path" : "Composition.type.coding.system",
-      "min" : 1
+      "min" : 1,
+      "fixedUri" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoDocumento"
     },
     {
       "id" : "Composition.type.coding.code",
@@ -502,7 +505,6 @@ Outras representações do perfil: [CSV](../StructureDefinition-BRConjuntoMinimo
       "path" : "Composition.title",
       "short" : "Título do documento",
       "definition" : "Título do documento em linguagem humana.",
-      "fixedString" : "Conjunto Mínimo de Dados",
       "mustSupport" : true
     },
     {
@@ -621,7 +623,7 @@ Outras representações do perfil: [CSV](../StructureDefinition-BRConjuntoMinimo
       },
       "short" : "Seções do documento",
       "definition" : "Referencia todas as seções (profiles/resources) contidos neste documento.",
-      "min" : 1,
+      "min" : 2,
       "mustSupport" : true
     },
     {

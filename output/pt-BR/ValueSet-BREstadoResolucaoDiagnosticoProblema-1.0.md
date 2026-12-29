@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Estado da Resolução de Diagnóstico ou Problema - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
 ## ValueSet: Estado da Resolução de Diagnóstico ou Problema 

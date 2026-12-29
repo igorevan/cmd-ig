@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Tipo de Documento (ValueSet) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
 ## ValueSet: Tipo de Documento (ValueSet) 

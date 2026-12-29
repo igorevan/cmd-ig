@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Responsabilidade no Contato Assistencial (ValueSet) - Guia de Implementação do Conjunto Mínimo de Dados (CMD) da RNDS v1.0.0
 
 ## ValueSet: Responsabilidade no Contato Assistencial (ValueSet) 

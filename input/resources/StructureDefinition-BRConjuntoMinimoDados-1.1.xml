@@ -48,6 +48,14 @@
             <alias value="Atendimento" />
             <alias value="Internação" />
             <constraint>
+                <key value="cmd-titulo-1" />
+                <severity value="error" />
+                <human
+                    value="Quando o tipo de documento for CMD, o título deve ser 'Conjunto Mínimo de Dados'." />
+                <expression
+                    value="(type.coding.code = 'CMD') implies (title = 'Conjunto Mínimo de Dados')" />
+            </constraint>
+            <constraint>
                 <key value="ident-2" />
                 <severity value="error" />
                 <human
@@ -110,12 +118,6 @@
             <path value="Composition.type" />
             <short value="Tipo de Documento" />
             <definition value="Especifica o tipo de documento que está sendo enviado na composição." />
-            <fixedCodeableConcept>
-                <coding>
-                    <system value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoDocumento" />
-                    <code value="CMD" />
-                </coding>
-            </fixedCodeableConcept>
             <mustSupport value="true" />
             <binding>
                 <strength value="required" />
@@ -132,6 +134,7 @@
         <element id="Composition.type.coding.system">
             <path value="Composition.type.coding.system" />
             <min value="1" />
+            <fixedUri value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoDocumento" />
         </element>
         <element id="Composition.type.coding.code">
             <path value="Composition.type.coding.code" />
@@ -384,7 +387,6 @@
             <path value="Composition.title" />
             <short value="Título do documento" />
             <definition value="Título do documento em linguagem humana." />
-            <fixedString value="Conjunto Mínimo de Dados" />
             <mustSupport value="true" />
         </element>
         <element id="Composition.confidentiality">
@@ -495,7 +497,7 @@
             <short value="Seções do documento" />
             <definition
                 value="Referencia todas as seções (profiles/resources) contidos neste documento." />
-            <min value="1" />
+            <min value="2" />
             <mustSupport value="true" />
         </element>
         <element id="Composition.section:informacoesContatoAssistencial">
